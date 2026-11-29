@@ -1881,4 +1881,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for congratulating someone at a specific time.', example: { spanish: 'la jefa felicitó a todo el equipo', english: 'the boss congratulated the whole team' } },
         imperfect: { description: 'Used for congratulating someone habitually in the past, or for background.', example: { spanish: 'mi abuelo siempre me felicitaba por mis notas', english: 'my grandfather always used to congratulate me on my grades' } },
     },
+    entregar: {
+        summary: 'Entregar means "to deliver", "to hand over" or "to submit": entregar un paquete (to deliver a package), entregar las llaves (to hand over the keys), entregar la tarea (to turn in the homework). Compared with dar (to give), it suggests formally handing something to the person who should receive it. It is regular except for a spelling change: g becomes gu before e to keep the hard g sound, as in entregué (I delivered). The noun is la entrega (delivery, submission), as in la fecha de entrega (due date).',
+        present: { description: 'Used for what someone delivers or submits now or habitually.', example: { spanish: 'el cartero entrega las cartas por la mañana', english: 'the mail carrier delivers the letters in the morning' } },
+        preterite: { description: 'Used for something delivered or submitted at a specific time.', example: { spanish: 'entregué el informe ayer', english: 'I submitted the report yesterday' } },
+        imperfect: { description: 'Used for what someone used to deliver or submit, or for background.', example: { spanish: 'siempre entregaba la tarea tarde', english: 'I always used to turn in my homework late' } },
+    },
 }

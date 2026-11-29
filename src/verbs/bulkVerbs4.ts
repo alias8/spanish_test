@@ -2029,4 +2029,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['felicitaba', 'I used to congratulate'], ['felicitabas', 'you used to congratulate'], ['felicitaba', 's/he used to congratulate'],
         ['felicitábamos', 'we used to congratulate'], ['felicitaban', 'they used to congratulate'],
     ]),
+    simpleVerb('entregar', 'to deliver, to give, to submit', [
+        ['entregar', 'to deliver'], ['entregado', 'delivered'], ['entregando', 'delivering'],
+    ], [
+        ['entrego', 'I deliver'], ['entregas', 'you deliver'], ['entrega', 's/he delivers'],
+        ['entregamos', 'we deliver'], ['entregan', 'they deliver'],
+    ], [
+        ['entregué', 'I delivered'], ['entregaste', 'you delivered'], ['entregó', 's/he delivered'],
+        ['entregamos', 'we delivered'], ['entregaron', 'they delivered'],
+    ], [
+        ['entregaba', 'I used to deliver'], ['entregabas', 'you used to deliver'], ['entregaba', 's/he used to deliver'],
+        ['entregábamos', 'we used to deliver'], ['entregaban', 'they used to deliver'],
+    ]),
 ]
