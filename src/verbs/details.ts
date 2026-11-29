@@ -1863,4 +1863,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something added up at a specific time.', example: { spanish: 'el mesero sumó mal la cuenta', english: 'the waiter added up the check wrong' } },
         imperfect: { description: 'Used for what someone used to add up, or for background.', example: { spanish: 'de niño sumaba con los dedos', english: 'as a child I used to add on my fingers' } },
     },
+    añadir: {
+        summary: 'Añadir means "to add", to put something in with something else: añadir leche al café (to add milk to the coffee), añadir una foto al álbum (to add a photo to the album). It means the same as agregar: añadir is the usual word in Spain, while agregar is more common in Latin America, but both are understood everywhere. It can also mean to add a comment when speaking: añadió que estaba cansado (he added that he was tired). For adding up numbers, use sumar instead. It is a completely regular -ir verb.',
+        present: { description: 'Used for what someone adds now or habitually.', example: { spanish: 'mi padre añade limón a todo', english: 'my dad adds lemon to everything' } },
+        preterite: { description: 'Used for something added at a specific time.', example: { spanish: 'añadí dos huevos a la mezcla', english: 'I added two eggs to the mixture' } },
+        imperfect: { description: 'Used for what someone used to add, or for background.', example: { spanish: 'el profesor siempre añadía más tarea los viernes', english: 'the teacher always used to add more homework on Fridays' } },
+    },
 }
