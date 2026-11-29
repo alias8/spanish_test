@@ -1981,4 +1981,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['agregaba', 'I used to add'], ['agregabas', 'you used to add'], ['agregaba', 's/he used to add'],
         ['agregábamos', 'we used to add'], ['agregaban', 'they used to add'],
     ]),
+    simpleVerb('sumar', 'to add (up), to total', [
+        ['sumar', 'to add up'], ['sumado', 'added up'], ['sumando', 'adding up'],
+    ], [
+        ['sumo', 'I add up'], ['sumas', 'you add up'], ['suma', 's/he adds up'],
+        ['sumamos', 'we add up'], ['suman', 'they add up'],
+    ], [
+        ['sumé', 'I added up'], ['sumaste', 'you added up'], ['sumó', 's/he added up'],
+        ['sumamos', 'we added up'], ['sumaron', 'they added up'],
+    ], [
+        ['sumaba', 'I used to add up'], ['sumabas', 'you used to add up'], ['sumaba', 's/he used to add up'],
+        ['sumábamos', 'we used to add up'], ['sumaban', 'they used to add up'],
+    ]),
 ]

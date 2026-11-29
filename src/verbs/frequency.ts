@@ -16,7 +16,7 @@ const FREQUENCY_ORDER = [
     'olvidarse', 'temer', 'preocupar', 'preocuparse', 'asustar', 'asustarse', 'confundirse', 'dormirse', 'responder', 'cuidar', 'romper', 'romperse', 'dañar', 'golpear', 'lastimar', 'lastimarse', 'cortarse', 'herir', 'herirse', 'fracturarse', 'vendar', 'arreglar', 'robar', 'esconder', 'gastar', 'depositar', 'preparar', 'agregar', 'organizar', 'parar', 'apurar', 'apurarse', 'beber',
     'repetir', 'memorizar', 'copiar', 'imprimir', 'apagar', 'descargar', 'encender', 'reír', 'sonreír', 'llorar', 'lamentar', 'colgar', 'mandar', 'rezar', 'enviar', 'contactar', 'visitar', 'explorar', 'exhibir', 'experimentar', 'aprobar', 'regresar',
     'reservar', 'cantar', 'pintar', 'limpiar', 'barrer', 'cocinar', 'conducir', 'manejar', 'chocar', 'caminar', 'pasear', 'girar', 'doblar', 'comprar', 'dibujar', 'coleccionar', 'planear',
-    'completar', 'reunir', 'repartir', 'satisfacer', 'montar', 'navegar', 'asar', 'pescar', 'reparar', 'amueblar', 'decorar', 'llenar', 'vaciar', 'acompañar', 'guiar', 'conversar',
+    'completar', 'sumar', 'reunir', 'repartir', 'satisfacer', 'montar', 'navegar', 'asar', 'pescar', 'reparar', 'amueblar', 'decorar', 'llenar', 'vaciar', 'acompañar', 'guiar', 'conversar',
     'bromear', 'festejar', 'disfrutar', 'desayunar', 'fumar', 'odiar', 'preferir', 'coger', 'agarrar', 'elegir', 'descansar', 'estresar', 'relajarse', 'respirar', 'pesar', 'pesarse', 'doler', 'aliviar', 'costar',
     'llover', 'nevar', 'congelar', 'entrenar', 'nadar', 'esquiar', 'patinar', 'hacer snowboard', 'acampar',
 ] as const

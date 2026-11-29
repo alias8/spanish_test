@@ -1857,4 +1857,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something added at a specific time.', example: { spanish: 'ayer agregué tu número a mis contactos', english: 'yesterday I added your number to my contacts' } },
         imperfect: { description: 'Used for what someone used to add, or for background.', example: { spanish: 'mi abuela agregaba mucho ajo a la salsa', english: 'my grandmother used to add a lot of garlic to the sauce' } },
     },
+    sumar: {
+        summary: 'Sumar means "to add" or "to add up", for numbers and amounts: sumar dos números (to add two numbers), sumar los gastos (to add up the expenses). It can also mean "to total": las cuentas suman cien dólares (the bills total one hundred dollars). For adding one thing to another, like salt to a soup, use agregar or añadir instead. The reflexive sumarse a means "to join": me sumo al grupo (I\'m joining the group). The opposite is restar (to subtract), and the noun is la suma (a sum or addition). It is a completely regular -ar verb.',
+        present: { description: 'Used for what someone adds up now or habitually, or what amounts total.', example: { spanish: 'cada mes sumo todos mis gastos', english: 'every month I add up all my expenses' } },
+        preterite: { description: 'Used for something added up at a specific time.', example: { spanish: 'el mesero sumó mal la cuenta', english: 'the waiter added up the check wrong' } },
+        imperfect: { description: 'Used for what someone used to add up, or for background.', example: { spanish: 'de niño sumaba con los dedos', english: 'as a child I used to add on my fingers' } },
+    },
 }
