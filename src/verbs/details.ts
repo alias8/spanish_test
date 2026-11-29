@@ -1851,4 +1851,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something memorized at a specific time.', example: { spanish: 'anoche memoricé todo mi discurso', english: 'last night I memorized my whole speech' } },
         imperfect: { description: 'Used for what someone used to memorize, or for background.', example: { spanish: 'en la escuela memorizábamos poemas', english: 'in school we used to memorize poems' } },
     },
+    agregar: {
+        summary: 'Agregar means "to add", to put something in with something else: agregar sal a la sopa (to add salt to the soup), agregar un nombre a la lista (to add a name to the list). It is the usual word in Latin America, while añadir is more common in Spain. Both can also mean to add a comment when speaking: agregó que no tenía tiempo (she added that she didn\'t have time). For adding up numbers, use sumar instead. The only spelling change is g to gu before e, to keep the hard g sound: agregué (I added).',
+        present: { description: 'Used for what someone adds now or habitually.', example: { spanish: 'siempre agrego un poco de azúcar al café', english: 'I always add a little sugar to my coffee' } },
+        preterite: { description: 'Used for something added at a specific time.', example: { spanish: 'ayer agregué tu número a mis contactos', english: 'yesterday I added your number to my contacts' } },
+        imperfect: { description: 'Used for what someone used to add, or for background.', example: { spanish: 'mi abuela agregaba mucho ajo a la salsa', english: 'my grandmother used to add a lot of garlic to the sauce' } },
+    },
 }

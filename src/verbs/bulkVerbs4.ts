@@ -1969,4 +1969,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['memorizaba', 'I used to memorize'], ['memorizabas', 'you used to memorize'], ['memorizaba', 's/he used to memorize'],
         ['memorizábamos', 'we used to memorize'], ['memorizaban', 'they used to memorize'],
     ]),
+    simpleVerb('agregar', 'to add', [
+        ['agregar', 'to add'], ['agregado', 'added'], ['agregando', 'adding'],
+    ], [
+        ['agrego', 'I add'], ['agregas', 'you add'], ['agrega', 's/he adds'],
+        ['agregamos', 'we add'], ['agregan', 'they add'],
+    ], [
+        ['agregué', 'I added'], ['agregaste', 'you added'], ['agregó', 's/he added'],
+        ['agregamos', 'we added'], ['agregaron', 'they added'],
+    ], [
+        ['agregaba', 'I used to add'], ['agregabas', 'you used to add'], ['agregaba', 's/he used to add'],
+        ['agregábamos', 'we used to add'], ['agregaban', 'they used to add'],
+    ]),
 ]
