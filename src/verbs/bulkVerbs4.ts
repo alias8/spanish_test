@@ -2005,4 +2005,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['añadía', 'I used to add'], ['añadías', 'you used to add'], ['añadía', 's/he used to add'],
         ['añadíamos', 'we used to add'], ['añadían', 'they used to add'],
     ]),
+    simpleVerb('describir', 'to describe', [
+        ['describir', 'to describe'], ['descrito', 'described'], ['describiendo', 'describing'],
+    ], [
+        ['describo', 'I describe'], ['describes', 'you describe'], ['describe', 's/he describes'],
+        ['describimos', 'we describe'], ['describen', 'they describe'],
+    ], [
+        ['describí', 'I described'], ['describiste', 'you described'], ['describió', 's/he described'],
+        ['describimos', 'we described'], ['describieron', 'they described'],
+    ], [
+        ['describía', 'I used to describe'], ['describías', 'you used to describe'], ['describía', 's/he used to describe'],
+        ['describíamos', 'we used to describe'], ['describían', 'they used to describe'],
+    ]),
 ]

@@ -1869,4 +1869,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something added at a specific time.', example: { spanish: 'añadí dos huevos a la mezcla', english: 'I added two eggs to the mixture' } },
         imperfect: { description: 'Used for what someone used to add, or for background.', example: { spanish: 'el profesor siempre añadía más tarea los viernes', english: 'the teacher always used to add more homework on Fridays' } },
     },
+    describir: {
+        summary: 'Describir means "to describe", to say what someone or something is like: describir una foto (to describe a photo), describir a una persona (to describe a person, with the personal a). It is built from escribir (to write), so it conjugates the same way. Its past participle is irregular: descrito, as in he descrito el problema (I have described the problem). Everything else is regular. The noun is la descripción (description).',
+        present: { description: 'Used for what someone describes now or habitually.', example: { spanish: 'el libro describe la vida en el campo', english: 'the book describes life in the country' } },
+        preterite: { description: 'Used for something described at a specific time.', example: { spanish: 'la testigo describió al ladrón', english: 'the witness described the thief' } },
+        imperfect: { description: 'Used for what someone used to describe, or for background.', example: { spanish: 'en sus cartas describía los lugares que visitaba', english: 'in her letters she used to describe the places she visited' } },
+    },
 }
