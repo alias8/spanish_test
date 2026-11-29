@@ -2017,4 +2017,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['describía', 'I used to describe'], ['describías', 'you used to describe'], ['describía', 's/he used to describe'],
         ['describíamos', 'we used to describe'], ['describían', 'they used to describe'],
     ]),
+    simpleVerb('felicitar', 'to congratulate', [
+        ['felicitar', 'to congratulate'], ['felicitado', 'congratulated'], ['felicitando', 'congratulating'],
+    ], [
+        ['felicito', 'I congratulate'], ['felicitas', 'you congratulate'], ['felicita', 's/he congratulates'],
+        ['felicitamos', 'we congratulate'], ['felicitan', 'they congratulate'],
+    ], [
+        ['felicité', 'I congratulated'], ['felicitaste', 'you congratulated'], ['felicitó', 's/he congratulated'],
+        ['felicitamos', 'we congratulated'], ['felicitaron', 'they congratulated'],
+    ], [
+        ['felicitaba', 'I used to congratulate'], ['felicitabas', 'you used to congratulate'], ['felicitaba', 's/he used to congratulate'],
+        ['felicitábamos', 'we used to congratulate'], ['felicitaban', 'they used to congratulate'],
+    ]),
 ]

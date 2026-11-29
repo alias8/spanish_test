@@ -1875,4 +1875,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something described at a specific time.', example: { spanish: 'la testigo describió al ladrón', english: 'the witness described the thief' } },
         imperfect: { description: 'Used for what someone used to describe, or for background.', example: { spanish: 'en sus cartas describía los lugares que visitaba', english: 'in her letters she used to describe the places she visited' } },
     },
+    felicitar: {
+        summary: 'Felicitar means "to congratulate". It takes a direct object and the personal a: felicitar a la ganadora (to congratulate the winner), te felicito (I congratulate you, congratulations). The reason follows with por: te felicito por tu trabajo nuevo (congratulations on your new job). It is fully regular. Related words are ¡felicidades! and ¡felicitaciones! (congratulations!) and feliz (happy).',
+        present: { description: 'Used for congratulating someone now or habitually.', example: { spanish: 'te felicito por tu ascenso', english: 'I congratulate you on your promotion' } },
+        preterite: { description: 'Used for congratulating someone at a specific time.', example: { spanish: 'la jefa felicitó a todo el equipo', english: 'the boss congratulated the whole team' } },
+        imperfect: { description: 'Used for congratulating someone habitually in the past, or for background.', example: { spanish: 'mi abuelo siempre me felicitaba por mis notas', english: 'my grandfather always used to congratulate me on my grades' } },
+    },
 }
