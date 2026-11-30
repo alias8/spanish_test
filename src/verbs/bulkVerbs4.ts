@@ -2041,4 +2041,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['entregaba', 'I used to deliver'], ['entregabas', 'you used to deliver'], ['entregaba', 's/he used to deliver'],
         ['entregábamos', 'we used to deliver'], ['entregaban', 'they used to deliver'],
     ]),
+    simpleVerb('colorear', 'to color', [
+        ['colorear', 'to color'], ['coloreado', 'colored'], ['coloreando', 'coloring'],
+    ], [
+        ['coloreo', 'I color'], ['coloreas', 'you color'], ['colorea', 's/he colors'],
+        ['coloreamos', 'we color'], ['colorean', 'they color'],
+    ], [
+        ['coloreé', 'I colored'], ['coloreaste', 'you colored'], ['coloreó', 's/he colored'],
+        ['coloreamos', 'we colored'], ['colorearon', 'they colored'],
+    ], [
+        ['coloreaba', 'I used to color'], ['coloreabas', 'you used to color'], ['coloreaba', 's/he used to color'],
+        ['coloreábamos', 'we used to color'], ['coloreaban', 'they used to color'],
+    ]),
 ]

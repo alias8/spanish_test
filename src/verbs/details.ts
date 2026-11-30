@@ -1887,4 +1887,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something delivered or submitted at a specific time.', example: { spanish: 'entregué el informe ayer', english: 'I submitted the report yesterday' } },
         imperfect: { description: 'Used for what someone used to deliver or submit, or for background.', example: { spanish: 'siempre entregaba la tarea tarde', english: 'I always used to turn in my homework late' } },
     },
+    colorear: {
+        summary: 'Colorear means "to color" or "to color in": colorear un dibujo (to color in a drawing), un libro para colorear (a coloring book). The color follows with de: colorear el cielo de azul (to color the sky blue). Pintar (to paint) is also often used for coloring. It is fully regular: the stem is colore-, so the e stays before every ending, giving a double e in coloreé (I colored). It comes from el color (color).',
+        present: { description: 'Used for what someone colors now or habitually.', example: { spanish: 'la niña colorea el sol de amarillo', english: 'the girl colors the sun yellow' } },
+        preterite: { description: 'Used for something colored at a specific time.', example: { spanish: 'coloreé el mapa con lápices', english: 'I colored the map with pencils' } },
+        imperfect: { description: 'Used for what someone used to color, or for background.', example: { spanish: 'de niños coloreábamos todas las tardes', english: 'as children we used to color every afternoon' } },
+    },
 }
