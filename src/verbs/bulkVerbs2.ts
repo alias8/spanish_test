@@ -422,17 +422,17 @@ export const BULK_VERBS_2: VerbEntry[] = [
         ['mantenía', 'I used to maintain'], ['mantenías', 'you used to maintain'], ['mantenía', 's/he used to maintain'],
         ['manteníamos', 'we used to maintain'], ['mantenían', 'they used to maintain'],
     ]),
-    simpleVerb('resultar', 'to become, to turn out', [
-        ['resultar', 'to become'], ['resultado', 'become'], ['resultando', 'becoming'],
+    simpleVerb('resultar', 'to turn out, to end up, to become, to work', [
+        ['resultar', 'to turn out'], ['resultado', 'turned out'], ['resultando', 'turning out'],
     ], [
-        ['resulto', 'I become'], ['resultas', 'you become'], ['resulta', 's/he becomes'],
-        ['resultamos', 'we become'], ['resultan', 'they become'],
+        ['resulto', 'I turn out'], ['resultas', 'you turn out'], ['resulta', 's/he turns out'],
+        ['resultamos', 'we turn out'], ['resultan', 'they turn out'],
     ], [
-        ['resulté', 'I became'], ['resultaste', 'you became'], ['resultó', 's/he became'],
-        ['resultamos', 'we became'], ['resultaron', 'they became'],
+        ['resulté', 'I turned out'], ['resultaste', 'you turned out'], ['resultó', 's/he turned out'],
+        ['resultamos', 'we turned out'], ['resultaron', 'they turned out'],
     ], [
-        ['resultaba', 'I used to become'], ['resultabas', 'you used to become'], ['resultaba', 's/he used to become'],
-        ['resultábamos', 'we used to become'], ['resultaban', 'they used to become'],
+        ['resultaba', 'I used to turn out'], ['resultabas', 'you used to turn out'], ['resultaba', 's/he used to turn out'],
+        ['resultábamos', 'we used to turn out'], ['resultaban', 'they used to turn out'],
     ]),
     simpleVerb('leer', 'to read', [
         ['leer', 'to read'], ['leído', 'read'], ['leyendo', 'reading'],

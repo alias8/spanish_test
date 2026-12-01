@@ -315,10 +315,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         imperfect: { description: 'Used for something someone used to maintain or support.', example: { spanish: 'mantenía a su familia', english: 's/he used to support his/her family' } },
     },
     resultar: {
-        summary: 'Resultar means "to turn out" or "to result" — often used to describe how a situation ends up (resultó ser mentira, it turned out to be a lie). It is fully regular.',
-        present: { description: 'Used for how something turns out or results.', example: { spanish: 'resulta difícil', english: 'it turns out to be difficult' } },
-        preterite: { description: 'Used for how something turned out at a specific point.', example: { spanish: 'resultó ser cierto', english: 'it turned out to be true' } },
-        imperfect: { description: 'Used for how something used to turn out or result.', example: { spanish: 'siempre resultaba en un desastre', english: 'it always used to turn into a disaster' } },
+        summary: 'Resultar means "to turn out", describing how something ends up. With ser it reveals a fact: resultó ser mentira (it turned out to be a lie). Resulta que introduces surprising news: resulta que son hermanos (it turns out that they are siblings). With an adjective it can mean "to end up" or "to become": resultó herido (he ended up injured), el ruido resulta molesto (the noise becomes annoying). With me, te, le, etc., it describes how something seems to someone: me resulta difícil (I find it difficult). On its own it can mean "to work" or "to work out": el plan no resultó (the plan did not work). Resultar en means "to result in". For a machine working use funcionar, and for a job use trabajar. It is fully regular. The noun is el resultado (result).',
+        present: { description: 'Used for how something turns out, ends up, or seems to someone.', example: { spanish: 'resulta que la tienda está cerrada', english: 'it turns out that the store is closed' } },
+        preterite: { description: 'Used for how something turned out, ended up, or worked at a specific time.', example: { spanish: 'el truco resultó', english: 'the trick worked' } },
+        imperfect: { description: 'Used for how things used to turn out, or for background.', example: { spanish: 'las clases siempre resultaban interesantes', english: 'the classes always turned out to be interesting' } },
     },
     presentar: {
         summary: 'Presentar means "to present" (presentar un proyecto) and "to introduce" one person to another (te presento a mi hermano). It is fully regular.',
