@@ -2065,4 +2065,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['discutía', 'I used to argue'], ['discutías', 'you used to argue'], ['discutía', 's/he used to argue'],
         ['discutíamos', 'we used to argue'], ['discutían', 'they used to argue'],
     ]),
+    simpleVerb('refugiarse', 'to take shelter, to take refuge, to hide', [
+        ['refugiarse', 'to take shelter'], ['refugiado', 'taken shelter'], ['refugiando', 'taking shelter'],
+    ], [
+        ['me refugio', 'I take shelter'], ['te refugias', 'you take shelter'], ['se refugia', 's/he takes shelter'],
+        ['nos refugiamos', 'we take shelter'], ['se refugian', 'they take shelter'],
+    ], [
+        ['me refugié', 'I took shelter'], ['te refugiaste', 'you took shelter'], ['se refugió', 's/he took shelter'],
+        ['nos refugiamos', 'we took shelter'], ['se refugiaron', 'they took shelter'],
+    ], [
+        ['me refugiaba', 'I used to take shelter'], ['te refugiabas', 'you used to take shelter'], ['se refugiaba', 's/he used to take shelter'],
+        ['nos refugiábamos', 'we used to take shelter'], ['se refugiaban', 'they used to take shelter'],
+    ]),
 ]

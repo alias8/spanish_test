@@ -1899,4 +1899,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for an argument or discussion at a specific time.', example: { spanish: 'anoche discutí con mi novia', english: 'last night I had a fight with my girlfriend' } },
         imperfect: { description: 'Used for what people used to argue about, or for background.', example: { spanish: 'de niños discutíamos por el control remoto', english: 'as kids we used to fight over the remote control' } },
     },
+    refugiarse: {
+        summary: 'Refugiarse means "to take shelter" or "to take refuge", getting somewhere safe from danger or bad weather. The place takes en: nos refugiamos en un café cuando empezó a llover (we took shelter in a café when it started to rain). What you are escaping takes de: refugiarse de la lluvia (to take shelter from the rain). It is also used figuratively for finding comfort in something: se refugia en la música (s/he takes refuge in music). It is fully regular, and the i is never stressed, so there is no accent in me refugio. The noun is el refugio (shelter, refuge), and un refugiado is a refugee.',
+        present: { description: 'Used for taking shelter now or habitually.', example: { spanish: 'cuando hay tormenta, el perro se refugia debajo de la cama', english: 'when there is a storm, the dog hides under the bed' } },
+        preterite: { description: 'Used for taking shelter at a specific time.', example: { spanish: 'me refugié en el metro hasta que paró la lluvia', english: 'I took shelter in the subway until the rain stopped' } },
+        imperfect: { description: 'Used for where someone used to take refuge, or for background.', example: { spanish: 'de joven me refugiaba en los libros', english: 'when I was young I used to take refuge in books' } },
+    },
 }
