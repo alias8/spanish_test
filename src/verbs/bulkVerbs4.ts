@@ -2053,4 +2053,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['coloreaba', 'I used to color'], ['coloreabas', 'you used to color'], ['coloreaba', 's/he used to color'],
         ['coloreábamos', 'we used to color'], ['coloreaban', 'they used to color'],
     ]),
+    simpleVerb('discutir', 'to argue, to have a fight, to discuss', [
+        ['discutir', 'to argue'], ['discutido', 'argued'], ['discutiendo', 'arguing'],
+    ], [
+        ['discuto', 'I argue'], ['discutes', 'you argue'], ['discute', 's/he argues'],
+        ['discutimos', 'we argue'], ['discuten', 'they argue'],
+    ], [
+        ['discutí', 'I argued'], ['discutiste', 'you argued'], ['discutió', 's/he argued'],
+        ['discutimos', 'we argued'], ['discutieron', 'they argued'],
+    ], [
+        ['discutía', 'I used to argue'], ['discutías', 'you used to argue'], ['discutía', 's/he used to argue'],
+        ['discutíamos', 'we used to argue'], ['discutían', 'they used to argue'],
+    ]),
 ]

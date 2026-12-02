@@ -1893,4 +1893,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something colored at a specific time.', example: { spanish: 'coloreé el mapa con lápices', english: 'I colored the map with pencils' } },
         imperfect: { description: 'Used for what someone used to color, or for background.', example: { spanish: 'de niños coloreábamos todas las tardes', english: 'as children we used to color every afternoon' } },
     },
+    discutir: {
+        summary: 'Discutir most often means "to argue" or "to have a fight" (a verbal one): mis padres discuten mucho (my parents argue a lot). Use con for the other person and por or sobre for the topic: discutí con mi hermano por el dinero (I had a fight with my brother about money). It also means "to discuss", without any anger: discutir un plan (to discuss a plan), though hablar de or conversar sobre often sound more natural for a calm talk. A physical fight is pelear. It is fully regular. The noun is la discusión, which can mean an argument or a discussion.',
+        present: { description: 'Used for arguing or discussing now or habitually.', example: { spanish: 'siempre discutimos por tonterías', english: 'we always argue about silly things' } },
+        preterite: { description: 'Used for an argument or discussion at a specific time.', example: { spanish: 'anoche discutí con mi novia', english: 'last night I had a fight with my girlfriend' } },
+        imperfect: { description: 'Used for what people used to argue about, or for background.', example: { spanish: 'de niños discutíamos por el control remoto', english: 'as kids we used to fight over the remote control' } },
+    },
 }
