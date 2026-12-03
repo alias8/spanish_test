@@ -2125,4 +2125,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['programaba', 'I used to program'], ['programabas', 'you used to program'], ['programaba', 's/he used to program'],
         ['programábamos', 'we used to program'], ['programaban', 'they used to program'],
     ]),
+    simpleVerb('seleccionar', 'to select', [
+        ['seleccionar', 'to select'], ['seleccionado', 'selected'], ['seleccionando', 'selecting'],
+    ], [
+        ['selecciono', 'I select'], ['seleccionas', 'you select'], ['selecciona', 's/he selects'],
+        ['seleccionamos', 'we select'], ['seleccionan', 'they select'],
+    ], [
+        ['seleccioné', 'I selected'], ['seleccionaste', 'you selected'], ['seleccionó', 's/he selected'],
+        ['seleccionamos', 'we selected'], ['seleccionaron', 'they selected'],
+    ], [
+        ['seleccionaba', 'I used to select'], ['seleccionabas', 'you used to select'], ['seleccionaba', 's/he used to select'],
+        ['seleccionábamos', 'we used to select'], ['seleccionaban', 'they used to select'],
+    ]),
 ]

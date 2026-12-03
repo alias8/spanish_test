@@ -1929,4 +1929,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something programmed or scheduled at a specific time.', example: { spanish: 'programé la alarma para las seis', english: 'I set the alarm for six' } },
         imperfect: { description: 'Used for what someone used to program, or for background.', example: { spanish: 'en la universidad programábamos en Java', english: 'in college we used to program in Java' } },
     },
+    seleccionar: {
+        summary: 'Seleccionar means "to select", choosing carefully from a group: seleccionar a los mejores candidatos (to select the best candidates, with the personal a). It is the word for selecting on a screen: selecciona una opción (select an option). For everyday choices, elegir or escoger (to choose) are more common. It is fully regular, with a double c (cc) like the English "select" plus the -ción ending. The noun la selección means a selection, and also a national sports team: la selección de México (the Mexican national team).',
+        present: { description: 'Used for what someone selects now or habitually.', example: { spanish: 'el entrenador selecciona a los jugadores', english: 'the coach selects the players' } },
+        preterite: { description: 'Used for something selected at a specific time.', example: { spanish: 'seleccioné todo el texto y lo copié', english: 'I selected all the text and copied it' } },
+        imperfect: { description: 'Used for what someone used to select, or for background.', example: { spanish: 'mi abuela seleccionaba las mejores frutas del mercado', english: 'my grandma used to select the best fruit at the market' } },
+    },
 }
