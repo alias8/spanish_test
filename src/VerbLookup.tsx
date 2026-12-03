@@ -1,7 +1,8 @@
 import { Fragment, useEffect, useMemo, useState, type ReactNode } from 'react'
-import { INFINITIVE_ITEMS, TENSE_META, VERBS_BY_INFINITIVE, VERBS_BY_FORM, VERBS_BY_TRANSLATION, VERB_SEARCH_INDEX, type VerbEntry } from './verbs'
+import { AFFIRMATIVE_IMPERATIVE, INFINITIVE_ITEMS, NEGATIVE_IMPERATIVE, TENSE_META, VERBS_BY_INFINITIVE, VERBS_BY_FORM, VERBS_BY_TRANSLATION, VERB_SEARCH_INDEX, type VerbEntry } from './verbs'
 import type { CharRange } from './verbs/types'
 import { verbClassOf } from './verbs/irregularity'
+import ClampedText from './ClampedText'
 import { findMatchIndexes, matchesWordStart, normalize } from './utils'
 
 type MatchReason = 'conjugated' | 'translation' | 'partial'
@@ -129,6 +130,9 @@ function highlightMatches(text: string, query: string | undefined) {
 // Spanish text with its irregular letters in red, plus the search highlight on top. The two can
 // overlap, so each character gets both flags and runs of identical flags become one element.
 function renderSpanish(text: string, irregular: CharRange[] | undefined, query: string | undefined) {
+  // keep each form whole (nos preocupemos, me he levantado), so a line can only break at a " / "
+  // between two forms (me gusta / me gustan). Same length, so the ranges still line up.
+  text = text.split(' / ').map(part => part.replaceAll(' ', '\u00a0')).join(' / ')
   if (!irregular) return highlightMatches(text, query)
   const red = new Array<boolean>(text.length).fill(false)
   for (const [start, end] of irregular) red.fill(true, start, end)
@@ -170,18 +174,18 @@ function VerbDetail({ verb, matchedFrom, matchReason, highlight }: {
     const meta = TENSE_META[i]
     return (
       <>
-        <h3>{label} in the {meta.name}</h3>
+        <h3 title={`${label} in the ${meta.name}`}>{label} in the {meta.name}</h3>
         {tense.description && (
-          <p className="verb-summary">
+          <ClampedText className="verb-summary">
             {tense.description}
             {tense.example && (
               <> For example, "<em>{tense.example.spanish}</em>", meaning "<em>{tense.example.english}</em>".</>
             )}
             {' '}In Spanish, known as "{meta.spanishName}".
-          </p>
+          </ClampedText>
         )}
         <table className="verb-table">
-          {i !== 5 && (
+          {i !== NEGATIVE_IMPERATIVE && (
             <thead>
               <tr>
                 <th>Pronoun</th>
@@ -214,7 +218,7 @@ function VerbDetail({ verb, matchedFrom, matchReason, highlight }: {
             {matchReason === 'partial' && <>"{matchedFrom}" is a partial match for <strong>{verb.infinitive}</strong>.</>}
           </p>
         )}
-        {verb.summary && <p className="verb-summary">{highlightMatches(verb.summary, highlight)}</p>}
+        {verb.summary && <ClampedText className="verb-summary verb-summary-intro">{highlightMatches(verb.summary, highlight)}</ClampedText>}
         <table className="verb-table">
           <thead>
             <tr>
@@ -236,12 +240,12 @@ function VerbDetail({ verb, matchedFrom, matchReason, highlight }: {
         {verb.infinitiveForms.some(f => f.irregular) && <IrregularFootnote infinitive={verb.infinitive} />}
       </div>
 
-      {/* the two imperatives share the last box (and its header row and footnote), so the grid stays 3 x 2 */}
-      {verb.tenses.slice(0, 5).map((_, i) => (
-        <div className={i === 4 ? 'verb-box verb-box-imperative' : 'verb-box'} key={TENSE_META[i].name}>
+      {/* the two imperatives share the last box (and its header row and footnote), so the grid stays 4 x 2 */}
+      {verb.tenses.slice(0, NEGATIVE_IMPERATIVE).map((_, i) => (
+        <div className={i === AFFIRMATIVE_IMPERATIVE ? 'verb-box verb-box-imperative' : 'verb-box'} key={TENSE_META[i].name}>
           {renderTense(i)}
-          {i === 4 && renderTense(5)}
-          {(i === 4 ? verb.tenses.slice(4) : verb.tenses.slice(i, i + 1)).some(t => t.forms.some(f => f.irregular)) && (
+          {i === AFFIRMATIVE_IMPERATIVE && renderTense(NEGATIVE_IMPERATIVE)}
+          {(i === AFFIRMATIVE_IMPERATIVE ? verb.tenses.slice(AFFIRMATIVE_IMPERATIVE) : verb.tenses.slice(i, i + 1)).some(t => t.forms.some(f => f.irregular)) && (
             <IrregularFootnote infinitive={verb.infinitive} />
           )}
         </div>

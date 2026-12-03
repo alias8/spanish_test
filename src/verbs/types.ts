@@ -10,9 +10,17 @@ export const TENSE_META = [
     { name: 'Indicative Preterite', spanishName: 'El Pretérito Indefinido', pronouns: VERB_PRONOUNS },
     { name: 'Indicative Imperfect', spanishName: 'El Pretérito Imperfecto', pronouns: VERB_PRONOUNS },
     { name: 'Indicative Present Perfect', spanishName: 'El Pretérito Perfecto', pronouns: VERB_PRONOUNS },
+    { name: 'Indicative Conditional', spanishName: 'El Condicional Simple', pronouns: VERB_PRONOUNS },
+    { name: 'Present Subjunctive', spanishName: 'El Presente de Subjuntivo', pronouns: VERB_PRONOUNS },
     { name: 'Affirmative Imperative', spanishName: 'El Imperativo Afirmativo', pronouns: IMPERATIVE_PRONOUNS },
     { name: 'Negative Imperative', spanishName: 'El Imperativo Negativo', pronouns: IMPERATIVE_PRONOUNS },
 ] as const
+// positions in TENSE_META (and so in every verb's tenses) of the tenses that need special handling
+export const PRESENT_PERFECT = 3
+export const CONDITIONAL = 4
+export const PRESENT_SUBJUNCTIVE = 5
+export const AFFIRMATIVE_IMPERATIVE = 6
+export const NEGATIVE_IMPERATIVE = 7
 
 // [start, end) character offsets into `spanish` of letters that break the regular pattern,
 // computed in irregularity.ts (never hand-written)
@@ -29,6 +37,6 @@ export type VerbEntry = {
     translation: string
     summary?: string
     infinitiveForms: VerbInfoRow[] // aligned with INFINITIVE_ITEMS by index
-    tenses: VerbTense[] // aligned with TENSE_META by index; the imperatives (4 affirmative, 5 negative) are optional, always both or neither
+    tenses: VerbTense[] // aligned with TENSE_META by index; the imperatives (6 affirmative, 7 negative) are optional, always both or neither
 }
 export type VerbLookupScreen = { kind: 'verbs'; label: string }

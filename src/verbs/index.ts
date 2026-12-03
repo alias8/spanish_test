@@ -6,17 +6,19 @@ import { BULK_VERBS_4 } from './bulkVerbs4'
 import { VERB_DETAILS } from './details'
 import { buildImperatives } from './imperative'
 import { buildPresentPerfect } from './presentPerfect'
+import { buildConditional } from './conditional'
+import { buildPresentSubjunctive } from './subjunctive'
 import { markIrregularLetters } from './irregularity'
 import { normalize } from '../utils'
 
 export const VERBS: VerbEntry[] = [...BULK_VERBS_1, ...BULK_VERBS_2, ...BULK_VERBS_3, ...BULK_VERBS_4]
 
-// The present perfect and imperatives are generated rather than hand-written (see
-// presentPerfect.ts and imperative.ts). The length check keeps this idempotent, since dev
+// The present perfect, conditional, present subjunctive and imperatives are generated rather
+// than hand-written (see presentPerfect.ts, conditional.ts, subjunctive.ts and imperative.ts). The length check keeps this idempotent, since dev
 // hot-reload can re-run this module on the same verb objects.
 for (const verb of VERBS) {
     if (verb.tenses.length > 3) continue
-    verb.tenses.push(buildPresentPerfect(verb))
+    verb.tenses.push(buildPresentPerfect(verb), buildConditional(verb), buildPresentSubjunctive(verb))
     const imperatives = buildImperatives(verb)
     if (imperatives) verb.tenses.push(...imperatives)
     markIrregularLetters(verb)
@@ -29,7 +31,7 @@ for (const verb of VERBS) {
     const details = VERB_DETAILS[verb.infinitive]
     if (!details) continue
     verb.summary = details.summary
-    const [present, preterite, imperfect, presentPerfect, imperative] = verb.tenses
+    const [present, preterite, imperfect, presentPerfect, , , imperative] = verb.tenses
     Object.assign(present, details.present)
     Object.assign(preterite, details.preterite)
     Object.assign(imperfect, details.imperfect)

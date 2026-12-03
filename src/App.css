@@ -333,7 +333,7 @@ h1 {
 
 .verb-detail {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   grid-template-rows: repeat(2, 1fr);
   gap: 16px;
   width: 100%;
@@ -356,7 +356,11 @@ h1 {
   overflow-y: auto;
 }
 
+/* one line, cut off with "…" (the full heading is in its title tooltip) */
 .verb-box h3 {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
   margin: 0 0 8px;
   font-size: 1.3rem;
   font-family: var(--heading);
@@ -412,6 +416,11 @@ h1 {
   border-bottom: none;
 }
 
+/* pronouns never wrap (Spanish forms stay whole through non-breaking spaces, see VerbLookup.tsx) */
+.verb-table td:first-child {
+  white-space: nowrap;
+}
+
 .verb-table td.english {
   font-style: italic;
   color: var(--text);
@@ -427,6 +436,34 @@ h1 {
 .irregular-letters {
   color: #e5484d;
   font-weight: 600;
+}
+
+/* Descriptions are cut off with "…" so every box shows its whole table; hovering one shows the
+   rest in .clamped-overlay (see ClampedText.tsx). */
+.clamped {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: var(--clamp-lines, 2);
+  line-clamp: var(--clamp-lines, 2);
+  overflow: hidden;
+}
+
+/* the verb's intro box only has a three-row table, so its summary gets more room */
+.verb-summary-intro {
+  --clamp-lines: 7;
+}
+
+.clamped-overlay {
+  position: fixed;
+  z-index: 1000;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 8px 12px;
+  border: 1px solid var(--accent-border);
+  border-radius: 8px;
+  background: var(--bg);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  text-align: left;
 }
 
 .verb-footnote {
@@ -465,8 +502,12 @@ h1 {
     height: calc(100svh - 80px);
   }
 
+  .verb-detail {
+    gap: 12px;
+  }
+
   .verb-box {
-    padding: 12px 18px;
+    padding: 10px 14px;
   }
 
   .verb-box h3 {
@@ -490,12 +531,16 @@ h1 {
 
   .verb-table th {
     font-size: 0.65rem;
-    padding: 5px 8px;
+    padding: 4px 6px;
   }
 
   .verb-table td {
-    padding: 5px 8px;
+    padding: 4px 6px;
     font-size: 0.82rem;
+  }
+
+  .verb-table td.english {
+    font-size: 0.76rem;
   }
 
   .verb-footnote {
@@ -640,7 +685,7 @@ h1 {
 /* The last verb box holds two tables (affirmative and negative imperative), so it's
    tighter than the others. */
 .verb-box.verb-box-imperative {
-  padding: 8px 16px;
+  padding: 8px 14px;
 
   h3 {
     margin: 0 0 2px;
@@ -652,6 +697,7 @@ h1 {
   }
 
   .verb-summary {
+    --clamp-lines: 1;
     margin: 0 0 2px;
     font-size: 0.8rem;
     line-height: 130%;
@@ -677,8 +723,12 @@ h1 {
   }
 
   .verb-table td {
-    font-size: 0.9rem;
+    font-size: 0.82rem;
     line-height: 1.35;
+  }
+
+  .verb-table td.english {
+    font-size: 0.76rem;
   }
 
   .verb-footnote {

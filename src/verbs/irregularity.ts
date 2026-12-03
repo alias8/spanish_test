@@ -1,4 +1,4 @@
-import type { CharRange, VerbEntry } from './types'
+import { AFFIRMATIVE_IMPERATIVE, CONDITIONAL, NEGATIVE_IMPERATIVE, PRESENT_PERFECT, PRESENT_SUBJUNCTIVE, type CharRange, type VerbEntry } from './types'
 import { addStressAccent } from './imperative'
 
 // Works out which letters of each conjugated form are irregular, so they can be shown in red.
@@ -32,6 +32,13 @@ const ENDINGS: Record<VerbClass, string[][]> = {
         ['ía', 'ías', 'ía', 'íamos', 'ían'],
     ],
 }
+// the conditional's endings go on the whole infinitive (hablar-ía), so they're the same for every class
+const CONDITIONAL_ENDINGS = ['ía', 'ías', 'ía', 'íamos', 'ían']
+const SUBJUNCTIVE_ENDINGS: Record<VerbClass, string[]> = {
+    ar: ['e', 'es', 'e', 'emos', 'en'],
+    er: ['a', 'as', 'a', 'amos', 'an'],
+    ir: ['a', 'as', 'a', 'amos', 'an'],
+}
 // tú, usted, ustedes
 const IMPERATIVE_ENDINGS: Record<VerbClass, string[]> = { ar: ['a', 'e', 'en'], er: ['e', 'a', 'an'], ir: ['e', 'a', 'an'] }
 const NEGATIVE_IMPERATIVE_ENDINGS: Record<VerbClass, string[]> = { ar: ['es', 'e', 'en'], er: ['as', 'a', 'an'], ir: ['as', 'a', 'an'] }
@@ -39,9 +46,6 @@ const IMPERATIVE_PRONOUNS = ['te', 'se', 'se']
 // endings of the strong preterites (tuve, hizo, dijeron), which replace the stem *and* the ending
 const STRONG_PRETERITE_ENDINGS = [['e'], ['iste'], ['o'], ['imos'], ['ieron', 'eron']]
 const PRETERITE = 1
-const PRESENT_PERFECT = 3
-const IMPERATIVE = 4
-const NEGATIVE_IMPERATIVE = 5
 
 type VerbShape = { stem: string; cls: VerbClass; reflexive: boolean; tail: string[] }
 
@@ -133,17 +137,18 @@ export function markIrregularLetters(verb: VerbEntry) {
                 regularFor = () => regularParticiple(shape)
             } else if (t === NEGATIVE_IMPERATIVE) {
                 regularFor = () => ({ stem, ending: NEGATIVE_IMPERATIVE_ENDINGS[cls][person] })
-            } else if (t === IMPERATIVE) {
+            } else if (t === AFFIRMATIVE_IMPERATIVE) {
                 const ending = IMPERATIVE_ENDINGS[cls][person]
                 // a reflexive command's written accent is regular (levántate), so it's part of the pattern
                 const full = shape.reflexive ? addStressAccent(stem + ending) + IMPERATIVE_PRONOUNS[person] : stem + ending
                 regularFor = () => ({ stem: full.slice(0, stem.length), ending: full.slice(stem.length) })
             } else {
                 // gustar-style "me gusta / me gustan": the parts are the él and ellos forms
-                const endings = ENDINGS[cls][t]
+                const endings = t === CONDITIONAL ? CONDITIONAL_ENDINGS : t === PRESENT_SUBJUNCTIVE ? SUBJUNCTIVE_ENDINGS[cls] : ENDINGS[cls][t]
+                const regularStem = t === CONDITIONAL ? stem + cls : stem
                 regularFor = part => {
                     const p = form.spanish.includes(' / ') ? [2, 4][part] : person
-                    return { stem, ending: endings[p], altEndings: t === PRETERITE ? STRONG_PRETERITE_ENDINGS[p] : undefined }
+                    return { stem: regularStem, ending: endings[p], altEndings: t === PRETERITE ? STRONG_PRETERITE_ENDINGS[p] : undefined }
                 }
             }
             form.irregular = markForm(form.spanish, regularFor, tail)

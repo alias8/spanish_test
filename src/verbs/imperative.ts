@@ -53,7 +53,7 @@ export function addStressAccent(word: string): string {
     return word.slice(0, pos) + (ACCENTED[word[pos]] ?? word[pos]) + word.slice(pos + 1)
 }
 
-function presentSubjunctive(yo: string, isAr: boolean): string {
+export function presentSubjunctive(yo: string, isAr: boolean): string {
     const stem = yo.slice(0, -1)
     if (!isAr) return stem + 'a'
     if (stem.endsWith('gu')) return stem.slice(0, -2) + 'güe'
