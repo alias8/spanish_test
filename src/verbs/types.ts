@@ -2,9 +2,9 @@ export type ConjugationEntry = { id: string; stem: string; ending: string }
 export type ConjugationRow = { pronoun: string; cells: ConjugationEntry[] }
 export type ConjugationScreen = { kind: 'conjugation'; label: string; description: string; verbs: string[]; rows: ConjugationRow[] }
 
-export const VERB_PRONOUNS = ['Yo', 'Tú', 'Él / Usted', 'Nosotros', 'Ellos / Ustedes'] as const
+export const VERB_PRONOUNS = ['Yo', 'Tú', 'Él / Ud.', 'Nosotros', 'Ellos / Uds.'] as const
 export const INFINITIVE_ITEMS = ['Infinitive', 'Past participle', 'Gerund'] as const
-export const IMPERATIVE_PRONOUNS = ['Tú', 'Usted', 'Ustedes'] as const
+export const IMPERATIVE_PRONOUNS = ['Tú', 'Ud.', 'Uds.'] as const
 export const TENSE_META = [
     { name: 'Indicative Present', spanishName: 'El Presente', pronouns: VERB_PRONOUNS },
     { name: 'Indicative Preterite', spanishName: 'El Pretérito Indefinido', pronouns: VERB_PRONOUNS },
