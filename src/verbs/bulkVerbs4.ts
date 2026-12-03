@@ -2101,4 +2101,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['me alegraba', 'I used to be glad'], ['te alegrabas', 'you used to be glad'], ['se alegraba', 's/he used to be glad'],
         ['nos alegrábamos', 'we used to be glad'], ['se alegraban', 'they used to be glad'],
     ]),
+    simpleVerb('fotografiar', 'to photograph, to take a picture of', [
+        ['fotografiar', 'to photograph'], ['fotografiado', 'photographed'], ['fotografiando', 'photographing'],
+    ], [
+        ['fotografío', 'I photograph'], ['fotografías', 'you photograph'], ['fotografía', 's/he photographs'],
+        ['fotografiamos', 'we photograph'], ['fotografían', 'they photograph'],
+    ], [
+        ['fotografié', 'I photographed'], ['fotografiaste', 'you photographed'], ['fotografió', 's/he photographed'],
+        ['fotografiamos', 'we photographed'], ['fotografiaron', 'they photographed'],
+    ], [
+        ['fotografiaba', 'I used to photograph'], ['fotografiabas', 'you used to photograph'], ['fotografiaba', 's/he used to photograph'],
+        ['fotografiábamos', 'we used to photograph'], ['fotografiaban', 'they used to photograph'],
+    ]),
 ]

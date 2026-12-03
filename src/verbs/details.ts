@@ -1917,4 +1917,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for feeling glad at a specific moment, often when hearing news.', example: { spanish: 'nos alegramos mucho cuando nació el bebé', english: 'we were so happy when the baby was born' } },
         imperfect: { description: 'Used for being glad about something in the past, or for background.', example: { spanish: 'mi abuela siempre se alegraba de vernos', english: 'my grandma was always happy to see us' } },
     },
+    fotografiar: {
+        summary: 'Fotografiar means "to photograph" or "to take a picture of": fotografiar paisajes (to photograph landscapes). It is a bit formal, and in everyday speech people usually say sacar una foto or tomar una foto (to take a photo): ¿me sacas una foto? (can you take a picture of me?). It is regular except for a written accent: in the present, the i is stressed in every form except nosotros, so it takes an accent (fotografío, fotografías, fotografía, fotografían), just like enviar. The noun la fotografía means both "photograph" and "photography", and el fotógrafo is a photographer.',
+        present: { description: 'Used for what someone photographs now or habitually.', example: { spanish: 'mi tía fotografía bodas los fines de semana', english: 'my aunt photographs weddings on weekends' } },
+        preterite: { description: 'Used for something photographed at a specific time.', example: { spanish: 'fotografié el atardecer desde la playa', english: 'I photographed the sunset from the beach' } },
+        imperfect: { description: 'Used for what someone used to photograph, or for background.', example: { spanish: 'de joven fotografiaba todo lo que veía', english: 'when I was young I used to photograph everything I saw' } },
+    },
 }
