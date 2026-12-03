@@ -2089,4 +2089,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['alegraba', 'I used to cheer up'], ['alegrabas', 'you used to cheer up'], ['alegraba', 's/he used to cheer up'],
         ['alegrábamos', 'we used to cheer up'], ['alegraban', 'they used to cheer up'],
     ]),
+    simpleVerb('alegrarse', 'to be happy, to be glad', [
+        ['alegrarse', 'to be glad'], ['alegrado', 'been glad'], ['alegrando', 'being glad'],
+    ], [
+        ['me alegro', 'I am glad'], ['te alegras', 'you are glad'], ['se alegra', 's/he is glad'],
+        ['nos alegramos', 'we are glad'], ['se alegran', 'they are glad'],
+    ], [
+        ['me alegré', 'I was glad'], ['te alegraste', 'you were glad'], ['se alegró', 's/he was glad'],
+        ['nos alegramos', 'we were glad'], ['se alegraron', 'they were glad'],
+    ], [
+        ['me alegraba', 'I used to be glad'], ['te alegrabas', 'you used to be glad'], ['se alegraba', 's/he used to be glad'],
+        ['nos alegrábamos', 'we used to be glad'], ['se alegraban', 'they used to be glad'],
+    ]),
 ]

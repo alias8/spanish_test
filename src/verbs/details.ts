@@ -1911,4 +1911,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for cheering someone up at a specific time.', example: { spanish: 'el regalo alegró a los niños', english: 'the gift made the kids happy' } },
         imperfect: { description: 'Used for what used to make someone happy, or for background.', example: { spanish: 'su risa siempre nos alegraba el día', english: 'her laugh always used to brighten our day' } },
     },
+    alegrarse: {
+        summary: 'Alegrarse means "to be happy" or "to be glad" about something. The cause takes de: me alegro de verte (I am glad to see you), se alegró de la noticia (s/he was happy about the news). Me alegro on its own is a very common reply to good news, like "I am glad" or "good for you", and me alegro mucho means "I am so happy for you". With de que, the next verb goes in the subjunctive: me alegro de que estés aquí (I am glad that you are here). Compare alegrar, where the thing makes someone happy: me alegra verte means almost the same as me alegro de verte. It is fully regular. It comes from alegre (happy), and the noun is la alegría (joy).',
+        present: { description: 'Used for being glad about something now.', example: { spanish: 'me alegro de que te guste', english: 'I am glad that you like it' } },
+        preterite: { description: 'Used for feeling glad at a specific moment, often when hearing news.', example: { spanish: 'nos alegramos mucho cuando nació el bebé', english: 'we were so happy when the baby was born' } },
+        imperfect: { description: 'Used for being glad about something in the past, or for background.', example: { spanish: 'mi abuela siempre se alegraba de vernos', english: 'my grandma was always happy to see us' } },
+    },
 }
