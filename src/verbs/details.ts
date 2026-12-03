@@ -1905,4 +1905,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for taking shelter at a specific time.', example: { spanish: 'me refugié en el metro hasta que paró la lluvia', english: 'I took shelter in the subway until the rain stopped' } },
         imperfect: { description: 'Used for where someone used to take refuge, or for background.', example: { spanish: 'de joven me refugiaba en los libros', english: 'when I was young I used to take refuge in books' } },
     },
+    alegrar: {
+        summary: 'Alegrar means "to make happy" or "to cheer up" someone else: tu visita alegró a mi abuela (your visit made my grandma happy). Like gustar, it is often used with me, te, le, etc., and the thing that brings joy as the subject: me alegra verte (it makes me happy to see you). It also means to brighten up a place: las flores alegran la casa (the flowers brighten up the house). The reflexive alegrarse means "to be glad" and takes de: me alegro de verte (I am glad to see you), and me alegro is a common way to say "I am glad" or "good for you". It is fully regular. It comes from alegre (happy), and the noun is la alegría (joy).',
+        present: { description: 'Used for what makes someone happy now or habitually.', example: { spanish: 'me alegra mucho tu noticia', english: 'your news makes me very happy' } },
+        preterite: { description: 'Used for cheering someone up at a specific time.', example: { spanish: 'el regalo alegró a los niños', english: 'the gift made the kids happy' } },
+        imperfect: { description: 'Used for what used to make someone happy, or for background.', example: { spanish: 'su risa siempre nos alegraba el día', english: 'her laugh always used to brighten our day' } },
+    },
 }

@@ -2077,4 +2077,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['me refugiaba', 'I used to take shelter'], ['te refugiabas', 'you used to take shelter'], ['se refugiaba', 's/he used to take shelter'],
         ['nos refugiábamos', 'we used to take shelter'], ['se refugiaban', 'they used to take shelter'],
     ]),
+    simpleVerb('alegrar', 'to make happy, to cheer up', [
+        ['alegrar', 'to cheer up'], ['alegrado', 'cheered up'], ['alegrando', 'cheering up'],
+    ], [
+        ['alegro', 'I cheer up'], ['alegras', 'you cheer up'], ['alegra', 's/he cheers up'],
+        ['alegramos', 'we cheer up'], ['alegran', 'they cheer up'],
+    ], [
+        ['alegré', 'I cheered up'], ['alegraste', 'you cheered up'], ['alegró', 's/he cheered up'],
+        ['alegramos', 'we cheered up'], ['alegraron', 'they cheered up'],
+    ], [
+        ['alegraba', 'I used to cheer up'], ['alegrabas', 'you used to cheer up'], ['alegraba', 's/he used to cheer up'],
+        ['alegrábamos', 'we used to cheer up'], ['alegraban', 'they used to cheer up'],
+    ]),
 ]
