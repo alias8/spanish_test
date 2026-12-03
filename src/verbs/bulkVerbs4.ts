@@ -2113,4 +2113,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['fotografiaba', 'I used to photograph'], ['fotografiabas', 'you used to photograph'], ['fotografiaba', 's/he used to photograph'],
         ['fotografiábamos', 'we used to photograph'], ['fotografiaban', 'they used to photograph'],
     ]),
+    simpleVerb('programar', 'to program, to schedule, to set', [
+        ['programar', 'to program'], ['programado', 'programmed'], ['programando', 'programming'],
+    ], [
+        ['programo', 'I program'], ['programas', 'you program'], ['programa', 's/he programs'],
+        ['programamos', 'we program'], ['programan', 'they program'],
+    ], [
+        ['programé', 'I programmed'], ['programaste', 'you programmed'], ['programó', 's/he programmed'],
+        ['programamos', 'we programmed'], ['programaron', 'they programmed'],
+    ], [
+        ['programaba', 'I used to program'], ['programabas', 'you used to program'], ['programaba', 's/he used to program'],
+        ['programábamos', 'we used to program'], ['programaban', 'they used to program'],
+    ]),
 ]

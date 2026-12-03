@@ -1923,4 +1923,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something photographed at a specific time.', example: { spanish: 'fotografié el atardecer desde la playa', english: 'I photographed the sunset from the beach' } },
         imperfect: { description: 'Used for what someone used to photograph, or for background.', example: { spanish: 'de joven fotografiaba todo lo que veía', english: 'when I was young I used to photograph everything I saw' } },
     },
+    programar: {
+        summary: 'Programar means "to program", both writing software (programar en Python, to program in Python) and setting up a device: programar la alarma (to set the alarm), programar la lavadora (to set the washing machine). It also means "to schedule" or "to plan" an event: programar una reunión para el lunes (to schedule a meeting for Monday). It is fully regular. The noun el programa means a program (software, TV, or an event schedule), and a programmer is un programador or una programadora.',
+        present: { description: 'Used for what someone programs or schedules now or habitually.', example: { spanish: 'mi hermana programa videojuegos', english: 'my sister programs video games' } },
+        preterite: { description: 'Used for something programmed or scheduled at a specific time.', example: { spanish: 'programé la alarma para las seis', english: 'I set the alarm for six' } },
+        imperfect: { description: 'Used for what someone used to program, or for background.', example: { spanish: 'en la universidad programábamos en Java', english: 'in college we used to program in Java' } },
+    },
 }
