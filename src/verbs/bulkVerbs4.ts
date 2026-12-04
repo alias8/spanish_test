@@ -2185,4 +2185,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['simplificaba', 'I used to simplify'], ['simplificabas', 'you used to simplify'], ['simplificaba', 's/he used to simplify'],
         ['simplificábamos', 'we used to simplify'], ['simplificaban', 'they used to simplify'],
     ]),
+    simpleVerb('comentar', 'to comment, to mention, to discuss', [
+        ['comentar', 'to comment'], ['comentado', 'commented'], ['comentando', 'commenting'],
+    ], [
+        ['comento', 'I comment'], ['comentas', 'you comment'], ['comenta', 's/he comments'],
+        ['comentamos', 'we comment'], ['comentan', 'they comment'],
+    ], [
+        ['comenté', 'I commented'], ['comentaste', 'you commented'], ['comentó', 's/he commented'],
+        ['comentamos', 'we commented'], ['comentaron', 'they commented'],
+    ], [
+        ['comentaba', 'I used to comment'], ['comentabas', 'you used to comment'], ['comentaba', 's/he used to comment'],
+        ['comentábamos', 'we used to comment'], ['comentaban', 'they used to comment'],
+    ]),
 ]

@@ -1959,4 +1959,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something simplified at a specific time.', example: { spanish: 'simplifiqué la explicación para los niños', english: 'I simplified the explanation for the kids' } },
         imperfect: { description: 'Used for what someone used to simplify, or for background.', example: { spanish: 'mi profesora siempre simplificaba los temas difíciles', english: 'my teacher always used to simplify difficult topics' } },
     },
+    comentar: {
+        summary: 'Comentar means "to comment" or "to remark", and it is also a very common way to say "to mention" or "to tell" someone something in passing: me comentó que se mudaba (s/he mentioned to me that s/he was moving). It also means "to discuss" or "to talk over": comentar una película (to talk about a movie), and posting a comment online is comentar una publicación. The noun is el comentario (comment, remark). It is fully regular, so watch it next to comenzar (to begin), which looks similar but is stem-changing.',
+        present: { description: 'Used for commenting on or mentioning something now or as a habit.', example: { spanish: 'siempre comenta mis fotos', english: 's/he always comments on my photos' } },
+        preterite: { description: 'Used for something mentioned or remarked on at a specific time.', example: { spanish: 'le comenté el problema a mi jefe', english: 'I mentioned the problem to my boss' } },
+        imperfect: { description: 'Used for what someone used to comment on, or for background.', example: { spanish: 'después de clase comentábamos las noticias', english: 'after class we used to talk about the news' } },
+    },
 }
