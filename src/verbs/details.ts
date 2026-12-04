@@ -1935,4 +1935,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something selected at a specific time.', example: { spanish: 'seleccioné todo el texto y lo copié', english: 'I selected all the text and copied it' } },
         imperfect: { description: 'Used for what someone used to select, or for background.', example: { spanish: 'mi abuela seleccionaba las mejores frutas del mercado', english: 'my grandma used to select the best fruit at the market' } },
     },
+    avergonzarse: {
+        summary: 'Avergonzarse means "to be ashamed" or "to be embarrassed". The cause takes de: me avergüenzo de lo que dije (I am ashamed of what I said). In everyday speech, people more often say me da vergüenza (it embarrasses me) or tengo vergüenza (I am embarrassed), from the noun la vergüenza (shame, embarrassment), and the adjective is avergonzado/a. Don\'t confuse it with embarazada, which means "pregnant", not "embarrassed". Without se, avergonzar means to embarrass or shame someone else. It is o→ue stem-changing in the present, written üe so the u is still pronounced (me avergüenzo), but not in the nosotros form (nos avergonzamos), and the z becomes c before e in the yo preterite (me avergoncé).',
+        present: { description: 'Used for feeling ashamed or embarrassed now.', example: { spanish: 'me avergüenzo de mi error', english: 'I am ashamed of my mistake' } },
+        preterite: { description: 'Used for feeling ashamed at a specific moment.', example: { spanish: 'se avergonzó cuando todos lo miraron', english: 'he got embarrassed when everyone looked at him' } },
+        imperfect: { description: 'Used for shame or embarrassment felt over a period in the past.', example: { spanish: 'de niño me avergonzaba hablar en público', english: 'as a kid I used to be embarrassed to speak in public' } },
+    },
 }

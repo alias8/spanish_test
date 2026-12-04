@@ -11,10 +11,11 @@ import { presentSubjunctive } from './imperative'
 
 const OVERRIDES: Record<string, string> = { ser: 'sea', estar: 'esté', ir: 'vaya', dar: 'dé', saber: 'sepa', haber: 'haya' }
 
-// [changed, original, -ir nosotros] stem changes the present can make, tried in order. The last
+// [changed, original, -ir nosotros] stem changes the present can make, tried in order (üe is
+// o→ue after g, as in avergüenzo → avergoncemos). The last
 // two only add an accent (envío, reúno), so -ir verbs undo them fully (reunamos).
 const STEM_CHANGES: [changed: string, original: string, irNosotros: string | null][] = [
-    ['ie', 'e', 'i'], ['ue', 'o', 'u'], ['ue', 'u', null], ['i', 'e', 'i'], ['í', 'e', 'i'], ['í', 'i', null], ['ú', 'u', null],
+    ['ie', 'e', 'i'], ['ue', 'o', 'u'], ['üe', 'o', null], ['ue', 'u', null], ['i', 'e', 'i'], ['í', 'e', 'i'], ['í', 'i', null], ['ú', 'u', null],
 ]
 
 function stripAccents(word: string): string {

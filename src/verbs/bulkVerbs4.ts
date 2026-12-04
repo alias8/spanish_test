@@ -2137,4 +2137,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['seleccionaba', 'I used to select'], ['seleccionabas', 'you used to select'], ['seleccionaba', 's/he used to select'],
         ['seleccionábamos', 'we used to select'], ['seleccionaban', 'they used to select'],
     ]),
+    simpleVerb('avergonzarse', 'to be ashamed, to be embarrassed', [
+        ['avergonzarse', 'to be ashamed'], ['avergonzado', 'been ashamed'], ['avergonzando', 'being ashamed'],
+    ], [
+        ['me avergüenzo', 'I am ashamed'], ['te avergüenzas', 'you are ashamed'], ['se avergüenza', 's/he is ashamed'],
+        ['nos avergonzamos', 'we are ashamed'], ['se avergüenzan', 'they are ashamed'],
+    ], [
+        ['me avergoncé', 'I was ashamed'], ['te avergonzaste', 'you were ashamed'], ['se avergonzó', 's/he was ashamed'],
+        ['nos avergonzamos', 'we were ashamed'], ['se avergonzaron', 'they were ashamed'],
+    ], [
+        ['me avergonzaba', 'I used to be ashamed'], ['te avergonzabas', 'you used to be ashamed'], ['se avergonzaba', 's/he used to be ashamed'],
+        ['nos avergonzábamos', 'we used to be ashamed'], ['se avergonzaban', 'they used to be ashamed'],
+    ]),
 ]
