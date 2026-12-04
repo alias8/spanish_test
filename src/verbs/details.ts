@@ -1941,4 +1941,16 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for feeling ashamed at a specific moment.', example: { spanish: 'se avergonzó cuando todos lo miraron', english: 'he got embarrassed when everyone looked at him' } },
         imperfect: { description: 'Used for shame or embarrassment felt over a period in the past.', example: { spanish: 'de niño me avergonzaba hablar en público', english: 'as a kid I used to be embarrassed to speak in public' } },
     },
+    vacunar: {
+        summary: 'Vacunar means "to vaccinate", used for the person or organization giving the vaccine, or for getting someone else vaccinated: la enfermera vacunó a los niños (the nurse vaccinated the kids), hay que vacunar al perro (we have to get the dog vaccinated). What it protects against takes contra: vacunar contra el sarampión (to vaccinate against measles). For getting vaccinated yourself, use vacunarse. The noun is la vacuna (vaccine, or a shot), and someone who is vaccinated is vacunado/a. It is fully regular.',
+        present: { description: 'Used for vaccinating someone now or as a routine.', example: { spanish: 'en esta clínica vacunan a los perros gratis', english: 'at this clinic they vaccinate dogs for free' } },
+        preterite: { description: 'Used for a vaccination given at a specific time.', example: { spanish: 'la enfermera me vacunó en el brazo izquierdo', english: 'the nurse vaccinated me in my left arm' } },
+        imperfect: { description: 'Used for vaccinations that used to happen regularly, or for background.', example: { spanish: 'en mi escuela vacunaban a todos los niños cada año', english: 'at my school they used to vaccinate all the kids every year' } },
+    },
+    vacunarse: {
+        summary: 'Vacunarse means "to get vaccinated", and it is the everyday way to talk about yourself or others getting a vaccine: me vacuné ayer (I got vaccinated yesterday), ¿ya te vacunaste? (have you gotten vaccinated yet?). What it protects against takes contra: vacunarse contra la gripe (to get vaccinated against the flu). Compare vacunar, for the person giving the vaccine: la enfermera me vacunó (the nurse vaccinated me). The noun is la vacuna (vaccine, or a shot), and ¿estás vacunado? means "are you vaccinated?". It is fully regular.',
+        present: { description: 'Used for getting vaccinated now or as a habit.', example: { spanish: 'me vacuno contra la gripe todos los otoños', english: 'I get vaccinated against the flu every fall' } },
+        preterite: { description: 'Used for getting vaccinated at a specific time.', example: { spanish: 'nos vacunamos antes del viaje', english: 'we got vaccinated before the trip' } },
+        imperfect: { description: 'Used for vaccinations someone used to get, or for background.', example: { spanish: 'de niño me vacunaba cada año antes de empezar la escuela', english: 'as a kid I used to get vaccinated every year before school started' } },
+    },
 }

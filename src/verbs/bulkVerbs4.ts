@@ -2149,4 +2149,28 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['me avergonzaba', 'I used to be ashamed'], ['te avergonzabas', 'you used to be ashamed'], ['se avergonzaba', 's/he used to be ashamed'],
         ['nos avergonzábamos', 'we used to be ashamed'], ['se avergonzaban', 'they used to be ashamed'],
     ]),
+    simpleVerb('vacunar', 'to vaccinate', [
+        ['vacunar', 'to vaccinate'], ['vacunado', 'vaccinated'], ['vacunando', 'vaccinating'],
+    ], [
+        ['vacuno', 'I vaccinate'], ['vacunas', 'you vaccinate'], ['vacuna', 's/he vaccinates'],
+        ['vacunamos', 'we vaccinate'], ['vacunan', 'they vaccinate'],
+    ], [
+        ['vacuné', 'I vaccinated'], ['vacunaste', 'you vaccinated'], ['vacunó', 's/he vaccinated'],
+        ['vacunamos', 'we vaccinated'], ['vacunaron', 'they vaccinated'],
+    ], [
+        ['vacunaba', 'I used to vaccinate'], ['vacunabas', 'you used to vaccinate'], ['vacunaba', 's/he used to vaccinate'],
+        ['vacunábamos', 'we used to vaccinate'], ['vacunaban', 'they used to vaccinate'],
+    ]),
+    simpleVerb('vacunarse', 'to get vaccinated', [
+        ['vacunarse', 'to get vaccinated'], ['vacunado', 'gotten vaccinated'], ['vacunando', 'getting vaccinated'],
+    ], [
+        ['me vacuno', 'I get vaccinated'], ['te vacunas', 'you get vaccinated'], ['se vacuna', 's/he gets vaccinated'],
+        ['nos vacunamos', 'we get vaccinated'], ['se vacunan', 'they get vaccinated'],
+    ], [
+        ['me vacuné', 'I got vaccinated'], ['te vacunaste', 'you got vaccinated'], ['se vacunó', 's/he got vaccinated'],
+        ['nos vacunamos', 'we got vaccinated'], ['se vacunaron', 'they got vaccinated'],
+    ], [
+        ['me vacunaba', 'I used to get vaccinated'], ['te vacunabas', 'you used to get vaccinated'], ['se vacunaba', 's/he used to get vaccinated'],
+        ['nos vacunábamos', 'we used to get vaccinated'], ['se vacunaban', 'they used to get vaccinated'],
+    ]),
 ]
