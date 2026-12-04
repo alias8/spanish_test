@@ -2197,4 +2197,28 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['comentaba', 'I used to comment'], ['comentabas', 'you used to comment'], ['comentaba', 's/he used to comment'],
         ['comentábamos', 'we used to comment'], ['comentaban', 'they used to comment'],
     ]),
+    simpleVerb('corregir', 'to correct', [
+        ['corregir', 'to correct'], ['corregido', 'corrected'], ['corrigiendo', 'correcting'],
+    ], [
+        ['corrijo', 'I correct'], ['corriges', 'you correct'], ['corrige', 's/he corrects'],
+        ['corregimos', 'we correct'], ['corrigen', 'they correct'],
+    ], [
+        ['corregí', 'I corrected'], ['corregiste', 'you corrected'], ['corrigió', 's/he corrected'],
+        ['corregimos', 'we corrected'], ['corrigieron', 'they corrected'],
+    ], [
+        ['corregía', 'I used to correct'], ['corregías', 'you used to correct'], ['corregía', 's/he used to correct'],
+        ['corregíamos', 'we used to correct'], ['corregían', 'they used to correct'],
+    ]),
+    simpleVerb('acertar', 'to get right, to guess correctly, to hit (a target)', [
+        ['acertar', 'to get it right'], ['acertado', 'gotten it right'], ['acertando', 'getting it right'],
+    ], [
+        ['acierto', 'I get it right'], ['aciertas', 'you get it right'], ['acierta', 's/he gets it right'],
+        ['acertamos', 'we get it right'], ['aciertan', 'they get it right'],
+    ], [
+        ['acerté', 'I got it right'], ['acertaste', 'you got it right'], ['acertó', 's/he got it right'],
+        ['acertamos', 'we got it right'], ['acertaron', 'they got it right'],
+    ], [
+        ['acertaba', 'I used to get it right'], ['acertabas', 'you used to get it right'], ['acertaba', 's/he used to get it right'],
+        ['acertábamos', 'we used to get it right'], ['acertaban', 'they used to get it right'],
+    ]),
 ]

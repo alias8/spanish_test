@@ -1965,4 +1965,16 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something mentioned or remarked on at a specific time.', example: { spanish: 'le comenté el problema a mi jefe', english: 'I mentioned the problem to my boss' } },
         imperfect: { description: 'Used for what someone used to comment on, or for background.', example: { spanish: 'después de clase comentábamos las noticias', english: 'after class we used to talk about the news' } },
     },
+    corregir: {
+        summary: 'Corregir means "to correct": fixing mistakes (corregir un error), grading schoolwork (la profesora corrige los exámenes, the teacher grades the tests), or correcting a person: corrígeme si me equivoco (correct me if I am wrong). The noun is la corrección, and correcto/a means "correct". It combines two changes: it is e→i stem-changing like pedir (corrijo, corriges, corrigió, corrigiendo), and the g becomes j before o and a to keep the same sound (corrijo, corrija).',
+        present: { description: 'Used for correcting something now or as a habit.', example: { spanish: 'siempre corrijo mis correos antes de enviarlos', english: 'I always correct my emails before sending them' } },
+        preterite: { description: 'Used for a correction made at a specific time.', example: { spanish: 'el profesor corrigió mi pronunciación', english: 'the teacher corrected my pronunciation' } },
+        imperfect: { description: 'Used for what someone used to correct, or for background.', example: { spanish: 'mi madre me corregía cuando hablaba mal', english: 'my mom used to correct me when I spoke badly' } },
+    },
+    acertar: {
+        summary: 'Acertar means "to get it right": guessing correctly (¡acertaste!, you got it!), getting an answer right (acerté todas las preguntas, I got all the questions right), or making a good choice (acertaste con el regalo, you picked the perfect gift). It also means "to hit" a target: acertar en el blanco (to hit the bullseye). The opposite is equivocarse (to be wrong), and the noun el acierto means a good call or a right answer. It is e→ie stem-changing in the present (acierto, aciertas, acierta, aciertan), but not in the nosotros form (acertamos).',
+        present: { description: 'Used for getting something right now or as a habit.', example: { spanish: 'en los exámenes de opción múltiple casi siempre acierto', english: 'on multiple-choice tests I almost always get it right' } },
+        preterite: { description: 'Used for getting something right at a specific moment.', example: { spanish: 'acertaste, es mi color favorito', english: 'you guessed right, it is my favorite color' } },
+        imperfect: { description: 'Used for what someone used to get right, or for background.', example: { spanish: 'mi abuelo siempre acertaba el tiempo que iba a hacer', english: 'my grandpa always used to guess the weather right' } },
+    },
 }
