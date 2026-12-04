@@ -1953,4 +1953,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for getting vaccinated at a specific time.', example: { spanish: 'nos vacunamos antes del viaje', english: 'we got vaccinated before the trip' } },
         imperfect: { description: 'Used for vaccinations someone used to get, or for background.', example: { spanish: 'de niño me vacunaba cada año antes de empezar la escuela', english: 'as a kid I used to get vaccinated every year before school started' } },
     },
+    simplificar: {
+        summary: 'Simplificar means "to simplify", making something easier or less complicated: simplificar el proceso (to simplify the process), simplificar una fracción (to reduce a fraction, in math). It comes from simple, and the noun is la simplificación. It is regular apart from a spelling change (c→qu) in the yo preterite (simplifiqué), needed to keep the hard "c" sound before an "e".',
+        present: { description: 'Used for simplifying something now or as a habit.', example: { spanish: 'esta aplicación simplifica mucho el trabajo', english: 'this app makes the work a lot simpler' } },
+        preterite: { description: 'Used for something simplified at a specific time.', example: { spanish: 'simplifiqué la explicación para los niños', english: 'I simplified the explanation for the kids' } },
+        imperfect: { description: 'Used for what someone used to simplify, or for background.', example: { spanish: 'mi profesora siempre simplificaba los temas difíciles', english: 'my teacher always used to simplify difficult topics' } },
+    },
 }

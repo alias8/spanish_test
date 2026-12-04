@@ -8,7 +8,7 @@ const FREQUENCY_ORDER = [
     'recordar', 'olvidar', 'terminar', 'permitir', 'conseguir', 'comenzar', 'servir', 'sacar', 'quitar', 'tirar', 'necesitar', 'requerir', 'exigir', 'jugar', 'cerrar',
     'contar', 'mirar', 'tratar', 'intentar', 'cambiar', 'leer', 'caer', 'caerse', 'traer', 'morir', 'entrar', 'subir', 'bajar', 'existir', 'durar',
     'mantener', 'sostener', 'guardar', 'resultar', 'presentar', 'ofrecer', 'ofrecerse', 'entregar', 'mostrar', 'mover', 'levantar', 'crear', 'abrir', 'considerar', 'oír', 'escuchar', 'acabar', 'convertir', 'ganar',
-    'formar', 'partir', 'aceptar', 'acordar', 'ceder', 'realizar', 'suponer', 'convenir', 'comprender', 'lograr', 'desear', 'explicar', 'describir', 'discutir', 'evitar', 'resolver', 'preguntar', 'tocar',
+    'formar', 'partir', 'aceptar', 'acordar', 'ceder', 'realizar', 'suponer', 'convenir', 'comprender', 'lograr', 'desear', 'explicar', 'simplificar', 'describir', 'discutir', 'evitar', 'resolver', 'preguntar', 'tocar',
     'reconocer', 'estudiar', 'alcanzar', 'nacer', 'crecer', 'amanecer', 'anochecer', 'dirigir', 'correr', 'saltar', 'utilizar', 'pagar', 'vender', 'contratar', 'alquilar', 'compartir', 'ayudar', 'socorrer', 'apoyar', 'aconsejar', 'perdonar', 'respetar', 'comer', 'dormir',
     'usar', 'recoger', 'cargar', 'soler', 'parecer', 'sonar', 'decidir', 'insistir', 'producir', 'diseñar', 'programar', 'causar', 'ocurrir', 'desaparecer', 'probar', 'revisar', 'gustar', 'faltar', 'molestar', 'sentarse', 'ponerse', 'acercarse', 'amar',
     'encantar', 'sorprender', 'alegrar', 'alegrarse', 'invitar', 'felicitar', 'regalar', 'brindar', 'enseñar', 'aprender', 'practicar', 'esforzarse', 'quedarse', 'mudarse', 'acordarse', 'almorzar', 'acostarse', 'despertar', 'despertarse', 'levantarse',

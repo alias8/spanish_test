@@ -2173,4 +2173,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['me vacunaba', 'I used to get vaccinated'], ['te vacunabas', 'you used to get vaccinated'], ['se vacunaba', 's/he used to get vaccinated'],
         ['nos vacunábamos', 'we used to get vaccinated'], ['se vacunaban', 'they used to get vaccinated'],
     ]),
+    simpleVerb('simplificar', 'to simplify', [
+        ['simplificar', 'to simplify'], ['simplificado', 'simplified'], ['simplificando', 'simplifying'],
+    ], [
+        ['simplifico', 'I simplify'], ['simplificas', 'you simplify'], ['simplifica', 's/he simplifies'],
+        ['simplificamos', 'we simplify'], ['simplifican', 'they simplify'],
+    ], [
+        ['simplifiqué', 'I simplified'], ['simplificaste', 'you simplified'], ['simplificó', 's/he simplified'],
+        ['simplificamos', 'we simplified'], ['simplificaron', 'they simplified'],
+    ], [
+        ['simplificaba', 'I used to simplify'], ['simplificabas', 'you used to simplify'], ['simplificaba', 's/he used to simplify'],
+        ['simplificábamos', 'we used to simplify'], ['simplificaban', 'they used to simplify'],
+    ]),
 ]
