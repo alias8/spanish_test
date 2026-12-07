@@ -2245,4 +2245,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['ordenaba', 'I used to sort'], ['ordenabas', 'you used to sort'], ['ordenaba', 's/he used to sort'],
         ['ordenábamos', 'we used to sort'], ['ordenaban', 'they used to sort'],
     ]),
+    simpleVerb('calcular', 'to calculate, to estimate', [
+        ['calcular', 'to calculate'], ['calculado', 'calculated'], ['calculando', 'calculating'],
+    ], [
+        ['calculo', 'I calculate'], ['calculas', 'you calculate'], ['calcula', 's/he calculates'],
+        ['calculamos', 'we calculate'], ['calculan', 'they calculate'],
+    ], [
+        ['calculé', 'I calculated'], ['calculaste', 'you calculated'], ['calculó', 's/he calculated'],
+        ['calculamos', 'we calculated'], ['calcularon', 'they calculated'],
+    ], [
+        ['calculaba', 'I used to calculate'], ['calculabas', 'you used to calculate'], ['calculaba', 's/he used to calculate'],
+        ['calculábamos', 'we used to calculate'], ['calculaban', 'they used to calculate'],
+    ]),
 ]

@@ -1989,4 +1989,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something sorted, tidied or ordered at a specific time.', example: { spanish: 'ordenamos la cocina después de la fiesta', english: 'we cleaned up the kitchen after the party' } },
         imperfect: { description: 'Used for what someone used to sort or tidy, or for background.', example: { spanish: 'de niño, ordenaba mis juguetes por color', english: 'as a kid, I used to sort my toys by color' } },
     },
+    calcular: {
+        summary: 'Calcular means "to calculate": working out a number (calcular el precio total, to calculate the total price; calcular la propina, to figure out the tip). It is also very common for "to estimate" or "to reckon": calculo que llegamos en una hora (I figure we will get there in an hour), and ¿cuántos años le calculas? (how old do you think s/he is?). The noun el cálculo means a calculation (and also "calculus" in math), and la calculadora is a calculator. Watch the stress: calculo (I calculate) vs. cálculo (calculation). It is fully regular.',
+        present: { description: 'Used for calculating or estimating something now or as a habit.', example: { spanish: 'calculo que el viaje dura unas tres horas', english: 'I figure the trip takes about three hours' } },
+        preterite: { description: 'Used for something calculated at a specific time.', example: { spanish: 'calculamos la propina entre todos', english: 'we figured out the tip together' } },
+        imperfect: { description: 'Used for what someone used to calculate, or for background.', example: { spanish: 'mi abuelo calculaba todo de cabeza, sin calculadora', english: 'my grandpa used to calculate everything in his head, without a calculator' } },
+    },
 }
