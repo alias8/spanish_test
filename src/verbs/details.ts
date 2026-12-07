@@ -1983,4 +1983,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for a rehearsal or practice at a specific time.', example: { spanish: 'ensayé la presentación tres veces anoche', english: 'I rehearsed the presentation three times last night' } },
         imperfect: { description: 'Used for what someone used to rehearse, or for background.', example: { spanish: 'cuando era niña, ensayaba en el coro de la escuela', english: 'when I was a girl, I used to rehearse with the school choir' } },
     },
+    ordenar: {
+        summary: 'Ordenar means "to sort" or "to put in order": ordenar alfabéticamente (to sort alphabetically), ordenar de mayor a menor (to sort from highest to lowest). It is also the everyday word for "to tidy up" a space: ordena tu cuarto (clean up your room). It can mean "to order" in the sense of giving a command (el jefe ordenó cerrar la tienda, the boss ordered the store closed), and in Latin America also "to order" food (¿qué vas a ordenar?, what are you going to order?), where Spain uses pedir. The noun el orden means order/tidiness, la orden means a command, and ordenado/a means tidy or organized. The noun el ordenador is "computer" in Spain. It is fully regular.',
+        present: { description: 'Used for sorting or tidying something now or as a habit.', example: { spanish: 'siempre ordeno mis archivos por fecha', english: 'I always sort my files by date' } },
+        preterite: { description: 'Used for something sorted, tidied or ordered at a specific time.', example: { spanish: 'ordenamos la cocina después de la fiesta', english: 'we cleaned up the kitchen after the party' } },
+        imperfect: { description: 'Used for what someone used to sort or tidy, or for background.', example: { spanish: 'de niño, ordenaba mis juguetes por color', english: 'as a kid, I used to sort my toys by color' } },
+    },
 }

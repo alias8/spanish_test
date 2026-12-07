@@ -2233,4 +2233,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['ensayaba', 'I used to rehearse'], ['ensayabas', 'you used to rehearse'], ['ensayaba', 's/he used to rehearse'],
         ['ensayábamos', 'we used to rehearse'], ['ensayaban', 'they used to rehearse'],
     ]),
+    simpleVerb('ordenar', 'to sort, to put in order, to tidy, to order', [
+        ['ordenar', 'to sort'], ['ordenado', 'sorted'], ['ordenando', 'sorting'],
+    ], [
+        ['ordeno', 'I sort'], ['ordenas', 'you sort'], ['ordena', 's/he sorts'],
+        ['ordenamos', 'we sort'], ['ordenan', 'they sort'],
+    ], [
+        ['ordené', 'I sorted'], ['ordenaste', 'you sorted'], ['ordenó', 's/he sorted'],
+        ['ordenamos', 'we sorted'], ['ordenaron', 'they sorted'],
+    ], [
+        ['ordenaba', 'I used to sort'], ['ordenabas', 'you used to sort'], ['ordenaba', 's/he used to sort'],
+        ['ordenábamos', 'we used to sort'], ['ordenaban', 'they used to sort'],
+    ]),
 ]
