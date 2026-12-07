@@ -2221,4 +2221,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['acertaba', 'I used to get it right'], ['acertabas', 'you used to get it right'], ['acertaba', 's/he used to get it right'],
         ['acertábamos', 'we used to get it right'], ['acertaban', 'they used to get it right'],
     ]),
+    simpleVerb('ensayar', 'to rehearse, to practice, to test', [
+        ['ensayar', 'to rehearse'], ['ensayado', 'rehearsed'], ['ensayando', 'rehearsing'],
+    ], [
+        ['ensayo', 'I rehearse'], ['ensayas', 'you rehearse'], ['ensaya', 's/he rehearses'],
+        ['ensayamos', 'we rehearse'], ['ensayan', 'they rehearse'],
+    ], [
+        ['ensayé', 'I rehearsed'], ['ensayaste', 'you rehearsed'], ['ensayó', 's/he rehearsed'],
+        ['ensayamos', 'we rehearsed'], ['ensayaron', 'they rehearsed'],
+    ], [
+        ['ensayaba', 'I used to rehearse'], ['ensayabas', 'you used to rehearse'], ['ensayaba', 's/he used to rehearse'],
+        ['ensayábamos', 'we used to rehearse'], ['ensayaban', 'they used to rehearse'],
+    ]),
 ]

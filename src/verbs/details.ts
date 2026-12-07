@@ -1977,4 +1977,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for getting something right at a specific moment.', example: { spanish: 'acertaste, es mi color favorito', english: 'you guessed right, it is my favorite color' } },
         imperfect: { description: 'Used for what someone used to get right, or for background.', example: { spanish: 'mi abuelo siempre acertaba el tiempo que iba a hacer', english: 'my grandpa always used to guess the weather right' } },
     },
+    ensayar: {
+        summary: 'Ensayar means "to rehearse": practicing a play, a song or a speech before performing it (ensayar una obra de teatro, to rehearse a play; la banda ensaya los sábados, the band rehearses on Saturdays). It also means "to practice" or "to try out" something before doing it for real: ensayar una entrevista (to practice for an interview), and in science "to test" (ensayar un medicamento, to test a drug). The noun el ensayo means a rehearsal, but also an essay or a trial/test: el ensayo general is the dress rehearsal. It is fully regular; the y simply stays in every form (ensayo, ensayé, ensayando).',
+        present: { description: 'Used for rehearsing now or as a habit.', example: { spanish: 'ensayamos todos los martes antes del concierto', english: 'we rehearse every Tuesday before the concert' } },
+        preterite: { description: 'Used for a rehearsal or practice at a specific time.', example: { spanish: 'ensayé la presentación tres veces anoche', english: 'I rehearsed the presentation three times last night' } },
+        imperfect: { description: 'Used for what someone used to rehearse, or for background.', example: { spanish: 'cuando era niña, ensayaba en el coro de la escuela', english: 'when I was a girl, I used to rehearse with the school choir' } },
+    },
 }
