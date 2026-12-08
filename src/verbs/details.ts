@@ -1995,4 +1995,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something calculated at a specific time.', example: { spanish: 'calculamos la propina entre todos', english: 'we figured out the tip together' } },
         imperfect: { description: 'Used for what someone used to calculate, or for background.', example: { spanish: 'mi abuelo calculaba todo de cabeza, sin calculadora', english: 'my grandpa used to calculate everything in his head, without a calculator' } },
     },
+    dudar: {
+        summary: 'Dudar means "to doubt": dudo que venga (I doubt s/he will come). Because it expresses doubt, dudar que is followed by the subjunctive (dudo que sea verdad, I doubt it is true), but no dudar que usually takes the indicative, since the doubt is gone (no dudo que es verdad, I do not doubt it is true). Dudar de means "to doubt" a person or thing (dudo de su palabra, I doubt his/her word), and dudar en + infinitive means "to hesitate" to do something: no dudes en llamarme (do not hesitate to call me). The noun la duda means a doubt or a question: tengo una duda (I have a question), sin duda (without a doubt). It is fully regular.',
+        present: { description: 'Used for doubting something now or as a habit.', example: { spanish: 'dudo que llueva mañana', english: 'I doubt it will rain tomorrow' } },
+        preterite: { description: 'Used for a doubt or hesitation at a specific moment.', example: { spanish: 'no dudé ni un segundo en aceptar el trabajo', english: 'I did not hesitate for a second to accept the job' } },
+        imperfect: { description: 'Used for what someone used to doubt, or for background.', example: { spanish: 'al principio dudaba de mí mismo', english: 'at first I used to doubt myself' } },
+    },
 }

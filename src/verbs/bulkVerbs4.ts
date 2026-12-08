@@ -2257,4 +2257,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['calculaba', 'I used to calculate'], ['calculabas', 'you used to calculate'], ['calculaba', 's/he used to calculate'],
         ['calculábamos', 'we used to calculate'], ['calculaban', 'they used to calculate'],
     ]),
+    simpleVerb('dudar', 'to doubt', [
+        ['dudar', 'to doubt'], ['dudado', 'doubted'], ['dudando', 'doubting'],
+    ], [
+        ['dudo', 'I doubt'], ['dudas', 'you doubt'], ['duda', 's/he doubts'],
+        ['dudamos', 'we doubt'], ['dudan', 'they doubt'],
+    ], [
+        ['dudé', 'I doubted'], ['dudaste', 'you doubted'], ['dudó', 's/he doubted'],
+        ['dudamos', 'we doubted'], ['dudaron', 'they doubted'],
+    ], [
+        ['dudaba', 'I used to doubt'], ['dudabas', 'you used to doubt'], ['dudaba', 's/he used to doubt'],
+        ['dudábamos', 'we used to doubt'], ['dudaban', 'they used to doubt'],
+    ]),
 ]
