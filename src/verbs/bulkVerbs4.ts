@@ -2281,4 +2281,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['aplicaba', 'I used to apply'], ['aplicabas', 'you used to apply'], ['aplicaba', 's/he used to apply'],
         ['aplicábamos', 'we used to apply'], ['aplicaban', 'they used to apply'],
     ]),
+    simpleVerb('regar', 'to water (plants)', [
+        ['regar', 'to water'], ['regado', 'watered'], ['regando', 'watering'],
+    ], [
+        ['riego', 'I water'], ['riegas', 'you water'], ['riega', 's/he waters'],
+        ['regamos', 'we water'], ['riegan', 'they water'],
+    ], [
+        ['regué', 'I watered'], ['regaste', 'you watered'], ['regó', 's/he watered'],
+        ['regamos', 'we watered'], ['regaron', 'they watered'],
+    ], [
+        ['regaba', 'I used to water'], ['regabas', 'you used to water'], ['regaba', 's/he used to water'],
+        ['regábamos', 'we used to water'], ['regaban', 'they used to water'],
+    ]),
 ]

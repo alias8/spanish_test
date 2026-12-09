@@ -2007,4 +2007,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something applied at a specific time.', example: { spanish: 'la tienda me aplicó un descuento del diez por ciento', english: 'the store gave me a ten percent discount' } },
         imperfect: { description: 'Used for what someone used to apply, or for background.', example: { spanish: 'mi mamá me aplicaba crema cada verano', english: 'my mom used to put lotion on me every summer' } },
     },
+    regar: {
+        summary: 'Regar means "to water" plants, a garden, or a lawn: regar las plantas (to water the plants), regar el jardín (to water the yard). Farmers use it for irrigating fields too, and the noun is el riego (watering, irrigation). Informally, regarla in Spain means "to mess up" or "to blow it". It is e→ie stem-changing in the present (riego, riegas, riega, riegan), but not in the nosotros form (regamos), and the g becomes gu before e in the yo preterite (regué) to keep the hard "g" sound.',
+        present: { description: 'Used for watering now or as a routine.', example: { spanish: 'riego las plantas dos veces por semana', english: 'I water the plants twice a week' } },
+        preterite: { description: 'Used for watering at a specific time.', example: { spanish: '¿regaste el jardín antes de salir?', english: 'did you water the yard before leaving?' } },
+        imperfect: { description: 'Used for what someone used to water, or for background.', example: { spanish: 'mi abuelo regaba sus tomates todas las mañanas', english: 'my grandpa used to water his tomatoes every morning' } },
+    },
 }
