@@ -2293,4 +2293,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['regaba', 'I used to water'], ['regabas', 'you used to water'], ['regaba', 's/he used to water'],
         ['regábamos', 'we used to water'], ['regaban', 'they used to water'],
     ]),
+    simpleVerb('plantar', 'to plant', [
+        ['plantar', 'to plant'], ['plantado', 'planted'], ['plantando', 'planting'],
+    ], [
+        ['planto', 'I plant'], ['plantas', 'you plant'], ['planta', 's/he plants'],
+        ['plantamos', 'we plant'], ['plantan', 'they plant'],
+    ], [
+        ['planté', 'I planted'], ['plantaste', 'you planted'], ['plantó', 's/he planted'],
+        ['plantamos', 'we planted'], ['plantaron', 'they planted'],
+    ], [
+        ['plantaba', 'I used to plant'], ['plantabas', 'you used to plant'], ['plantaba', 's/he used to plant'],
+        ['plantábamos', 'we used to plant'], ['plantaban', 'they used to plant'],
+    ]),
 ]

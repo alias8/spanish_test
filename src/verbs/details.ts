@@ -2013,4 +2013,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for watering at a specific time.', example: { spanish: '¿regaste el jardín antes de salir?', english: 'did you water the yard before leaving?' } },
         imperfect: { description: 'Used for what someone used to water, or for background.', example: { spanish: 'mi abuelo regaba sus tomates todas las mañanas', english: 'my grandpa used to water his tomatoes every morning' } },
     },
+    plantar: {
+        summary: 'Plantar means "to plant" — a tree, a flower, or seeds in the ground: plantar un árbol (to plant a tree), plantar tomates en el jardín (to plant tomatoes in the yard). For seeds specifically, sembrar (to sow) is also common. The noun la planta means "plant", and also "floor" of a building (la planta baja, the ground floor). Informally, plantar a alguien means "to stand someone up" or "to dump" them: me plantó en el restaurante (s/he stood me up at the restaurant). It is fully regular.',
+        present: { description: 'Used for planting now or as a habit.', example: { spanish: 'cada primavera planto flores en el balcón', english: 'every spring I plant flowers on the balcony' } },
+        preterite: { description: 'Used for something planted at a specific time.', example: { spanish: 'plantamos un árbol cuando nació nuestra hija', english: 'we planted a tree when our daughter was born' } },
+        imperfect: { description: 'Used for what someone used to plant, or for background.', example: { spanish: 'mi abuela plantaba lechugas y zanahorias en su huerto', english: 'my grandma used to plant lettuce and carrots in her vegetable garden' } },
+    },
 }
