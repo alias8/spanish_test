@@ -2001,4 +2001,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for a doubt or hesitation at a specific moment.', example: { spanish: 'no dudé ni un segundo en aceptar el trabajo', english: 'I did not hesitate for a second to accept the job' } },
         imperfect: { description: 'Used for what someone used to doubt, or for background.', example: { spanish: 'al principio dudaba de mí mismo', english: 'at first I used to doubt myself' } },
     },
+    aplicar: {
+        summary: 'Aplicar means "to apply" — a rule, a method, a discount, or a cream or paint to a surface: aplicar la ley (to apply the law), aplicar un descuento (to apply a discount). Reflexive aplicarse means "to apply to" or "to be applicable": la regla se aplica a todos (the rule applies to everyone). Careful: to apply for a job or a program is usually solicitar or postular, not aplicar, although aplicar a is heard in Latin America. The noun la aplicación means "application", including an app on your phone. It has a spelling change in the yo preterite (apliqué) to keep the hard "c" sound.',
+        present: { description: 'Used for applying something now or as a habit.', example: { spanish: 'siempre aplico lo que aprendo en clase', english: 'I always apply what I learn in class' } },
+        preterite: { description: 'Used for something applied at a specific time.', example: { spanish: 'la tienda me aplicó un descuento del diez por ciento', english: 'the store gave me a ten percent discount' } },
+        imperfect: { description: 'Used for what someone used to apply, or for background.', example: { spanish: 'mi mamá me aplicaba crema cada verano', english: 'my mom used to put lotion on me every summer' } },
+    },
 }

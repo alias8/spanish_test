@@ -2269,4 +2269,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['dudaba', 'I used to doubt'], ['dudabas', 'you used to doubt'], ['dudaba', 's/he used to doubt'],
         ['dudábamos', 'we used to doubt'], ['dudaban', 'they used to doubt'],
     ]),
+    simpleVerb('aplicar', 'to apply', [
+        ['aplicar', 'to apply'], ['aplicado', 'applied'], ['aplicando', 'applying'],
+    ], [
+        ['aplico', 'I apply'], ['aplicas', 'you apply'], ['aplica', 's/he applies'],
+        ['aplicamos', 'we apply'], ['aplican', 'they apply'],
+    ], [
+        ['apliqué', 'I applied'], ['aplicaste', 'you applied'], ['aplicó', 's/he applied'],
+        ['aplicamos', 'we applied'], ['aplicaron', 'they applied'],
+    ], [
+        ['aplicaba', 'I used to apply'], ['aplicabas', 'you used to apply'], ['aplicaba', 's/he used to apply'],
+        ['aplicábamos', 'we used to apply'], ['aplicaban', 'they used to apply'],
+    ]),
 ]
