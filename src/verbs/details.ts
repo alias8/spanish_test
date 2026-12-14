@@ -2019,4 +2019,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something planted at a specific time.', example: { spanish: 'plantamos un árbol cuando nació nuestra hija', english: 'we planted a tree when our daughter was born' } },
         imperfect: { description: 'Used for what someone used to plant, or for background.', example: { spanish: 'mi abuela plantaba lechugas y zanahorias en su huerto', english: 'my grandma used to plant lettuce and carrots in her vegetable garden' } },
     },
+    hornear: {
+        summary: 'Hornear means "to bake" — to cook something in the oven: hornear pan (to bake bread), hornear un pastel (to bake a cake). It comes from el horno (the oven), and the related nouns are el panadero / la panadera (the baker) and la panadería (the bakery). For roasting meat, asar is also common. It is fully regular; note the double e in horneé (I baked).',
+        present: { description: 'Used for baking now or as a habit.', example: { spanish: 'los domingos horneo galletas con mis hijos', english: 'on Sundays I bake cookies with my kids' } },
+        preterite: { description: 'Used for something baked at a specific time.', example: { spanish: 'mi hermana horneó un pastel para mi cumpleaños', english: 'my sister baked a cake for my birthday' } },
+        imperfect: { description: 'Used for what someone used to bake, or for background.', example: { spanish: 'mi abuela horneaba pan todas las mañanas', english: 'my grandma used to bake bread every morning' } },
+    },
 }

@@ -2305,4 +2305,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['plantaba', 'I used to plant'], ['plantabas', 'you used to plant'], ['plantaba', 's/he used to plant'],
         ['plantábamos', 'we used to plant'], ['plantaban', 'they used to plant'],
     ]),
+    simpleVerb('hornear', 'to bake', [
+        ['hornear', 'to bake'], ['horneado', 'baked'], ['horneando', 'baking'],
+    ], [
+        ['horneo', 'I bake'], ['horneas', 'you bake'], ['hornea', 's/he bakes'],
+        ['horneamos', 'we bake'], ['hornean', 'they bake'],
+    ], [
+        ['horneé', 'I baked'], ['horneaste', 'you baked'], ['horneó', 's/he baked'],
+        ['horneamos', 'we baked'], ['hornearon', 'they baked'],
+    ], [
+        ['horneaba', 'I used to bake'], ['horneabas', 'you used to bake'], ['horneaba', 's/he used to bake'],
+        ['horneábamos', 'we used to bake'], ['horneaban', 'they used to bake'],
+    ]),
 ]
