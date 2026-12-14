@@ -2317,4 +2317,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['horneaba', 'I used to bake'], ['horneabas', 'you used to bake'], ['horneaba', 's/he used to bake'],
         ['horneábamos', 'we used to bake'], ['horneaban', 'they used to bake'],
     ]),
+    simpleVerb('borrar', 'to delete, to erase', [
+        ['borrar', 'to delete'], ['borrado', 'deleted'], ['borrando', 'deleting'],
+    ], [
+        ['borro', 'I delete'], ['borras', 'you delete'], ['borra', 's/he deletes'],
+        ['borramos', 'we delete'], ['borran', 'they delete'],
+    ], [
+        ['borré', 'I deleted'], ['borraste', 'you deleted'], ['borró', 's/he deleted'],
+        ['borramos', 'we deleted'], ['borraron', 'they deleted'],
+    ], [
+        ['borraba', 'I used to delete'], ['borrabas', 'you used to delete'], ['borraba', 's/he used to delete'],
+        ['borrábamos', 'we used to delete'], ['borraban', 'they used to delete'],
+    ]),
 ]

@@ -2025,4 +2025,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something baked at a specific time.', example: { spanish: 'mi hermana horneó un pastel para mi cumpleaños', english: 'my sister baked a cake for my birthday' } },
         imperfect: { description: 'Used for what someone used to bake, or for background.', example: { spanish: 'mi abuela horneaba pan todas las mañanas', english: 'my grandma used to bake bread every morning' } },
     },
+    borrar: {
+        summary: 'Borrar means "to delete" or "to erase": borrar un archivo (to delete a file), borrar un mensaje (to delete a message), borrar la pizarra (to erase the whiteboard). On computers and phones the Delete key and button are often labeled Borrar or Eliminar; eliminar is a slightly more formal synonym. The noun la goma de borrar (or el borrador) means "eraser", and un borrador is also "a draft" of an email or document. It is fully regular.',
+        present: { description: 'Used for deleting now or as a habit.', example: { spanish: 'siempre borro los correos que no necesito', english: 'I always delete the emails I don\'t need' } },
+        preterite: { description: 'Used for something deleted at a specific time.', example: { spanish: '¿borraste las fotos de la fiesta?', english: 'did you delete the photos from the party?' } },
+        imperfect: { description: 'Used for what someone used to delete or erase, or for background.', example: { spanish: 'la maestra borraba la pizarra al final de cada clase', english: 'the teacher used to erase the board at the end of every class' } },
+    },
 }
