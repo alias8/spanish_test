@@ -2401,4 +2401,28 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['cometía', 'I used to commit'], ['cometías', 'you used to commit'], ['cometía', 's/he used to commit'],
         ['cometíamos', 'we used to commit'], ['cometían', 'they used to commit'],
     ]),
+    simpleVerb('calentar', 'to heat, to warm up', [
+        ['calentar', 'to heat'], ['calentado', 'heated'], ['calentando', 'heating'],
+    ], [
+        ['caliento', 'I heat'], ['calientas', 'you heat'], ['calienta', 's/he heats'],
+        ['calentamos', 'we heat'], ['calientan', 'they heat'],
+    ], [
+        ['calenté', 'I heated'], ['calentaste', 'you heated'], ['calentó', 's/he heated'],
+        ['calentamos', 'we heated'], ['calentaron', 'they heated'],
+    ], [
+        ['calentaba', 'I used to heat'], ['calentabas', 'you used to heat'], ['calentaba', 's/he used to heat'],
+        ['calentábamos', 'we used to heat'], ['calentaban', 'they used to heat'],
+    ]),
+    simpleVerb('calentarse', 'to get hot, to warm up', [
+        ['calentarse', 'to get hot'], ['calentado', 'heated'], ['calentando', 'heating up'],
+    ], [
+        ['me caliento', 'I warm up'], ['te calientas', 'you warm up'], ['se calienta', 's/he/it warms up'],
+        ['nos calentamos', 'we warm up'], ['se calientan', 'they warm up'],
+    ], [
+        ['me calenté', 'I warmed up'], ['te calentaste', 'you warmed up'], ['se calentó', 's/he/it warmed up'],
+        ['nos calentamos', 'we warmed up'], ['se calentaron', 'they warmed up'],
+    ], [
+        ['me calentaba', 'I used to warm up'], ['te calentabas', 'you used to warm up'], ['se calentaba', 's/he/it used to warm up'],
+        ['nos calentábamos', 'we used to warm up'], ['se calentaban', 'they used to warm up'],
+    ]),
 ]

@@ -2067,4 +2067,16 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something done wrong at a specific time.', example: { spanish: 'el jugador cometió una falta y el árbitro le mostró una tarjeta amarilla', english: 'the player committed a foul and the referee showed him a yellow card' } },
         imperfect: { description: 'Used for what someone used to do wrong, or for background.', example: { spanish: 'cuando empecé a aprender español, cometía muchos errores', english: 'when I started learning Spanish, I used to make a lot of mistakes' } },
     },
+    calentar: {
+        summary: 'Calentar means "to heat" or "to warm up" something: calentar la sopa (to heat up the soup), calentar en el microondas (to heat in the microwave), calentar el horno (to preheat the oven). It comes from caliente (hot). In sports it also means "to warm up" before exercising: los jugadores están calentando (the players are warming up). Recalentar means "to reheat". It is a stem-changing verb: when the stem is stressed, e becomes ie (caliento, calientas, calienta, calientan), but calentamos keeps the e. The preterite and imperfect are regular.',
+        present: { description: 'Used for heating something now or as a habit.', example: { spanish: 'siempre caliento la leche antes de dormir', english: 'I always heat up milk before bed' } },
+        preterite: { description: 'Used for something heated at a specific time.', example: { spanish: 'calenté las sobras en el microondas para el almuerzo', english: 'I heated up the leftovers in the microwave for lunch' } },
+        imperfect: { description: 'Used for what someone used to heat, or for background.', example: { spanish: 'mi mamá nos calentaba chocolate cuando hacía frío', english: 'my mom used to make us hot chocolate when it was cold' } },
+    },
+    calentarse: {
+        summary: 'Calentarse is the reflexive form of calentar (to heat) and means "to get hot" or "to warm up" by itself, with no one doing the heating: el agua se está calentando (the water is heating up), el motor se calentó (the engine overheated). For people it means "to warm yourself up": me calenté las manos junto al fuego (I warmed my hands by the fire). Informally it can also mean "to get heated" or "to get angry" in an argument. Be careful: in some countries calentarse can also have a sexual meaning, so context matters. Like calentar, it changes e to ie when the stem is stressed (me caliento, se calienta).',
+        present: { description: 'Used for something getting hot now or habitually.', example: { spanish: 'en verano el coche se calienta muchísimo al sol', english: 'in summer the car gets really hot in the sun' } },
+        preterite: { description: 'Used for something that got hot at a specific time.', example: { spanish: 'el teléfono se calentó porque lo usé todo el día', english: 'the phone got hot because I used it all day' } },
+        imperfect: { description: 'Used for what used to happen, or for background.', example: { spanish: 'nos calentábamos junto a la chimenea después de esquiar', english: 'we used to warm up by the fireplace after skiing' } },
+    },
 }
