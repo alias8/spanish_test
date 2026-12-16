@@ -2043,4 +2043,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for a burn at a specific time.', example: { spanish: 'ayer me quemé en la playa porque no usé protector solar', english: 'yesterday I got sunburned at the beach because I didn\'t use sunscreen' } },
         imperfect: { description: 'Used for what used to happen regularly, or for background.', example: { spanish: 'de niño, me quemaba cada verano', english: 'as a kid, I used to get sunburned every summer' } },
     },
+    oler: {
+        summary: 'Oler means "to smell", both to smell something (huele las flores, smell the flowers) and to give off a smell. With a smell, use oler a + the thing: huele a café (it smells like coffee), la cocina olía a pan (the kitchen smelled like bread). Use oler bien / oler mal for "to smell good / bad": ¡qué bien huele! (it smells so good!). It is irregular in an unusual way: when the stem is stressed, the o becomes hue, not just ue, so it is huelo, hueles, huele, huelen (but olemos). Spanish words cannot start with ue, so an h is added. The preterite and imperfect are regular. The noun is el olor (the smell).',
+        present: { description: 'Used for smelling now or how something smells in general.', example: { spanish: '¡qué rico huele! ¿qué estás cocinando?', english: 'it smells so good! what are you cooking?' } },
+        preterite: { description: 'Used for something smelled at a specific time.', example: { spanish: 'cuando abrí la puerta, olí algo quemado', english: 'when I opened the door, I smelled something burning' } },
+        imperfect: { description: 'Used for how things used to smell, or for background.', example: { spanish: 'la casa de mi abuela siempre olía a galletas', english: 'my grandma\'s house always smelled like cookies' } },
+    },
 }

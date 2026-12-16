@@ -2353,4 +2353,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['me quemaba', 'I used to get burned'], ['te quemabas', 'you used to get burned'], ['se quemaba', 's/he used to get burned'],
         ['nos quemábamos', 'we used to get burned'], ['se quemaban', 'they used to get burned'],
     ]),
+    simpleVerb('oler', 'to smell', [
+        ['oler', 'to smell'], ['olido', 'smelled'], ['oliendo', 'smelling'],
+    ], [
+        ['huelo', 'I smell'], ['hueles', 'you smell'], ['huele', 's/he smells'],
+        ['olemos', 'we smell'], ['huelen', 'they smell'],
+    ], [
+        ['olí', 'I smelled'], ['oliste', 'you smelled'], ['olió', 's/he smelled'],
+        ['olimos', 'we smelled'], ['olieron', 'they smelled'],
+    ], [
+        ['olía', 'I used to smell'], ['olías', 'you used to smell'], ['olía', 's/he used to smell'],
+        ['olíamos', 'we used to smell'], ['olían', 'they used to smell'],
+    ]),
 ]
