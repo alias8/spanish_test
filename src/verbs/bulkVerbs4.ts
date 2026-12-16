@@ -2425,4 +2425,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['me calentaba', 'I used to warm up'], ['te calentabas', 'you used to warm up'], ['se calentaba', 's/he/it used to warm up'],
         ['nos calentábamos', 'we used to warm up'], ['se calentaban', 'they used to warm up'],
     ]),
+    simpleVerb('descontar', 'to discount, to deduct, to take off', [
+        ['descontar', 'to discount'], ['descontado', 'discounted'], ['descontando', 'discounting'],
+    ], [
+        ['descuento', 'I discount'], ['descuentas', 'you discount'], ['descuenta', 's/he discounts'],
+        ['descontamos', 'we discount'], ['descuentan', 'they discount'],
+    ], [
+        ['desconté', 'I discounted'], ['descontaste', 'you discounted'], ['descontó', 's/he discounted'],
+        ['descontamos', 'we discounted'], ['descontaron', 'they discounted'],
+    ], [
+        ['descontaba', 'I used to discount'], ['descontabas', 'you used to discount'], ['descontaba', 's/he used to discount'],
+        ['descontábamos', 'we used to discount'], ['descontaban', 'they used to discount'],
+    ]),
 ]

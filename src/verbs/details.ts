@@ -2079,4 +2079,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something that got hot at a specific time.', example: { spanish: 'el teléfono se calentó porque lo usé todo el día', english: 'the phone got hot because I used it all day' } },
         imperfect: { description: 'Used for what used to happen, or for background.', example: { spanish: 'nos calentábamos junto a la chimenea después de esquiar', english: 'we used to warm up by the fireplace after skiing' } },
     },
+    descontar: {
+        summary: 'Descontar means "to discount" or "to take off" an amount from a price or total: nos descontaron diez dólares (they took ten dollars off for us). It also means "to deduct", for example from a paycheck: me descuentan los impuestos del sueldo (they deduct taxes from my salary). It is des- + contar (to count), and like contar it is stem-changing: when the stem is stressed, o becomes ue (descuento, descuentas, descuenta, descuentan), but descontamos keeps the o. The noun el descuento means "discount": un descuento del veinte por ciento (a 20 percent discount), ¿hay algún descuento? (is there any discount?). The preterite and imperfect are regular.',
+        present: { description: 'Used for discounting or deducting now or as a habit.', example: { spanish: 'la tienda descuenta un diez por ciento a los estudiantes', english: 'the store takes ten percent off for students' } },
+        preterite: { description: 'Used for something discounted or deducted at a specific time.', example: { spanish: 'el mesero nos descontó el postre porque tardó mucho', english: 'the waiter took the dessert off our check because it took so long' } },
+        imperfect: { description: 'Used for what used to be discounted, or for background.', example: { spanish: 'en mi antiguo trabajo me descontaban el seguro médico cada mes', english: 'at my old job they used to deduct health insurance every month' } },
+    },
 }
