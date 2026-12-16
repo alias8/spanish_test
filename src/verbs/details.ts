@@ -2037,4 +2037,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something burned at a specific time.', example: { spanish: 'quemé las galletas porque olvidé el horno', english: 'I burned the cookies because I forgot about the oven' } },
         imperfect: { description: 'Used for what someone used to burn, or for background.', example: { spanish: 'mi abuelo quemaba las hojas secas en el jardín cada otoño', english: 'my grandpa used to burn the dry leaves in the yard every fall' } },
     },
+    quemarse: {
+        summary: 'Quemarse is the reflexive form of quemar (to burn) and means "to get burned" or "to burn yourself": me quemé con el horno (I burned myself on the oven). To say which body part, use the definite article rather than a possessive: me quemé la mano (I burned my hand). With the sun it means "to get sunburned": me quemé en la playa (I got sunburned at the beach). It is also used for food or things that burn by themselves: se quemó la cena (dinner got burned), se quemó la casa (the house burned down). Informally, quemarse can mean "to burn out" from stress or overwork. It is a completely regular -ar verb.',
+        present: { description: 'Used for getting burned now or habitually.', example: { spanish: 'siempre me quemo cuando saco la bandeja del horno', english: 'I always burn myself when I take the tray out of the oven' } },
+        preterite: { description: 'Used for a burn at a specific time.', example: { spanish: 'ayer me quemé en la playa porque no usé protector solar', english: 'yesterday I got sunburned at the beach because I didn\'t use sunscreen' } },
+        imperfect: { description: 'Used for what used to happen regularly, or for background.', example: { spanish: 'de niño, me quemaba cada verano', english: 'as a kid, I used to get sunburned every summer' } },
+    },
 }

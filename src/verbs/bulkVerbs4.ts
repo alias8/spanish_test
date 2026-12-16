@@ -2341,4 +2341,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['quemaba', 'I used to burn'], ['quemabas', 'you used to burn'], ['quemaba', 's/he used to burn'],
         ['quemábamos', 'we used to burn'], ['quemaban', 'they used to burn'],
     ]),
+    simpleVerb('quemarse', 'to get burned, to burn oneself', [
+        ['quemarse', 'to get burned'], ['quemado', 'burned'], ['quemando', 'burning'],
+    ], [
+        ['me quemo', 'I get burned'], ['te quemas', 'you get burned'], ['se quema', 's/he gets burned'],
+        ['nos quemamos', 'we get burned'], ['se queman', 'they get burned'],
+    ], [
+        ['me quemé', 'I got burned'], ['te quemaste', 'you got burned'], ['se quemó', 's/he got burned'],
+        ['nos quemamos', 'we got burned'], ['se quemaron', 'they got burned'],
+    ], [
+        ['me quemaba', 'I used to get burned'], ['te quemabas', 'you used to get burned'], ['se quemaba', 's/he used to get burned'],
+        ['nos quemábamos', 'we used to get burned'], ['se quemaban', 'they used to get burned'],
+    ]),
 ]
