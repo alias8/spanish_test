@@ -2055,4 +2055,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for a sneeze at a specific time.', example: { spanish: 'mi hermano estornudó y todos dijimos "¡salud!"', english: 'my brother sneezed and we all said "bless you!"' } },
         imperfect: { description: 'Used for what someone used to do, or for background.', example: { spanish: 'el gato estornudaba cada vez que limpiábamos el polvo', english: 'the cat used to sneeze every time we dusted' } },
     },
+    saltear: {
+        summary: 'Saltear means "to stir-fry" or "to sauté": cooking food quickly in a hot pan with a little oil, tossing it as it cooks. It comes from saltar (to jump), because the food "jumps" in the pan. Salteado is common on menus: verduras salteadas (stir-fried vegetables), and in Peru lomo saltado is a famous beef stir-fry. In Latin America, saltear can also mean "to skip": saltear un paso (to skip a step). Note the preterite yo form salteé, with a double e. It is fully regular.',
+        present: { description: 'Used for stir-frying now or as a habit.', example: { spanish: 'salteo las verduras con un poco de ajo y aceite', english: 'I stir-fry the vegetables with a little garlic and oil' } },
+        preterite: { description: 'Used for something stir-fried at a specific time.', example: { spanish: 'anoche salteé pollo con arroz para la cena', english: 'last night I stir-fried chicken with rice for dinner' } },
+        imperfect: { description: 'Used for what someone used to stir-fry, or for background.', example: { spanish: 'mi papá salteaba los champiñones mientras nosotros poníamos la mesa', english: 'my dad was sautéing the mushrooms while we set the table' } },
+    },
 }

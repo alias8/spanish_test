@@ -2377,4 +2377,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['estornudaba', 'I used to sneeze'], ['estornudabas', 'you used to sneeze'], ['estornudaba', 's/he used to sneeze'],
         ['estornudábamos', 'we used to sneeze'], ['estornudaban', 'they used to sneeze'],
     ]),
+    simpleVerb('saltear', 'to stir-fry, to sauté', [
+        ['saltear', 'to stir-fry'], ['salteado', 'stir-fried'], ['salteando', 'stir-frying'],
+    ], [
+        ['salteo', 'I stir-fry'], ['salteas', 'you stir-fry'], ['saltea', 's/he stir-fries'],
+        ['salteamos', 'we stir-fry'], ['saltean', 'they stir-fry'],
+    ], [
+        ['salteé', 'I stir-fried'], ['salteaste', 'you stir-fried'], ['salteó', 's/he stir-fried'],
+        ['salteamos', 'we stir-fried'], ['saltearon', 'they stir-fried'],
+    ], [
+        ['salteaba', 'I used to stir-fry'], ['salteabas', 'you used to stir-fry'], ['salteaba', 's/he used to stir-fry'],
+        ['salteábamos', 'we used to stir-fry'], ['salteaban', 'they used to stir-fry'],
+    ]),
 ]
