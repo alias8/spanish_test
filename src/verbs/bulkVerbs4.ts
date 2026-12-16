@@ -2365,4 +2365,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['olía', 'I used to smell'], ['olías', 'you used to smell'], ['olía', 's/he used to smell'],
         ['olíamos', 'we used to smell'], ['olían', 'they used to smell'],
     ]),
+    simpleVerb('estornudar', 'to sneeze', [
+        ['estornudar', 'to sneeze'], ['estornudado', 'sneezed'], ['estornudando', 'sneezing'],
+    ], [
+        ['estornudo', 'I sneeze'], ['estornudas', 'you sneeze'], ['estornuda', 's/he sneezes'],
+        ['estornudamos', 'we sneeze'], ['estornudan', 'they sneeze'],
+    ], [
+        ['estornudé', 'I sneezed'], ['estornudaste', 'you sneezed'], ['estornudó', 's/he sneezed'],
+        ['estornudamos', 'we sneezed'], ['estornudaron', 'they sneezed'],
+    ], [
+        ['estornudaba', 'I used to sneeze'], ['estornudabas', 'you used to sneeze'], ['estornudaba', 's/he used to sneeze'],
+        ['estornudábamos', 'we used to sneeze'], ['estornudaban', 'they used to sneeze'],
+    ]),
 ]

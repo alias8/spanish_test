@@ -2049,4 +2049,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something smelled at a specific time.', example: { spanish: 'cuando abrí la puerta, olí algo quemado', english: 'when I opened the door, I smelled something burning' } },
         imperfect: { description: 'Used for how things used to smell, or for background.', example: { spanish: 'la casa de mi abuela siempre olía a galletas', english: 'my grandma\'s house always smelled like cookies' } },
     },
+    estornudar: {
+        summary: 'Estornudar means "to sneeze". The noun is el estornudo (a sneeze). When someone sneezes, Spanish speakers say ¡Salud! (literally "health!"), the equivalent of "bless you"; some also say ¡Jesús! It often comes up with allergies and colds: tengo alergia y no paro de estornudar (I have allergies and I can\'t stop sneezing). A related verb is toser (to cough). It is fully regular.',
+        present: { description: 'Used for sneezing now or as a habit.', example: { spanish: 'cuando hay mucho polen, estornudo todo el día', english: 'when there\'s a lot of pollen, I sneeze all day' } },
+        preterite: { description: 'Used for a sneeze at a specific time.', example: { spanish: 'mi hermano estornudó y todos dijimos "¡salud!"', english: 'my brother sneezed and we all said "bless you!"' } },
+        imperfect: { description: 'Used for what someone used to do, or for background.', example: { spanish: 'el gato estornudaba cada vez que limpiábamos el polvo', english: 'the cat used to sneeze every time we dusted' } },
+    },
 }
