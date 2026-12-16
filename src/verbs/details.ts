@@ -2061,4 +2061,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something stir-fried at a specific time.', example: { spanish: 'anoche salteé pollo con arroz para la cena', english: 'last night I stir-fried chicken with rice for dinner' } },
         imperfect: { description: 'Used for what someone used to stir-fry, or for background.', example: { spanish: 'mi papá salteaba los champiñones mientras nosotros poníamos la mesa', english: 'my dad was sautéing the mushrooms while we set the table' } },
     },
+    cometer: {
+        summary: 'Cometer means "to commit", but only for doing something wrong: cometer un error (to make a mistake), cometer un crimen / un delito (to commit a crime), cometer una falta (to commit a foul, in sports). The most common use by far is cometer un error, which is how Spanish says "to make a mistake"; hacer un error is a common learner mistake. For "to commit" in the sense of promising or dedicating yourself, use comprometerse instead: me comprometí a ayudar (I committed to helping). It is fully regular.',
+        present: { description: 'Used for mistakes or wrongdoing now or as a habit.', example: { spanish: 'siempre cometo el mismo error con los acentos', english: 'I always make the same mistake with accents' } },
+        preterite: { description: 'Used for something done wrong at a specific time.', example: { spanish: 'el jugador cometió una falta y el árbitro le mostró una tarjeta amarilla', english: 'the player committed a foul and the referee showed him a yellow card' } },
+        imperfect: { description: 'Used for what someone used to do wrong, or for background.', example: { spanish: 'cuando empecé a aprender español, cometía muchos errores', english: 'when I started learning Spanish, I used to make a lot of mistakes' } },
+    },
 }

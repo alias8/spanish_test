@@ -2389,4 +2389,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['salteaba', 'I used to stir-fry'], ['salteabas', 'you used to stir-fry'], ['salteaba', 's/he used to stir-fry'],
         ['salteábamos', 'we used to stir-fry'], ['salteaban', 'they used to stir-fry'],
     ]),
+    simpleVerb('cometer', 'to commit (a mistake, a crime)', [
+        ['cometer', 'to commit'], ['cometido', 'committed'], ['cometiendo', 'committing'],
+    ], [
+        ['cometo', 'I commit'], ['cometes', 'you commit'], ['comete', 's/he commits'],
+        ['cometemos', 'we commit'], ['cometen', 'they commit'],
+    ], [
+        ['cometí', 'I committed'], ['cometiste', 'you committed'], ['cometió', 's/he committed'],
+        ['cometimos', 'we committed'], ['cometieron', 'they committed'],
+    ], [
+        ['cometía', 'I used to commit'], ['cometías', 'you used to commit'], ['cometía', 's/he used to commit'],
+        ['cometíamos', 'we used to commit'], ['cometían', 'they used to commit'],
+    ]),
 ]
