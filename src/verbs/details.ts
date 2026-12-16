@@ -2031,4 +2031,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something deleted at a specific time.', example: { spanish: '¿borraste las fotos de la fiesta?', english: 'did you delete the photos from the party?' } },
         imperfect: { description: 'Used for what someone used to delete or erase, or for background.', example: { spanish: 'la maestra borraba la pizarra al final de cada clase', english: 'the teacher used to erase the board at the end of every class' } },
     },
+    quemar: {
+        summary: 'Quemar means "to burn": quemar la comida (to burn the food), quemar leña (to burn firewood), quemar calorías (to burn calories). The reflexive quemarse means "to get burned" or "to burn oneself": me quemé la mano (I burned my hand), me quemé con el sol (I got sunburned). The adjective quemado means "burned" or "burnt", and estar quemado is also slang for being burned out. It is fully regular.',
+        present: { description: 'Used for burning now or as a habit.', example: { spanish: 'siempre quemo el arroz cuando cocino con prisa', english: 'I always burn the rice when I cook in a hurry' } },
+        preterite: { description: 'Used for something burned at a specific time.', example: { spanish: 'quemé las galletas porque olvidé el horno', english: 'I burned the cookies because I forgot about the oven' } },
+        imperfect: { description: 'Used for what someone used to burn, or for background.', example: { spanish: 'mi abuelo quemaba las hojas secas en el jardín cada otoño', english: 'my grandpa used to burn the dry leaves in the yard every fall' } },
+    },
 }

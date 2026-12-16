@@ -2329,4 +2329,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['borraba', 'I used to delete'], ['borrabas', 'you used to delete'], ['borraba', 's/he used to delete'],
         ['borrábamos', 'we used to delete'], ['borraban', 'they used to delete'],
     ]),
+    simpleVerb('quemar', 'to burn', [
+        ['quemar', 'to burn'], ['quemado', 'burned'], ['quemando', 'burning'],
+    ], [
+        ['quemo', 'I burn'], ['quemas', 'you burn'], ['quema', 's/he burns'],
+        ['quemamos', 'we burn'], ['queman', 'they burn'],
+    ], [
+        ['quemé', 'I burned'], ['quemaste', 'you burned'], ['quemó', 's/he burned'],
+        ['quemamos', 'we burned'], ['quemaron', 'they burned'],
+    ], [
+        ['quemaba', 'I used to burn'], ['quemabas', 'you used to burn'], ['quemaba', 's/he used to burn'],
+        ['quemábamos', 'we used to burn'], ['quemaban', 'they used to burn'],
+    ]),
 ]
