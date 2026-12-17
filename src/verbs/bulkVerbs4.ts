@@ -2449,4 +2449,28 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['arruinaba', 'I used to ruin'], ['arruinabas', 'you used to ruin'], ['arruinaba', 's/he used to ruin'],
         ['arruinábamos', 'we used to ruin'], ['arruinaban', 'they used to ruin'],
     ]),
+    simpleVerb('tranquilizar', 'to calm down, to reassure', [
+        ['tranquilizar', 'to calm down'], ['tranquilizado', 'calmed down'], ['tranquilizando', 'calming down'],
+    ], [
+        ['tranquilizo', 'I calm down'], ['tranquilizas', 'you calm down'], ['tranquiliza', 's/he calms down'],
+        ['tranquilizamos', 'we calm down'], ['tranquilizan', 'they calm down'],
+    ], [
+        ['tranquilicé', 'I calmed down'], ['tranquilizaste', 'you calmed down'], ['tranquilizó', 's/he calmed down'],
+        ['tranquilizamos', 'we calmed down'], ['tranquilizaron', 'they calmed down'],
+    ], [
+        ['tranquilizaba', 'I used to calm down'], ['tranquilizabas', 'you used to calm down'], ['tranquilizaba', 's/he used to calm down'],
+        ['tranquilizábamos', 'we used to calm down'], ['tranquilizaban', 'they used to calm down'],
+    ]),
+    simpleVerb('tranquilizarse', 'to calm down, to relax', [
+        ['tranquilizarse', 'to calm down'], ['tranquilizado', 'calmed down'], ['tranquilizando', 'calming down'],
+    ], [
+        ['me tranquilizo', 'I calm down'], ['te tranquilizas', 'you calm down'], ['se tranquiliza', 's/he calms down'],
+        ['nos tranquilizamos', 'we calm down'], ['se tranquilizan', 'they calm down'],
+    ], [
+        ['me tranquilicé', 'I calmed down'], ['te tranquilizaste', 'you calmed down'], ['se tranquilizó', 's/he calmed down'],
+        ['nos tranquilizamos', 'we calmed down'], ['se tranquilizaron', 'they calmed down'],
+    ], [
+        ['me tranquilizaba', 'I used to calm down'], ['te tranquilizabas', 'you used to calm down'], ['se tranquilizaba', 's/he used to calm down'],
+        ['nos tranquilizábamos', 'we used to calm down'], ['se tranquilizaban', 'they used to calm down'],
+    ]),
 ]

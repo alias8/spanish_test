@@ -2091,4 +2091,16 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something ruined at a specific time.', example: { spanish: 'el perro arruinó mis zapatos nuevos', english: 'the dog wrecked my new shoes' } },
         imperfect: { description: 'Used for what used to be ruined, or for background.', example: { spanish: 'el ruido de la calle me arruinaba el sueño todas las noches', english: 'the street noise used to ruin my sleep every night' } },
     },
+    tranquilizar: {
+        summary: 'Tranquilizar means "to calm someone down" or "to reassure" them: la enfermera tranquilizó al niño (the nurse calmed the boy down), sus palabras me tranquilizaron (his words reassured me). It comes from the adjective tranquilo (calm), which you hear all the time on its own: ¡tranquilo! (relax! / take it easy!). Use the reflexive tranquilizarse when you calm yourself down. The noun un tranquilizante is "a tranquilizer". It is regular except for a spelling change: z becomes c before e, so the yo preterite is tranquilicé (and the subjunctive is tranquilice).',
+        present: { description: 'Used for calming someone now or as a habit.', example: { spanish: 'la música suave me tranquiliza cuando estoy estresado', english: 'soft music calms me down when I\'m stressed' } },
+        preterite: { description: 'Used for calming someone at a specific time.', example: { spanish: 'el médico nos tranquilizó: no era nada grave', english: 'the doctor reassured us: it was nothing serious' } },
+        imperfect: { description: 'Used for what used to calm someone, or for background.', example: { spanish: 'mi abuela me tranquilizaba con un té cuando tenía pesadillas', english: 'my grandma used to calm me down with tea when I had nightmares' } },
+    },
+    tranquilizarse: {
+        summary: 'Tranquilizarse is the reflexive form of tranquilizar and means "to calm down" yourself: me tranquilicé después de hablar con ella (I calmed down after talking to her). The command is very common: ¡tranquilízate! (calm down!), and to more than one person ¡tranquilícense!. A shorter, more casual way to say the same thing is just ¡tranquilo! or ¡tranquila!. Like tranquilizar, z becomes c before e: me tranquilicé, que se tranquilice.',
+        present: { description: 'Used for calming down now or habitually.', example: { spanish: 'cuando estoy nervioso, respiro hondo y me tranquilizo', english: 'when I\'m nervous, I breathe deeply and calm down' } },
+        preterite: { description: 'Used for calming down at a specific time.', example: { spanish: 'el bebé se tranquilizó en cuanto vio a su mamá', english: 'the baby calmed down as soon as he saw his mom' } },
+        imperfect: { description: 'Used for what used to happen, or for background.', example: { spanish: 'de niño me tranquilizaba abrazando a mi perro', english: 'as a kid I used to calm down by hugging my dog' } },
+    },
 }
