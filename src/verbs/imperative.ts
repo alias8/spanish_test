@@ -18,7 +18,7 @@ const NO_IMPERATIVE = new Set([
 
 const TU_OVERRIDES: Record<string, string> = {
     decir: 'di', hacer: 'haz', ir: 've', poner: 'pon', salir: 'sal', ser: 'sé', tener: 'ten', venir: 'ven',
-    mantener: 'mantén', suponer: 'supón', proponer: 'propón', sostener: 'sostén',
+    mantener: 'mantén', suponer: 'supón', proponer: 'propón', sostener: 'sostén', contener: 'contén',
 }
 
 const USTED_OVERRIDES: Record<string, [usted: string, ustedes: string]> = {

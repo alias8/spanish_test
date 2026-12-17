@@ -2497,4 +2497,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['me proponía', 'I used to set out to'], ['te proponías', 'you used to set out to'], ['se proponía', 's/he used to set out to'],
         ['nos proponíamos', 'we used to set out to'], ['se proponían', 'they used to set out to'],
     ]),
+    simpleVerb('contener', 'to contain, to hold back', [
+        ['contener', 'to contain'], ['contenido', 'contained'], ['conteniendo', 'containing'],
+    ], [
+        ['contengo', 'I contain'], ['contienes', 'you contain'], ['contiene', 's/he contains'],
+        ['contenemos', 'we contain'], ['contienen', 'they contain'],
+    ], [
+        ['contuve', 'I contained'], ['contuviste', 'you contained'], ['contuvo', 's/he contained'],
+        ['contuvimos', 'we contained'], ['contuvieron', 'they contained'],
+    ], [
+        ['contenía', 'I used to contain'], ['contenías', 'you used to contain'], ['contenía', 's/he used to contain'],
+        ['conteníamos', 'we used to contain'], ['contenían', 'they used to contain'],
+    ]),
 ]

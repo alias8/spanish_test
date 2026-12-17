@@ -2115,4 +2115,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for a goal set at a specific time.', example: { spanish: 'se propuso aprender a nadar antes del verano y lo logró', english: 'she made up her mind to learn to swim before summer, and she did it' } },
         imperfect: { description: 'Used for goals someone used to set, or for background.', example: { spanish: 'cada enero nos proponíamos ir al gimnasio, pero nunca íbamos', english: 'every January we used to resolve to go to the gym, but we never went' } },
     },
+    contener: {
+        summary: 'Contener means "to contain" or "to hold" what is inside something: esta caja contiene libros (this box contains books), el jugo contiene mucho azúcar (the juice contains a lot of sugar). It also means "to hold back" or "to contain" a feeling or reaction: contuve la risa (I held back my laughter), no pude contener las lágrimas (I couldn\'t hold back the tears), and contener la respiración is "to hold your breath". The reflexive contenerse means "to restrain yourself". The noun el contenido means "content(s)", and el contenedor is a "container" or dumpster. It is con- + tener (to have), so it is irregular in exactly the same places as tener: contengo and contienes in the present, contuve/contuvo in the preterite, the conditional contendría and the command contén. The imperfect is regular.',
+        present: { description: 'Used for what something contains, or for holding something back now.', example: { spanish: 'esta botella contiene un litro de agua', english: 'this bottle contains a liter of water' } },
+        preterite: { description: 'Used for holding something back at a specific time.', example: { spanish: 'contuvo la respiración debajo del agua', english: 's/he held his/her breath under the water' } },
+        imperfect: { description: 'Used for what something used to contain, or for background.', example: { spanish: 'la carta que encontré contenía una foto vieja', english: 'the letter I found contained an old photo' } },
+    },
 }
