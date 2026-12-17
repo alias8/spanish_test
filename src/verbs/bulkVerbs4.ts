@@ -2473,4 +2473,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['me tranquilizaba', 'I used to calm down'], ['te tranquilizabas', 'you used to calm down'], ['se tranquilizaba', 's/he used to calm down'],
         ['nos tranquilizábamos', 'we used to calm down'], ['se tranquilizaban', 'they used to calm down'],
     ]),
+    simpleVerb('proponer', 'to propose, to suggest', [
+        ['proponer', 'to propose'], ['propuesto', 'proposed'], ['proponiendo', 'proposing'],
+    ], [
+        ['propongo', 'I propose'], ['propones', 'you propose'], ['propone', 's/he proposes'],
+        ['proponemos', 'we propose'], ['proponen', 'they propose'],
+    ], [
+        ['propuse', 'I proposed'], ['propusiste', 'you proposed'], ['propuso', 's/he proposed'],
+        ['propusimos', 'we proposed'], ['propusieron', 'they proposed'],
+    ], [
+        ['proponía', 'I used to propose'], ['proponías', 'you used to propose'], ['proponía', 's/he used to propose'],
+        ['proponíamos', 'we used to propose'], ['proponían', 'they used to propose'],
+    ]),
 ]

@@ -2103,4 +2103,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for calming down at a specific time.', example: { spanish: 'el bebé se tranquilizó en cuanto vio a su mamá', english: 'the baby calmed down as soon as he saw his mom' } },
         imperfect: { description: 'Used for what used to happen, or for background.', example: { spanish: 'de niño me tranquilizaba abrazando a mi perro', english: 'as a kid I used to calm down by hugging my dog' } },
     },
+    proponer: {
+        summary: 'Proponer means "to propose" or "to suggest": propongo que vayamos al cine (I suggest we go to the movies), propuso una idea nueva (she proposed a new idea). Proponer matrimonio means "to propose marriage", though people often just say pedir la mano or me pidió que me casara con él. The reflexive proponerse means "to set out to" or "to make up your mind to": me propuse aprender español (I set out to learn Spanish). The noun la propuesta means "proposal". It is pro- + poner (to put), so it is irregular in exactly the same places as poner: propongo in the present, propuse/propuso in the preterite, the participle propuesto, the conditional propondría and the command propón. The imperfect is regular.',
+        present: { description: 'Used for proposing or suggesting now.', example: { spanish: 'propongo que pidamos una pizza esta noche', english: 'I suggest we order a pizza tonight' } },
+        preterite: { description: 'Used for something proposed at a specific time.', example: { spanish: 'mi jefe propuso trabajar desde casa los viernes', english: 'my boss proposed working from home on Fridays' } },
+        imperfect: { description: 'Used for what someone used to propose, or for background.', example: { spanish: 'mi papá siempre proponía ir a la playa los domingos', english: 'my dad always used to suggest going to the beach on Sundays' } },
+    },
 }
