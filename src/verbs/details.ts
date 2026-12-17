@@ -2085,4 +2085,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something discounted or deducted at a specific time.', example: { spanish: 'el mesero nos descontó el postre porque tardó mucho', english: 'the waiter took the dessert off our check because it took so long' } },
         imperfect: { description: 'Used for what used to be discounted, or for background.', example: { spanish: 'en mi antiguo trabajo me descontaban el seguro médico cada mes', english: 'at my old job they used to deduct health insurance every month' } },
     },
+    arruinar: {
+        summary: 'Arruinar means "to ruin", "to spoil" or "to wreck" something: la lluvia arruinó el picnic (the rain ruined the picnic), no me arruines la sorpresa (don\'t spoil the surprise for me). It can also mean to ruin someone financially, to bankrupt them: el juego lo arruinó (gambling ruined him). The reflexive arruinarse means "to go broke" or "to get ruined": se arruinó con ese negocio (he went broke with that business). The participle arruinado works as an adjective: estoy arruinado (I\'m broke). It comes from la ruina (ruin). It is completely regular, and the ui is a diphthong, so there is no written accent in the present (arruino, arruinas, arruina).',
+        present: { description: 'Used for ruining something now or as a habit.', example: { spanish: 'mi hermano siempre arruina el final de las películas', english: 'my brother always spoils the ending of movies' } },
+        preterite: { description: 'Used for something ruined at a specific time.', example: { spanish: 'el perro arruinó mis zapatos nuevos', english: 'the dog wrecked my new shoes' } },
+        imperfect: { description: 'Used for what used to be ruined, or for background.', example: { spanish: 'el ruido de la calle me arruinaba el sueño todas las noches', english: 'the street noise used to ruin my sleep every night' } },
+    },
 }

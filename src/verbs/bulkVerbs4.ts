@@ -2437,4 +2437,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['descontaba', 'I used to discount'], ['descontabas', 'you used to discount'], ['descontaba', 's/he used to discount'],
         ['descontábamos', 'we used to discount'], ['descontaban', 'they used to discount'],
     ]),
+    simpleVerb('arruinar', 'to ruin, to spoil, to wreck', [
+        ['arruinar', 'to ruin'], ['arruinado', 'ruined'], ['arruinando', 'ruining'],
+    ], [
+        ['arruino', 'I ruin'], ['arruinas', 'you ruin'], ['arruina', 's/he ruins'],
+        ['arruinamos', 'we ruin'], ['arruinan', 'they ruin'],
+    ], [
+        ['arruiné', 'I ruined'], ['arruinaste', 'you ruined'], ['arruinó', 's/he ruined'],
+        ['arruinamos', 'we ruined'], ['arruinaron', 'they ruined'],
+    ], [
+        ['arruinaba', 'I used to ruin'], ['arruinabas', 'you used to ruin'], ['arruinaba', 's/he used to ruin'],
+        ['arruinábamos', 'we used to ruin'], ['arruinaban', 'they used to ruin'],
+    ]),
 ]
