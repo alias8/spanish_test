@@ -2109,4 +2109,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something proposed at a specific time.', example: { spanish: 'mi jefe propuso trabajar desde casa los viernes', english: 'my boss proposed working from home on Fridays' } },
         imperfect: { description: 'Used for what someone used to propose, or for background.', example: { spanish: 'mi papá siempre proponía ir a la playa los domingos', english: 'my dad always used to suggest going to the beach on Sundays' } },
     },
+    proponerse: {
+        summary: 'Proponerse is the reflexive form of proponer (to propose) and means "to set out to", "to make up your mind to" or "to set yourself a goal": me propuse correr un maratón (I set out to run a marathon). It is followed by an infinitive or by que + subjunctive. It is very common for New Year\'s resolutions: ¿qué te propones para el año nuevo? (what are your resolutions for the new year?). A popular saying is querer es poder, and you also hear si te lo propones, lo consigues (if you set your mind to it, you\'ll achieve it). Like poner, it is irregular: me propongo, me propuse, propuesto.',
+        present: { description: 'Used for goals you are setting now.', example: { spanish: 'este año me propongo leer un libro al mes', english: 'this year I\'m setting out to read a book a month' } },
+        preterite: { description: 'Used for a goal set at a specific time.', example: { spanish: 'se propuso aprender a nadar antes del verano y lo logró', english: 'she made up her mind to learn to swim before summer, and she did it' } },
+        imperfect: { description: 'Used for goals someone used to set, or for background.', example: { spanish: 'cada enero nos proponíamos ir al gimnasio, pero nunca íbamos', english: 'every January we used to resolve to go to the gym, but we never went' } },
+    },
 }

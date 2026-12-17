@@ -2485,4 +2485,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['proponía', 'I used to propose'], ['proponías', 'you used to propose'], ['proponía', 's/he used to propose'],
         ['proponíamos', 'we used to propose'], ['proponían', 'they used to propose'],
     ]),
+    simpleVerb('proponerse', 'to set out to, to make up your mind to', [
+        ['proponerse', 'to set out to'], ['propuesto', 'set out to'], ['proponiendo', 'setting out to'],
+    ], [
+        ['me propongo', 'I set out to'], ['te propones', 'you set out to'], ['se propone', 's/he sets out to'],
+        ['nos proponemos', 'we set out to'], ['se proponen', 'they set out to'],
+    ], [
+        ['me propuse', 'I set out to'], ['te propusiste', 'you set out to'], ['se propuso', 's/he set out to'],
+        ['nos propusimos', 'we set out to'], ['se propusieron', 'they set out to'],
+    ], [
+        ['me proponía', 'I used to set out to'], ['te proponías', 'you used to set out to'], ['se proponía', 's/he used to set out to'],
+        ['nos proponíamos', 'we used to set out to'], ['se proponían', 'they used to set out to'],
+    ]),
 ]

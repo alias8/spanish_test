@@ -31,7 +31,14 @@ const ACCENTED: Record<string, string> = { a: 'á', e: 'é', i: 'í', o: 'ó', u
 
 // Adds the written accent needed once an extra syllable is attached (levanta → levánta-te).
 // The base forms are all stressed on their second-to-last syllable, so that's where it goes.
+// A form already accented on its last syllable (propón, mantén) drops the accent instead, since
+// that syllable becomes the second-to-last one (propón → propon-te).
 export function addStressAccent(word: string): string {
+    const lastSyllableAccent = word.match(/[áéíóú][^aeiouáéíóú]*$/)
+    if (lastSyllableAccent && /[aeiouáéíóú]/.test(word.slice(0, lastSyllableAccent.index))) {
+        const i = lastSyllableAccent.index!
+        return word.slice(0, i) + word[i].normalize('NFD')[0] + word.slice(i + 1)
+    }
     if (/[áéíóú]/.test(word)) return word
     // vowel nuclei, splitting two adjacent strong vowels (pre-o-cu-pa) into separate syllables
     const nuclei: { start: number; end: number }[] = []
