@@ -2509,4 +2509,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['contenía', 'I used to contain'], ['contenías', 'you used to contain'], ['contenía', 's/he used to contain'],
         ['conteníamos', 'we used to contain'], ['contenían', 'they used to contain'],
     ]),
+    simpleVerb('sacudir', 'to dust, to shake', [
+        ['sacudir', 'to dust'], ['sacudido', 'dusted'], ['sacudiendo', 'dusting'],
+    ], [
+        ['sacudo', 'I dust'], ['sacudes', 'you dust'], ['sacude', 's/he dusts'],
+        ['sacudimos', 'we dust'], ['sacuden', 'they dust'],
+    ], [
+        ['sacudí', 'I dusted'], ['sacudiste', 'you dusted'], ['sacudió', 's/he dusted'],
+        ['sacudimos', 'we dusted'], ['sacudieron', 'they dusted'],
+    ], [
+        ['sacudía', 'I used to dust'], ['sacudías', 'you used to dust'], ['sacudía', 's/he used to dust'],
+        ['sacudíamos', 'we used to dust'], ['sacudían', 'they used to dust'],
+    ]),
 ]

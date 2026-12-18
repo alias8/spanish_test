@@ -2121,4 +2121,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for holding something back at a specific time.', example: { spanish: 'contuvo la respiración debajo del agua', english: 's/he held his/her breath under the water' } },
         imperfect: { description: 'Used for what something used to contain, or for background.', example: { spanish: 'la carta que encontré contenía una foto vieja', english: 'the letter I found contained an old photo' } },
     },
+    sacudir: {
+        summary: 'Sacudir literally means "to shake": sacudir una toalla (to shake out a towel), sacudir la alfombra (to shake out the rug), and the dog sacude la cola (wags its tail). In Latin America, especially Mexico, it is the everyday word for "to dust" when cleaning: voy a sacudir los muebles (I\'m going to dust the furniture). In Spain people say quitar el polvo instead. A duster is un plumero, and a dust cloth is un trapo or una franela. It can also mean "to shake up" or "to rock" figuratively (la noticia sacudió al país, the news shook the country), and un terremoto sacudió la ciudad means an earthquake shook the city. The reflexive sacudirse means "to shake off" (sacudirse el polvo de la ropa, to brush the dust off your clothes). It is a fully regular -ir verb.',
+        present: { description: 'Used for dusting or shaking now or habitually.', example: { spanish: 'sacudo los muebles todos los sábados', english: 'I dust the furniture every Saturday' } },
+        preterite: { description: 'Used for dusting or shaking at a specific time.', example: { spanish: 'sacudió la alfombra en el balcón', english: 's/he shook out the rug on the balcony' } },
+        imperfect: { description: 'Used for dusting that used to happen regularly, or for background.', example: { spanish: 'mi abuela sacudía la casa todas las mañanas', english: 'my grandmother used to dust the house every morning' } },
+    },
 }
