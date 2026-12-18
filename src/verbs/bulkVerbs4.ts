@@ -2521,4 +2521,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['sacudía', 'I used to dust'], ['sacudías', 'you used to dust'], ['sacudía', 's/he used to dust'],
         ['sacudíamos', 'we used to dust'], ['sacudían', 'they used to dust'],
     ]),
+    simpleVerb('aspirar', 'to vacuum, to inhale, to aspire', [
+        ['aspirar', 'to vacuum'], ['aspirado', 'vacuumed'], ['aspirando', 'vacuuming'],
+    ], [
+        ['aspiro', 'I vacuum'], ['aspiras', 'you vacuum'], ['aspira', 's/he vacuums'],
+        ['aspiramos', 'we vacuum'], ['aspiran', 'they vacuum'],
+    ], [
+        ['aspiré', 'I vacuumed'], ['aspiraste', 'you vacuumed'], ['aspiró', 's/he vacuumed'],
+        ['aspiramos', 'we vacuumed'], ['aspiraron', 'they vacuumed'],
+    ], [
+        ['aspiraba', 'I used to vacuum'], ['aspirabas', 'you used to vacuum'], ['aspiraba', 's/he used to vacuum'],
+        ['aspirábamos', 'we used to vacuum'], ['aspiraban', 'they used to vacuum'],
+    ]),
 ]

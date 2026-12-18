@@ -2127,4 +2127,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for dusting or shaking at a specific time.', example: { spanish: 'sacudió la alfombra en el balcón', english: 's/he shook out the rug on the balcony' } },
         imperfect: { description: 'Used for dusting that used to happen regularly, or for background.', example: { spanish: 'mi abuela sacudía la casa todas las mañanas', english: 'my grandmother used to dust the house every morning' } },
     },
+    aspirar: {
+        summary: 'Aspirar means "to vacuum": aspiré la alfombra (I vacuumed the rug). Its other meanings are "to inhale" or "to breathe in" (aspira profundo, take a deep breath) and "to aspire to" (aspira a ser médico, s/he aspires to be a doctor). For everyday cleaning people more often say pasar la aspiradora (paso la aspiradora los sábados, I vacuum on Saturdays), literally "to pass the vacuum cleaner" over something. A vacuum cleaner is una aspiradora. It is a fully regular -ar verb.',
+        present: { description: 'Used for vacuuming or inhaling now or habitually.', example: { spanish: 'aspiro el sofá porque el gato deja pelos', english: 'I vacuum the couch because the cat leaves hair' } },
+        preterite: { description: 'Used for vacuuming at a specific time.', example: { spanish: 'aspiré toda la casa antes de la fiesta', english: 'I vacuumed the whole house before the party' } },
+        imperfect: { description: 'Used for vacuuming that used to happen regularly, or for aspirations in the past.', example: { spanish: 'de joven aspiraba a ser cantante', english: 'when s/he was young, s/he aspired to be a singer' } },
+    },
 }
