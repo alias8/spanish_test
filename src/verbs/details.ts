@@ -2133,4 +2133,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for vacuuming at a specific time.', example: { spanish: 'aspiré toda la casa antes de la fiesta', english: 'I vacuumed the whole house before the party' } },
         imperfect: { description: 'Used for vacuuming that used to happen regularly, or for aspirations in the past.', example: { spanish: 'de joven aspiraba a ser cantante', english: 'when s/he was young, s/he aspired to be a singer' } },
     },
+    equivocarse: {
+        summary: 'Equivocarse means "to be wrong" or "to make a mistake", and it is always reflexive in this sense: me equivoqué (I made a mistake), te equivocas (you\'re wrong). It is the opposite of acertar (to get it right). Use de for getting the wrong thing: me equivoqué de número (I dialed the wrong number), nos equivocamos de calle (we took the wrong street). The participle works as an adjective with estar: estás equivocado/a (you are wrong). The noun is la equivocación (a mistake), a softer word than el error. It is regular apart from a c→qu spelling change before e to keep the hard "k" sound (me equivoqué, que me equivoque).',
+        present: { description: 'Used for being wrong now, or for mistakes you usually make.', example: { spanish: 'corrígeme si me equivoco', english: 'correct me if I\'m wrong' } },
+        preterite: { description: 'Used for a mistake made at a specific time.', example: { spanish: 'me equivoqué de autobús y llegué tarde', english: 'I took the wrong bus and arrived late' } },
+        imperfect: { description: 'Used for mistakes someone used to make, or for background.', example: { spanish: 'de niño siempre me equivocaba con las tablas de multiplicar', english: 'as a kid I always used to make mistakes with my multiplication tables' } },
+    },
 }

@@ -2533,4 +2533,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['aspiraba', 'I used to vacuum'], ['aspirabas', 'you used to vacuum'], ['aspiraba', 's/he used to vacuum'],
         ['aspirábamos', 'we used to vacuum'], ['aspiraban', 'they used to vacuum'],
     ]),
+    simpleVerb('equivocarse', 'to be wrong, to make a mistake', [
+        ['equivocarse', 'to be wrong'], ['equivocado', 'been wrong'], ['equivocando', 'being wrong'],
+    ], [
+        ['me equivoco', 'I am wrong'], ['te equivocas', 'you are wrong'], ['se equivoca', 's/he is wrong'],
+        ['nos equivocamos', 'we are wrong'], ['se equivocan', 'they are wrong'],
+    ], [
+        ['me equivoqué', 'I made a mistake'], ['te equivocaste', 'you made a mistake'], ['se equivocó', 's/he made a mistake'],
+        ['nos equivocamos', 'we made a mistake'], ['se equivocaron', 'they made a mistake'],
+    ], [
+        ['me equivocaba', 'I used to make mistakes'], ['te equivocabas', 'you used to make mistakes'], ['se equivocaba', 's/he used to make mistakes'],
+        ['nos equivocábamos', 'we used to make mistakes'], ['se equivocaban', 'they used to make mistakes'],
+    ]),
 ]
