@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useMemo, useState, type ReactNode } from 'react'
+import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { INFINITIVE_ITEMS, TENSE_META, VERBS_BY_INFINITIVE, VERBS_BY_FORM, VERBS_BY_TRANSLATION, VERB_SEARCH_INDEX, type VerbEntry } from './verbs'
 import type { CharRange } from './verbs/types'
 import ClampedText from './ClampedText'
@@ -159,6 +159,21 @@ function VerbDetail({ verb, matchedFrom, matchReason, highlight }: {
   highlight?: string
 }) {
   const label = verb.infinitive[0].toUpperCase() + verb.infinitive.slice(1)
+  // Every verb is shown at the larger size first. If that makes any box scroll (long forms wrap,
+  // like me había gustado / me habían gustado or se habían preocupado), it switches to smaller,
+  // tighter rows instead, before the browser paints, so the whole verb fits on screen.
+  const detailRef = useRef<HTMLDivElement>(null)
+  const [tight, setTight] = useState(false)
+  const [prevVerb, setPrevVerb] = useState(verb)
+  if (verb !== prevVerb) {
+    setPrevVerb(verb)
+    setTight(false)
+  }
+  useLayoutEffect(() => {
+    if (tight || !detailRef.current) return
+    const boxes = detailRef.current.querySelectorAll('.verb-box')
+    if ([...boxes].some(b => b.scrollHeight > b.clientHeight + 1)) setTight(true)
+  }, [verb, tight])
 
   function renderTense(i: number) {
     const tense = verb.tenses[i]
@@ -198,7 +213,7 @@ function VerbDetail({ verb, matchedFrom, matchReason, highlight }: {
   }
 
   return (
-    <div className="verb-detail">
+    <div ref={detailRef} className={tight ? 'verb-detail verb-detail-tight' : 'verb-detail'}>
       <div className="verb-box">
         {matchedFrom && matchReason && (
           <p className="verb-hint">

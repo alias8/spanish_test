@@ -496,34 +496,59 @@ h1 {
   }
 
   .verb-box {
-    padding: 4px 10px;
+    padding: 6px 10px;
   }
 
   .verb-box h3 {
-    font-size: 0.95rem;
+    font-size: 1rem;
     margin-bottom: 2px;
   }
 
   .verb-summary {
-    font-size: 0.76rem;
+    font-size: 0.78rem;
     line-height: 130%;
     margin-bottom: 2px;
   }
 
   .verb-table th {
-    font-size: 0.6rem;
-    padding: 1px 6px;
+    font-size: 0.62rem;
+    padding: 2px 6px;
   }
 
-  /* tight line height, so a row that wraps (me había gustado / me habían gustado) stays short */
   .verb-table td {
-    padding: 1px 6px;
-    font-size: 0.8rem;
-    line-height: 1.15;
+    padding: 3px 6px;
+    font-size: 0.9rem;
   }
 
   .verb-table td.english {
-    font-size: 0.76rem;
+    font-size: 0.84rem;
+  }
+
+  /* verbs whose forms wrap at the size above (me había gustado / me habían gustado, se habían
+     preocupado) get smaller, tighter rows so they still fit (set in VerbLookup.tsx) */
+  .verb-detail-tight {
+    .verb-box {
+      padding: 4px 10px;
+    }
+
+    .verb-box h3 {
+      font-size: 0.95rem;
+    }
+
+    .verb-table th {
+      font-size: 0.6rem;
+      padding: 1px 6px;
+    }
+
+    .verb-table td {
+      padding: 1px 6px;
+      font-size: 0.8rem;
+      line-height: 1.15;
+    }
+
+    .verb-table td.english {
+      font-size: 0.76rem;
+    }
   }
 }
 
