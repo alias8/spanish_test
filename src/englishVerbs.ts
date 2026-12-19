@@ -6,7 +6,8 @@ import type { CharRange } from './verbs/types'
 // (add -s, -ed, -ing), the same idea as the Spanish verbs' irregularity.ts.
 
 export type EnglishForm = { english: string; irregular?: CharRange[] }
-export type EnglishTense = { name: string; description: string; pronouns: string[]; forms: EnglishForm[] }
+// one per Spanish tense, in TENSE_META order, so the two pages' panels line up
+export type EnglishTense = { name: string; spanishName: string; description: string; pronouns: readonly string[]; forms: EnglishForm[] }
 export type EnglishVerb = {
     base: string
     spanish: string // closest Spanish equivalent(s)
@@ -18,6 +19,8 @@ export type EnglishVerb = {
 export const ENGLISH_INFINITIVE_ITEMS = ['Infinitive', 'Past participle', 'Gerund'] as const
 const PRONOUNS = ['I', 'You', 'He / She / It', 'We', 'They']
 const SUBJECTS = ['I', 'you', 's/he', 'we', 'they'] // as written inside the English sentences
+// the Spanish tú / usted / ustedes rows, which all share one English form
+const IMPERATIVE_PRONOUNS = ['You (informal)', 'You (formal)', 'You (all)']
 
 type Parts = {
     base: string
@@ -122,11 +125,15 @@ function build(p: Parts): EnglishVerb {
     const present = p.present ?? [base, base, p.third, base, base]
     const presentRegular = [base, base, regularThird(base), base, base]
     const past = p.pastForms ?? Array(5).fill(p.past)
-    const was = ['was', 'were', 'was', 'were', 'were']
     const have = ['have', 'have', 'has', 'have', 'have']
     const third = p.third !== regularThird(base)
     const irregularPast = p.past !== regularPast(base)
     const irregularParticiple = p.participle !== regularPast(base)
+    const isBe = !!p.pastForms
+    const subjunctivePast = isBe ? Array(5).fill('were') : past
+    const perPerson = (make: (subject: string) => string, word: string, regular: string) =>
+        SUBJECTS.map(s => form(make(s), word, regular))
+    const commands = (prefix: string) => IMPERATIVE_PRONOUNS.map(() => ({ english: `${prefix}${base}!` }))
 
     return {
         base,
@@ -139,34 +146,59 @@ function build(p: Parts): EnglishVerb {
         ],
         tenses: [
             {
-                name: 'Present Simple',
-                description: `The Present Simple is used for habits, facts, and things that are generally true. Only he/she/it changes, adding -s${third ? ` — here irregularly, as ${p.third}` : ` (${p.third})`}${p.present ? ', except for be, which has three forms' : ''}. Unlike Spanish, English needs the pronoun every time, because the verb barely changes. Equivalent to "El Presente".`,
-                pronouns: PRONOUNS,
+                name: 'Present Simple', spanishName: 'El Presente', pronouns: PRONOUNS,
+                description: `The Present Simple is used for habits, facts, and things that are generally true. Only he/she/it changes, adding -s${third ? ` — here irregularly, as ${p.third}` : ` (${p.third})`}${p.present ? ', except for be, which has three forms' : ''}. Unlike Spanish, English needs the pronoun every time, because the verb barely changes.`,
                 forms: present.map((f, i) => form(`${SUBJECTS[i]} ${f}`, f, presentRegular[i])),
             },
             {
-                name: 'Past Simple',
-                description: `The Past Simple is used for completed actions at a specific time in the past. Regular verbs add -ed, and the same form is used for every person${irregularPast ? `; ${base}'s past, ${p.past}, is irregular` : ''}${p.pastForms ? ' (be is the one exception, with was and were)' : ''}. Equivalent to "El Pretérito Indefinido".`,
-                pronouns: PRONOUNS,
+                name: 'Past Simple', spanishName: 'El Pretérito Indefinido', pronouns: PRONOUNS,
+                description: `The Past Simple is used for completed actions at a specific time in the past. Regular verbs add -ed, and the same form is used for every person${irregularPast ? `; ${base}'s past, ${p.past}, is irregular` : ''}${isBe ? ' (be is the one exception, with was and were)' : ''}.`,
                 forms: past.map((f, i) => form(`${SUBJECTS[i]} ${f}`, f, regularPast(base))),
             },
             {
-                name: 'Past Continuous',
-                description: `The Past Continuous is used for actions that were in progress in the past, often as the background to another event (I was ${p.gerund} when…). It is formed with was/were plus the gerund. Together with "used to", it covers what Spanish expresses with "El Pretérito Imperfecto".`,
-                pronouns: PRONOUNS,
-                forms: was.map((w, i) => form(`${SUBJECTS[i]} ${w} ${p.gerund}`, p.gerund, regularGerund(base))),
+                name: 'Past Habitual', spanishName: 'El Pretérito Imperfecto', pronouns: PRONOUNS,
+                description: `English has no single tense for the Spanish imperfect. "Used to" covers what was habitual (I used to ${base}), and the Past Continuous covers what was in progress (I was ${p.gerund} when…), so the imperfect translates as one or the other depending on the sentence.`,
+                forms: SUBJECTS.map(s => ({ english: `${s} used to ${base}` })),
             },
             {
-                name: 'Present Perfect',
-                description: `The Present Perfect is used for experiences up to now and for past actions connected to the present (I have just eaten). It is formed with have/has plus the past participle, ${p.participle}${irregularParticiple ? ', which is irregular' : ''}. Equivalent to "El Pretérito Perfecto", although American English often uses the Past Simple where Spanish would use it.`,
-                pronouns: PRONOUNS,
+                name: 'Future Simple', spanishName: 'El Futuro Simple', pronouns: PRONOUNS,
+                description: `The Future Simple is used for predictions, promises, and decisions made on the spot. Where Spanish adds an ending (-é, -ás…), English puts will in front of the base form, so it never has an irregular form. "Going to ${base}" is just as common, like ir a + infinitive.`,
+                forms: SUBJECTS.map(s => ({ english: `${s} will ${base}` })),
+            },
+            {
+                name: 'Conditional', spanishName: 'El Condicional Simple', pronouns: PRONOUNS,
+                description: `The Conditional is used for what would happen if something else were true, for polite requests, and for wishes (I would like…). Where Spanish adds the -ía endings, English puts would in front of the base form, so it never has an irregular form.`,
+                forms: SUBJECTS.map(s => ({ english: `${s} would ${base}` })),
+            },
+            {
+                name: 'Present Perfect', spanishName: 'El Pretérito Perfecto', pronouns: PRONOUNS,
+                description: `The Present Perfect is used for experiences up to now and for past actions connected to the present (I have just eaten). It is formed with have/has plus the past participle, ${p.participle}${irregularParticiple ? ', which is irregular' : ''}. American English often uses the Past Simple where Spanish would use this tense.`,
                 forms: have.map((h, i) => form(`${SUBJECTS[i]} ${h} ${p.participle}`, p.participle, regularPast(base))),
             },
             {
-                name: 'Imperative',
-                description: `The Imperative is used to give commands, instructions, or invitations. It is just the base form, ${base}, with no pronoun — and the same form is used for one person or many, formal or informal, where Spanish has separate tú, usted, and ustedes forms. "Let's" adds a suggestion that includes the speaker. Equivalent to "El Imperativo Afirmativo".`,
-                pronouns: ['You (anyone)', 'We'],
-                forms: [{ english: `${base}!` }, { english: `let's ${base}!` }],
+                name: 'Past Perfect', spanishName: 'El Pretérito Pluscuamperfecto', pronouns: PRONOUNS,
+                description: `The Past Perfect is used for something that had already happened before another past event (when I arrived, s/he had already left). It is formed with had, the same for every person, plus the past participle, ${p.participle}.`,
+                forms: perPerson(s => `${s} had ${p.participle}`, p.participle, regularPast(base)),
+            },
+            {
+                name: 'Present Subjunctive', spanishName: 'El Presente de Subjuntivo', pronouns: PRONOUNS,
+                description: `The English Present Subjunctive is just the base form for every person, with no -s (it's important that s/he ${base} on time). It is rare and formal, mostly after words like insist, suggest and important, so where Spanish needs the subjunctive (quiero que vengas) English usually uses an infinitive (I want you to come) or the ordinary present.`,
+                forms: SUBJECTS.map(s => ({ english: `that ${s} ${base}` })),
+            },
+            {
+                name: 'Past Subjunctive', spanishName: 'El Pretérito Imperfecto de Subjuntivo', pronouns: PRONOUNS,
+                description: `The Past Subjunctive is used in "if" clauses about things that aren't true or aren't likely (if I had time, I would travel). It looks exactly like the Past Simple${isBe ? ', except that be uses were for every person (if I were you)' : '; only be shows a difference, using were for every person (if I were you)'}.`,
+                forms: subjunctivePast.map((f, i) => form(`if ${SUBJECTS[i]} ${f}`, f, regularPast(base))),
+            },
+            {
+                name: 'Imperative', spanishName: 'El Imperativo Afirmativo', pronouns: IMPERATIVE_PRONOUNS,
+                description: `The Imperative is used to give commands, instructions, or invitations. It is just the base form, ${base}, with no pronoun, and it is the same whether you're talking to a friend, a stranger, or a group, where Spanish has separate tú, usted, and ustedes forms.`,
+                forms: commands(''),
+            },
+            {
+                name: 'Negative Imperative', spanishName: 'El Imperativo Negativo', pronouns: IMPERATIVE_PRONOUNS,
+                description: `The Negative Imperative tells someone not to do something. It is don't plus the base form${isBe ? ' (even for be: don\'t be late)' : ''}, again the same for everyone, where Spanish switches to the subjunctive (no vengas, no venga, no vengan).`,
+                forms: commands("don't "),
             },
         ],
     }

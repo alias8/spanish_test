@@ -1,9 +1,10 @@
 import { Fragment, useEffect, useMemo, type ReactNode } from 'react'
 import { ENGLISH_INFINITIVE_ITEMS, ENGLISH_VERBS, type EnglishForm, type EnglishVerb } from './englishVerbs'
 import { normalize } from './utils'
+import ClampedText from './ClampedText'
 
-// English counterpart of VerbLookup, for comparison: the same six panels (infinitive forms plus
-// five tenses), built for the 20 most common English verbs.
+// English counterpart of VerbLookup, for comparison: the same twelve panels (infinitive forms plus
+// one English tense for each of the eleven Spanish ones), built for the 20 most common English verbs.
 
 function renderEnglish({ english, irregular }: EnglishForm) {
   if (!irregular) return english
@@ -16,14 +17,6 @@ function renderEnglish({ english, irregular }: EnglishForm) {
   }
   if (i < english.length) parts.push(<Fragment key={i}>{english.slice(i)}</Fragment>)
   return parts
-}
-
-function IrregularFootnote() {
-  return (
-    <p className="verb-footnote">
-      Letters in <span className="irregular-letters">red</span> break the regular pattern (add -s, -ed, -ing).
-    </p>
-  )
 }
 
 export default function EnglishVerbLookup({ query, onQueryChange, onResolvedChange }: {
@@ -92,7 +85,7 @@ function EnglishVerbDetail({ verb }: { verb: EnglishVerb }) {
   return (
     <div className="verb-detail">
       <div className="verb-box">
-        <p className="verb-summary">{verb.summary} In Spanish: <em>{verb.spanish}</em>.</p>
+        <ClampedText className="verb-summary verb-summary-intro">{verb.summary} In Spanish: <em>{verb.spanish}</em>.</ClampedText>
         <table className="verb-table">
           <thead>
             <tr>
@@ -109,13 +102,15 @@ function EnglishVerbDetail({ verb }: { verb: EnglishVerb }) {
             ))}
           </tbody>
         </table>
-        {verb.infinitiveForms.some(f => f.irregular) && <IrregularFootnote />}
       </div>
 
+      {/* one box per Spanish tense, in the same order, filling the same 4 x 3 grid */}
       {verb.tenses.map(tense => (
         <div className="verb-box" key={tense.name}>
-          <h3>{label} in the {tense.name}</h3>
-          <p className="verb-summary">{tense.description}</p>
+          <h3 title={`${label} in the ${tense.name}`}>{label} in the {tense.name}</h3>
+          <ClampedText className="verb-summary">
+            {tense.description} The Spanish equivalent is "{tense.spanishName}".
+          </ClampedText>
           <table className="verb-table">
             <thead>
               <tr>
@@ -132,7 +127,6 @@ function EnglishVerbDetail({ verb }: { verb: EnglishVerb }) {
               ))}
             </tbody>
           </table>
-          {tense.forms.some(f => f.irregular) && <IrregularFootnote />}
         </div>
       ))}
     </div>
