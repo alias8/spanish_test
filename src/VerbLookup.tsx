@@ -1,7 +1,6 @@
 import { Fragment, useEffect, useMemo, useState, type ReactNode } from 'react'
-import { AFFIRMATIVE_IMPERATIVE, INFINITIVE_ITEMS, NEGATIVE_IMPERATIVE, TENSE_META, VERBS_BY_INFINITIVE, VERBS_BY_FORM, VERBS_BY_TRANSLATION, VERB_SEARCH_INDEX, type VerbEntry } from './verbs'
+import { INFINITIVE_ITEMS, TENSE_META, VERBS_BY_INFINITIVE, VERBS_BY_FORM, VERBS_BY_TRANSLATION, VERB_SEARCH_INDEX, type VerbEntry } from './verbs'
 import type { CharRange } from './verbs/types'
-import { verbClassOf } from './verbs/irregularity'
 import ClampedText from './ClampedText'
 import { findMatchIndexes, matchesWordStart, normalize } from './utils'
 
@@ -153,14 +152,6 @@ function renderSpanish(text: string, irregular: CharRange[] | undefined, query: 
   return parts
 }
 
-function IrregularFootnote({ infinitive }: { infinitive: string }) {
-  return (
-    <p className="verb-footnote">
-      Letters in <span className="irregular-letters">red</span> break the regular -{verbClassOf(infinitive)} pattern.
-    </p>
-  )
-}
-
 function VerbDetail({ verb, matchedFrom, matchReason, highlight }: {
   verb: VerbEntry
   matchedFrom?: string
@@ -173,7 +164,7 @@ function VerbDetail({ verb, matchedFrom, matchReason, highlight }: {
     const tense = verb.tenses[i]
     const meta = TENSE_META[i]
     return (
-      <>
+      <div className="verb-box" key={meta.name}>
         <h3 title={`${label} in the ${meta.name}`}>{label} in the {meta.name}</h3>
         {tense.description && (
           <ClampedText className="verb-summary">
@@ -185,15 +176,13 @@ function VerbDetail({ verb, matchedFrom, matchReason, highlight }: {
           </ClampedText>
         )}
         <table className="verb-table">
-          {i !== NEGATIVE_IMPERATIVE && (
-            <thead>
-              <tr>
-                <th>Pronoun</th>
-                <th>Spanish</th>
-                <th>English</th>
-              </tr>
-            </thead>
-          )}
+          <thead>
+            <tr>
+              <th>Pronoun</th>
+              <th>Spanish</th>
+              <th>English</th>
+            </tr>
+          </thead>
           <tbody>
             {tense.forms.map((form, j) => (
               <tr key={meta.pronouns[j]}>
@@ -204,7 +193,7 @@ function VerbDetail({ verb, matchedFrom, matchReason, highlight }: {
             ))}
           </tbody>
         </table>
-      </>
+      </div>
     )
   }
 
@@ -237,19 +226,10 @@ function VerbDetail({ verb, matchedFrom, matchReason, highlight }: {
             ))}
           </tbody>
         </table>
-        {verb.infinitiveForms.some(f => f.irregular) && <IrregularFootnote infinitive={verb.infinitive} />}
       </div>
 
-      {/* the two imperatives share the last box (and its header row and footnote), so the grid stays 4 x 2 */}
-      {verb.tenses.slice(0, NEGATIVE_IMPERATIVE).map((_, i) => (
-        <div className={i === AFFIRMATIVE_IMPERATIVE ? 'verb-box verb-box-imperative' : 'verb-box'} key={TENSE_META[i].name}>
-          {renderTense(i)}
-          {i === AFFIRMATIVE_IMPERATIVE && renderTense(NEGATIVE_IMPERATIVE)}
-          {(i === AFFIRMATIVE_IMPERATIVE ? verb.tenses.slice(AFFIRMATIVE_IMPERATIVE) : verb.tenses.slice(i, i + 1)).some(t => t.forms.some(f => f.irregular)) && (
-            <IrregularFootnote infinitive={verb.infinitive} />
-          )}
-        </div>
-      ))}
+      {/* the infinitive box plus the 11 tenses fill the 4 x 3 grid */}
+      {verb.tenses.map((_, i) => renderTense(i))}
     </div>
   )
 }

@@ -1,4 +1,4 @@
-import { AFFIRMATIVE_IMPERATIVE, CONDITIONAL, NEGATIVE_IMPERATIVE, PRESENT_PERFECT, PRESENT_SUBJUNCTIVE, type CharRange, type VerbEntry } from './types'
+import { AFFIRMATIVE_IMPERATIVE, CONDITIONAL, FUTURE, IMPERFECT_SUBJUNCTIVE, NEGATIVE_IMPERATIVE, PLUPERFECT, PRESENT_PERFECT, PRESENT_SUBJUNCTIVE, PRETERITE, type CharRange, type VerbEntry } from './types'
 import { addStressAccent } from './imperative'
 
 // Works out which letters of each conjugated form are irregular, so they can be shown in red.
@@ -32,8 +32,15 @@ const ENDINGS: Record<VerbClass, string[][]> = {
         ['ía', 'ías', 'ía', 'íamos', 'ían'],
     ],
 }
-// the conditional's endings go on the whole infinitive (hablar-ía), so they're the same for every class
+// the future's and conditional's endings go on the whole infinitive (hablar-é, hablar-ía), so
+// they're the same for every class
+const FUTURE_ENDINGS = ['é', 'ás', 'á', 'emos', 'án']
 const CONDITIONAL_ENDINGS = ['ía', 'ías', 'ía', 'íamos', 'ían']
+const IMPERFECT_SUBJUNCTIVE_ENDINGS: Record<VerbClass, string[]> = {
+    ar: ['ara', 'aras', 'ara', 'áramos', 'aran'],
+    er: ['iera', 'ieras', 'iera', 'iéramos', 'ieran'],
+    ir: ['iera', 'ieras', 'iera', 'iéramos', 'ieran'],
+}
 const SUBJUNCTIVE_ENDINGS: Record<VerbClass, string[]> = {
     ar: ['e', 'es', 'e', 'emos', 'en'],
     er: ['a', 'as', 'a', 'amos', 'an'],
@@ -45,7 +52,8 @@ const NEGATIVE_IMPERATIVE_ENDINGS: Record<VerbClass, string[]> = { ar: ['es', 'e
 const IMPERATIVE_PRONOUNS = ['te', 'se', 'se']
 // endings of the strong preterites (tuve, hizo, dijeron), which replace the stem *and* the ending
 const STRONG_PRETERITE_ENDINGS = [['e'], ['iste'], ['o'], ['imos'], ['ieron', 'eron']]
-const PRETERITE = 1
+// and the imperfect subjunctive built from them (tuviera, dijera, fuera, estuviera)
+const STRONG_IMPERFECT_SUBJUNCTIVE_ENDINGS = [['iera', 'era'], ['ieras', 'eras'], ['iera', 'era'], ['iéramos', 'éramos'], ['ieran', 'eran']]
 
 type VerbShape = { stem: string; cls: VerbClass; reflexive: boolean; tail: string[] }
 
@@ -133,7 +141,7 @@ export function markIrregularLetters(verb: VerbEntry) {
     verb.tenses.forEach((tense, t) => {
         tense.forms.forEach((form, person) => {
             let regularFor: (part: number) => Regular
-            if (t === PRESENT_PERFECT) {
+            if (t === PRESENT_PERFECT || t === PLUPERFECT) {
                 regularFor = () => regularParticiple(shape)
             } else if (t === NEGATIVE_IMPERATIVE) {
                 regularFor = () => ({ stem, ending: NEGATIVE_IMPERATIVE_ENDINGS[cls][person] })
@@ -144,11 +152,16 @@ export function markIrregularLetters(verb: VerbEntry) {
                 regularFor = () => ({ stem: full.slice(0, stem.length), ending: full.slice(stem.length) })
             } else {
                 // gustar-style "me gusta / me gustan": the parts are the él and ellos forms
-                const endings = t === CONDITIONAL ? CONDITIONAL_ENDINGS : t === PRESENT_SUBJUNCTIVE ? SUBJUNCTIVE_ENDINGS[cls] : ENDINGS[cls][t]
-                const regularStem = t === CONDITIONAL ? stem + cls : stem
+                const endings = t === FUTURE ? FUTURE_ENDINGS
+                    : t === CONDITIONAL ? CONDITIONAL_ENDINGS
+                    : t === PRESENT_SUBJUNCTIVE ? SUBJUNCTIVE_ENDINGS[cls]
+                    : t === IMPERFECT_SUBJUNCTIVE ? IMPERFECT_SUBJUNCTIVE_ENDINGS[cls]
+                    : ENDINGS[cls][t]
+                const regularStem = t === FUTURE || t === CONDITIONAL ? stem + cls : stem
+                const strong = t === PRETERITE ? STRONG_PRETERITE_ENDINGS : t === IMPERFECT_SUBJUNCTIVE ? STRONG_IMPERFECT_SUBJUNCTIVE_ENDINGS : undefined
                 regularFor = part => {
                     const p = form.spanish.includes(' / ') ? [2, 4][part] : person
-                    return { stem: regularStem, ending: endings[p], altEndings: t === PRETERITE ? STRONG_PRETERITE_ENDINGS[p] : undefined }
+                    return { stem: regularStem, ending: endings[p], altEndings: strong?.[p] }
                 }
             }
             form.irregular = markForm(form.spanish, regularFor, tail)

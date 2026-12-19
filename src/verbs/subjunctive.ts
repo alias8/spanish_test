@@ -83,3 +83,54 @@ function describe(source?: string): string {
         : ' Its yo form in the present doesn\'t end in -o, so its stem is irregular.'
     return `The Present Subjunctive is used after expressions of wishing, doubt and emotion (quiero que…, espero que…, ojalá…), and after cuando for things that haven't happened yet. The usted and ustedes commands and all negative commands use these forms too.${formation}`
 }
+
+// Generates the imperfect subjunctive (hablara, tuviera, fuera…) for every verb from the ellos
+// form of the preterite: drop -ron and add -ra, -ras, -ra, -ramos, -ran, with an accent on the
+// vowel before -ramos (tuvieron → tuviera, tuviéramos). Every irregular preterite carries through
+// (tuviera, dijera, fuera). The -se forms (hablase) mean the same, and aren't shown.
+const IMPERFECT_SUBJUNCTIVE_ENDINGS = ['ra', 'ras', 'ra', 'ramos', 'ran']
+const ACCENTED: Record<string, string> = { a: 'á', e: 'é', i: 'í', o: 'ó', u: 'ú' }
+
+function imperfectSubjunctiveWords(ellosPreterite: string): string[] {
+    if (!ellosPreterite.endsWith('ron')) throw new Error(`preterite "${ellosPreterite}" doesn't end in -ron`)
+    const stem = ellosPreterite.slice(0, -3)
+    return IMPERFECT_SUBJUNCTIVE_ENDINGS.map((ending, i) =>
+        i === 3 ? stem.slice(0, -1) + (ACCENTED[stem.slice(-1)] ?? stem.slice(-1)) + ending : stem + ending)
+}
+
+// "I had" → "if I had", and "was" → "were" (if I were)
+function imperfectSubjunctiveEnglish(preterite: string): string {
+    return `if ${preterite.replace(/\bwas\b/g, 'were')}`
+}
+
+export function buildImperfectSubjunctive(verb: VerbEntry): VerbTense {
+    const [firstWord, ...rest] = verb.infinitive.split(' ')
+    const tail = rest.length ? ' ' + rest.join(' ') : '' // pedir prestado, hacer snowboard
+    const reflexive = firstWord.endsWith('se')
+    const preterite = verb.tenses[1].forms
+    const english = preterite.map(form => imperfectSubjunctiveEnglish(form.english))
+
+    let ellos: string
+    let forms: VerbForm[]
+    if (preterite[4].spanish.includes(' / ')) {
+        // gustar-style verbs show both singular and plural (me gustara / me gustaran), built from ellos (gustaron)
+        ellos = preterite[4].spanish.split(' / ')[1].split(' ')[1]
+        const words = imperfectSubjunctiveWords(ellos)
+        forms = preterite.map((form, i): VerbForm => {
+            const object = form.spanish.split(' ')[0]
+            return { spanish: `${object} ${words[2]} / ${object} ${words[4]}`, english: english[i] }
+        })
+    } else {
+        let s = preterite[4].spanish
+        if (tail && s.endsWith(tail)) s = s.slice(0, -tail.length)
+        if (reflexive) s = s.split(' ').slice(1).join(' ')
+        ellos = s
+        const words = imperfectSubjunctiveWords(ellos)
+        forms = words.map((word, i): VerbForm => {
+            const pronoun = reflexive ? preterite[i].spanish.split(' ')[0] + ' ' : ''
+            return { spanish: `${pronoun}${word}${tail}`, english: english[i] }
+        })
+    }
+    const description = `The Imperfect Subjunctive is used in "if" clauses about things that aren't true or aren't likely (si tuviera tiempo, viajaría — if I had time, I would travel), and wherever the present subjunctive would be used but the sentence is in the past (quería que vinieras — I wanted you to come). It is formed from the ellos form of the preterite (${ellos}), dropping -ron and adding -ra, -ras, -ra, -ramos, -ran.`
+    return { description, forms }
+}

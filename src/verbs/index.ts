@@ -5,20 +5,24 @@ import { BULK_VERBS_3 } from './bulkVerbs3'
 import { BULK_VERBS_4 } from './bulkVerbs4'
 import { VERB_DETAILS } from './details'
 import { buildImperatives } from './imperative'
-import { buildPresentPerfect } from './presentPerfect'
-import { buildConditional } from './conditional'
-import { buildPresentSubjunctive } from './subjunctive'
+import { buildPluperfect, buildPresentPerfect } from './presentPerfect'
+import { buildConditional, buildFuture } from './conditional'
+import { buildImperfectSubjunctive, buildPresentSubjunctive } from './subjunctive'
+import { AFFIRMATIVE_IMPERATIVE, PRESENT_PERFECT } from './types'
 import { markIrregularLetters } from './irregularity'
 import { normalize } from '../utils'
 
 export const VERBS: VerbEntry[] = [...BULK_VERBS_1, ...BULK_VERBS_2, ...BULK_VERBS_3, ...BULK_VERBS_4]
 
-// The present perfect, conditional, present subjunctive and imperatives are generated rather
-// than hand-written (see presentPerfect.ts, conditional.ts, subjunctive.ts and imperative.ts). The length check keeps this idempotent, since dev
-// hot-reload can re-run this module on the same verb objects.
+// Every tense after the first three is generated rather than hand-written (see conditional.ts,
+// presentPerfect.ts, subjunctive.ts and imperative.ts), in TENSE_META order. The length check
+// keeps this idempotent, since dev hot-reload can re-run this module on the same verb objects.
 for (const verb of VERBS) {
     if (verb.tenses.length > 3) continue
-    verb.tenses.push(buildPresentPerfect(verb), buildConditional(verb), buildPresentSubjunctive(verb))
+    verb.tenses.push(
+        buildFuture(verb), buildConditional(verb), buildPresentPerfect(verb), buildPluperfect(verb),
+        buildPresentSubjunctive(verb), buildImperfectSubjunctive(verb),
+    )
     const imperatives = buildImperatives(verb)
     if (imperatives) verb.tenses.push(...imperatives)
     markIrregularLetters(verb)
@@ -31,7 +35,9 @@ for (const verb of VERBS) {
     const details = VERB_DETAILS[verb.infinitive]
     if (!details) continue
     verb.summary = details.summary
-    const [present, preterite, imperfect, presentPerfect, , , imperative] = verb.tenses
+    const [present, preterite, imperfect] = verb.tenses
+    const presentPerfect = verb.tenses[PRESENT_PERFECT]
+    const imperative = verb.tenses[AFFIRMATIVE_IMPERATIVE]
     Object.assign(present, details.present)
     Object.assign(preterite, details.preterite)
     Object.assign(imperfect, details.imperfect)
