@@ -2145,4 +2145,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for a promise made at a specific time.', example: { spanish: 'me prometió que vendría a la fiesta', english: 's/he promised me s/he would come to the party' } },
         imperfect: { description: 'Used for promises that someone used to make, or for something that looked promising.', example: { spanish: 'siempre prometía cambiar, pero nunca lo hacía', english: 's/he always used to promise to change, but never did' } },
     },
+    agradecer: {
+        summary: 'Agradecer means "to thank" or "to be grateful for". Unlike English, the thing you are grateful for is the direct object and the person you thank is an indirect object: te agradezco la ayuda (I thank you for the help), le agradecí a mi profesora sus consejos (I thanked my teacher for her advice). A clause follows with que and the subjunctive: te agradezco que hayas venido (thank you for coming). Te lo agradezco is the everyday "I appreciate it". The adjective agradecido/a means "grateful" (estoy muy agradecido, I am very grateful), and the noun is el agradecimiento (gratitude). Like conocer and ofrecer, it has a c→zc spelling change in the yo present form (agradezco).',
+        present: { description: 'Used for thanking someone right now, or for being grateful in general.', example: { spanish: 'te agradezco mucho tu paciencia', english: 'I really appreciate your patience' } },
+        preterite: { description: 'Used for thanks given at a specific moment.', example: { spanish: 'les agradecimos la cena y nos fuimos', english: 'we thanked them for dinner and left' } },
+        imperfect: { description: 'Used for thanks that someone used to give, or for ongoing gratitude in the past.', example: { spanish: 'siempre nos agradecían la ayuda', english: 'they always used to thank us for the help' } },
+    },
 }

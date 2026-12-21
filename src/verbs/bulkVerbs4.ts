@@ -2557,4 +2557,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['prometía', 'I used to promise'], ['prometías', 'you used to promise'], ['prometía', 's/he used to promise'],
         ['prometíamos', 'we used to promise'], ['prometían', 'they used to promise'],
     ]),
+    simpleVerb('agradecer', 'to thank, to be grateful for', [
+        ['agradecer', 'to thank'], ['agradecido', 'thanked'], ['agradeciendo', 'thanking'],
+    ], [
+        ['agradezco', 'I thank'], ['agradeces', 'you thank'], ['agradece', 's/he thanks'],
+        ['agradecemos', 'we thank'], ['agradecen', 'they thank'],
+    ], [
+        ['agradecí', 'I thanked'], ['agradeciste', 'you thanked'], ['agradeció', 's/he thanked'],
+        ['agradecimos', 'we thanked'], ['agradecieron', 'they thanked'],
+    ], [
+        ['agradecía', 'I used to thank'], ['agradecías', 'you used to thank'], ['agradecía', 's/he used to thank'],
+        ['agradecíamos', 'we used to thank'], ['agradecían', 'they used to thank'],
+    ]),
 ]
