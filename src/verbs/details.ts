@@ -2139,4 +2139,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for a mistake made at a specific time.', example: { spanish: 'me equivoqué de autobús y llegué tarde', english: 'I took the wrong bus and arrived late' } },
         imperfect: { description: 'Used for mistakes someone used to make, or for background.', example: { spanish: 'de niño siempre me equivocaba con las tablas de multiplicar', english: 'as a kid I always used to make mistakes with my multiplication tables' } },
     },
+    prometer: {
+        summary: 'Prometer means "to promise". What you promise is usually an infinitive or a que clause: prometo llegar a tiempo (I promise to arrive on time), te prometo que no se lo digo a nadie (I promise you I won\'t tell anyone). The person you promise to takes an indirect object pronoun: le prometí a mi madre que la llamaría (I promised my mother I would call her). Te lo prometo is the everyday "I promise (you)". The noun is la promesa (a promise), as in cumplir una promesa (to keep a promise). The participle prometido/a also means "fiancé/fiancée". It is fully regular.',
+        present: { description: 'Used for making a promise right now.', example: { spanish: 'te prometo que es la última vez', english: 'I promise you it\'s the last time' } },
+        preterite: { description: 'Used for a promise made at a specific time.', example: { spanish: 'me prometió que vendría a la fiesta', english: 's/he promised me s/he would come to the party' } },
+        imperfect: { description: 'Used for promises that someone used to make, or for something that looked promising.', example: { spanish: 'siempre prometía cambiar, pero nunca lo hacía', english: 's/he always used to promise to change, but never did' } },
+    },
 }

@@ -2545,4 +2545,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['me equivocaba', 'I used to make mistakes'], ['te equivocabas', 'you used to make mistakes'], ['se equivocaba', 's/he used to make mistakes'],
         ['nos equivocábamos', 'we used to make mistakes'], ['se equivocaban', 'they used to make mistakes'],
     ]),
+    simpleVerb('prometer', 'to promise', [
+        ['prometer', 'to promise'], ['prometido', 'promised'], ['prometiendo', 'promising'],
+    ], [
+        ['prometo', 'I promise'], ['prometes', 'you promise'], ['promete', 's/he promises'],
+        ['prometemos', 'we promise'], ['prometen', 'they promise'],
+    ], [
+        ['prometí', 'I promised'], ['prometiste', 'you promised'], ['prometió', 's/he promised'],
+        ['prometimos', 'we promised'], ['prometieron', 'they promised'],
+    ], [
+        ['prometía', 'I used to promise'], ['prometías', 'you used to promise'], ['prometía', 's/he used to promise'],
+        ['prometíamos', 'we used to promise'], ['prometían', 'they used to promise'],
+    ]),
 ]
