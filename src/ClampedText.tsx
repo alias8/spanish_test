@@ -1,10 +1,10 @@
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 
-const HOVER_DELAY_MS = 1000
+const HOVER_DELAY_MS = 500
 
 // A paragraph cut off with "…" after a few lines (set by the CSS class it's given). Hovering a cut-off
-// one for a second shows the full text in a box laid over the same spot, on top of everything else. The overlay
+// one for half a second shows the full text in a box laid over the same spot, on top of everything else. The overlay
 // is portalled to <body> so the verb boxes' own scrolling can't clip it.
 export default function ClampedText({ className, children }: { className: string; children: ReactNode }) {
   const ref = useRef<HTMLParagraphElement>(null)
@@ -13,7 +13,7 @@ export default function ClampedText({ className, children }: { className: string
   const [top, setTop] = useState(0)
   const timer = useRef<number | undefined>(undefined)
 
-  // only reveal after the pointer has rested on the paragraph for a second, so passing over doesn't flash it
+  // only reveal after the pointer has rested on the paragraph for half a second, so passing over doesn't flash it
   function startTimer() {
     window.clearTimeout(timer.current)
     timer.current = window.setTimeout(show, HOVER_DELAY_MS)
