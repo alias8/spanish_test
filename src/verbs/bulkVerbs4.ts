@@ -2641,4 +2641,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['actuaba', 'I used to act'], ['actuabas', 'you used to act'], ['actuaba', 's/he used to act'],
         ['actuábamos', 'we used to act'], ['actuaban', 'they used to act'],
     ]),
+    simpleVerb('entretener', 'to entertain', [
+        ['entretener', 'to entertain'], ['entretenido', 'entertained'], ['entreteniendo', 'entertaining'],
+    ], [
+        ['entretengo', 'I entertain'], ['entretienes', 'you entertain'], ['entretiene', 's/he entertains'],
+        ['entretenemos', 'we entertain'], ['entretienen', 'they entertain'],
+    ], [
+        ['entretuve', 'I entertained'], ['entretuviste', 'you entertained'], ['entretuvo', 's/he entertained'],
+        ['entretuvimos', 'we entertained'], ['entretuvieron', 'they entertained'],
+    ], [
+        ['entretenía', 'I used to entertain'], ['entretenías', 'you used to entertain'], ['entretenía', 's/he used to entertain'],
+        ['entreteníamos', 'we used to entertain'], ['entretenían', 'they used to entertain'],
+    ]),
 ]

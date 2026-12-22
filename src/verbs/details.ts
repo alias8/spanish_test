@@ -2187,4 +2187,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for a specific action or performance.', example: { spanish: 'el médico actuó rápido y le salvó la vida', english: 'the doctor acted fast and saved his/her life' } },
         imperfect: { description: 'Used for how someone used to behave, or for performances that happened regularly.', example: { spanish: 'actuaba de manera muy extraña esos días', english: 's/he was acting very strangely those days' } },
     },
+    entretener: {
+        summary: 'Entretener means "to entertain" or "to keep someone amused": entretener a los niños (to keep the kids entertained). It can also mean "to hold someone up" or "to keep someone busy": no te entretengo más (I won\'t keep you any longer), a polite way to end a conversation. The reflexive entretenerse means "to keep yourself busy" (me entretengo leyendo, I keep myself busy reading) or "to get held up" (me entretuve en la tienda, I got held up at the store). Entretenido/a is a very common adjective meaning "entertaining" or "fun": la película es muy entretenida (the movie is very entertaining). The noun is el entretenimiento (entertainment). It conjugates just like tener, with an irregular yo form (entretengo), an e→ie stem change, and an irregular preterite stem (entretuv-).',
+        present: { description: 'Used for entertaining someone right now, or for what usually keeps someone amused.', example: { spanish: 'este juego entretiene a los niños durante horas', english: 'this game keeps the kids entertained for hours' } },
+        preterite: { description: 'Used for entertaining someone, or holding them up, at a specific time.', example: { spanish: 'el mago nos entretuvo toda la tarde', english: 'the magician entertained us all afternoon' } },
+        imperfect: { description: 'Used for how someone used to entertain others or keep busy.', example: { spanish: 'de niño me entretenía dibujando', english: 'as a child I used to keep myself busy drawing' } },
+    },
 }
