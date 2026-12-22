@@ -2151,4 +2151,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for thanks given at a specific moment.', example: { spanish: 'les agradecimos la cena y nos fuimos', english: 'we thanked them for dinner and left' } },
         imperfect: { description: 'Used for thanks that someone used to give, or for ongoing gratitude in the past.', example: { spanish: 'siempre nos agradecían la ayuda', english: 'they always used to thank us for the help' } },
     },
+    principiar: {
+        summary: 'Principiar means "to begin", but it is rare and sounds formal, literary or old-fashioned; in everyday speech use empezar or comenzar instead. It is mostly worth knowing for its relatives, which are very common: el principio (the beginning: al principio, at first; desde el principio, from the start), and el/la principiante (beginner: soy principiante, I am a beginner). Note that the yo present form principio looks the same as the noun el principio. Like cambiar, the i is not stressed (principio, not principío). It is fully regular.',
+        present: { description: 'Used in formal or literary writing for something that begins now.', example: { spanish: 'aquí principia la historia', english: 'here the story begins' } },
+        preterite: { description: 'Used for something that began at a specific moment, mostly in older or formal texts.', example: { spanish: 'la ceremonia principió a las diez', english: 'the ceremony began at ten' } },
+        imperfect: { description: 'Used for something that was beginning or used to begin, in a literary style.', example: { spanish: 'el día principiaba a clarear', english: 'the day was beginning to dawn' } },
+    },
 }

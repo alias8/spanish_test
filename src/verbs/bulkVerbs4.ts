@@ -2569,4 +2569,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['agradecía', 'I used to thank'], ['agradecías', 'you used to thank'], ['agradecía', 's/he used to thank'],
         ['agradecíamos', 'we used to thank'], ['agradecían', 'they used to thank'],
     ]),
+    simpleVerb('principiar', 'to begin (formal, rare)', [
+        ['principiar', 'to begin'], ['principiado', 'begun'], ['principiando', 'beginning'],
+    ], [
+        ['principio', 'I begin'], ['principias', 'you begin'], ['principia', 's/he begins'],
+        ['principiamos', 'we begin'], ['principian', 'they begin'],
+    ], [
+        ['principié', 'I began'], ['principiaste', 'you began'], ['principió', 's/he began'],
+        ['principiamos', 'we began'], ['principiaron', 'they began'],
+    ], [
+        ['principiaba', 'I used to begin'], ['principiabas', 'you used to begin'], ['principiaba', 's/he used to begin'],
+        ['principiábamos', 'we used to begin'], ['principiaban', 'they used to begin'],
+    ]),
 ]
