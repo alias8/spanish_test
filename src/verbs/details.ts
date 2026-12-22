@@ -2169,4 +2169,16 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for getting sick at a specific time.', example: { spanish: 'se enfermó justo antes de las vacaciones', english: 's/he got sick right before vacation' } },
         imperfect: { description: 'Used for getting sick repeatedly in the past.', example: { spanish: 'de niño me enfermaba muy seguido', english: 'as a child I used to get sick very often' } },
     },
+    condimentar: {
+        summary: 'Condimentar means "to season" or "to flavor" food, with salt, spices, herbs or sauces: condimentar la ensalada (to dress the salad). The noun el condimento means "seasoning" or "condiment", and it looks exactly like the yo present form: yo condimento la carne (I season the meat) versus el condimento (the seasoning). Condimentado/a also works as an adjective for food that is well seasoned or spicy: comida muy condimentada (heavily seasoned food). It is a near synonym of sazonar, which is a bit more of a cooking term. It is fully regular.',
+        present: { description: 'Used for seasoning food right now, or how someone usually seasons it.', example: { spanish: 'yo condimento el pollo con ajo y limón', english: 'I season the chicken with garlic and lemon' } },
+        preterite: { description: 'Used for seasoning something at a specific time.', example: { spanish: 'condimentaste demasiado la salsa', english: 'you seasoned the sauce too much' } },
+        imperfect: { description: 'Used for how someone used to season food.', example: { spanish: 'mi abuela condimentaba todo con comino', english: 'my grandmother used to season everything with cumin' } },
+    },
+    sazonar: {
+        summary: 'Sazonar means "to season" food, and it is the word you will see most in recipes: sazonar con sal y pimienta (season with salt and pepper). The noun is la sazón (seasoning, flavor), and tener buena sazón is a compliment for someone who cooks food with great flavor. Sazonado/a means "seasoned": bien sazonado (well seasoned). It is a near synonym of condimentar. It is fully regular.',
+        present: { description: 'Used for seasoning food right now, or in recipe instructions.', example: { spanish: 'sazono la carne antes de ponerla en la parrilla', english: 'I season the meat before putting it on the grill' } },
+        preterite: { description: 'Used for seasoning something at a specific time.', example: { spanish: 'sazonamos la sopa al final', english: 'we seasoned the soup at the end' } },
+        imperfect: { description: 'Used for how someone used to season food.', example: { spanish: 'mi papá sazonaba el pescado solo con sal', english: 'my dad used to season fish with just salt' } },
+    },
 }

@@ -2605,4 +2605,28 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['me enfermaba', 'I used to get sick'], ['te enfermabas', 'you used to get sick'], ['se enfermaba', 's/he used to get sick'],
         ['nos enfermábamos', 'we used to get sick'], ['se enfermaban', 'they used to get sick'],
     ]),
+    simpleVerb('condimentar', 'to season, to flavor', [
+        ['condimentar', 'to season'], ['condimentado', 'seasoned'], ['condimentando', 'seasoning'],
+    ], [
+        ['condimento', 'I season'], ['condimentas', 'you season'], ['condimenta', 's/he seasons'],
+        ['condimentamos', 'we season'], ['condimentan', 'they season'],
+    ], [
+        ['condimenté', 'I seasoned'], ['condimentaste', 'you seasoned'], ['condimentó', 's/he seasoned'],
+        ['condimentamos', 'we seasoned'], ['condimentaron', 'they seasoned'],
+    ], [
+        ['condimentaba', 'I used to season'], ['condimentabas', 'you used to season'], ['condimentaba', 's/he used to season'],
+        ['condimentábamos', 'we used to season'], ['condimentaban', 'they used to season'],
+    ]),
+    simpleVerb('sazonar', 'to season', [
+        ['sazonar', 'to season'], ['sazonado', 'seasoned'], ['sazonando', 'seasoning'],
+    ], [
+        ['sazono', 'I season'], ['sazonas', 'you season'], ['sazona', 's/he seasons'],
+        ['sazonamos', 'we season'], ['sazonan', 'they season'],
+    ], [
+        ['sazoné', 'I seasoned'], ['sazonaste', 'you seasoned'], ['sazonó', 's/he seasoned'],
+        ['sazonamos', 'we seasoned'], ['sazonaron', 'they seasoned'],
+    ], [
+        ['sazonaba', 'I used to season'], ['sazonabas', 'you used to season'], ['sazonaba', 's/he used to season'],
+        ['sazonábamos', 'we used to season'], ['sazonaban', 'they used to season'],
+    ]),
 ]
