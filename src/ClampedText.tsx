@@ -1,11 +1,11 @@
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 
+const HOVER_DELAY_MS = 1000
+
 // A paragraph cut off with "…" after a few lines (set by the CSS class it's given). Hovering a cut-off
 // one for a second shows the full text in a box laid over the same spot, on top of everything else. The overlay
 // is portalled to <body> so the verb boxes' own scrolling can't clip it.
-const HOVER_DELAY_MS = 1000
-
 export default function ClampedText({ className, children }: { className: string; children: ReactNode }) {
   const ref = useRef<HTMLParagraphElement>(null)
   const overlayRef = useRef<HTMLDivElement>(null)
