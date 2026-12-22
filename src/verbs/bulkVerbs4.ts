@@ -2629,4 +2629,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['sazonaba', 'I used to season'], ['sazonabas', 'you used to season'], ['sazonaba', 's/he used to season'],
         ['sazonábamos', 'we used to season'], ['sazonaban', 'they used to season'],
     ]),
+    simpleVerb('actuar', 'to act, to perform', [
+        ['actuar', 'to act'], ['actuado', 'acted'], ['actuando', 'acting'],
+    ], [
+        ['actúo', 'I act'], ['actúas', 'you act'], ['actúa', 's/he acts'],
+        ['actuamos', 'we act'], ['actúan', 'they act'],
+    ], [
+        ['actué', 'I acted'], ['actuaste', 'you acted'], ['actuó', 's/he acted'],
+        ['actuamos', 'we acted'], ['actuaron', 'they acted'],
+    ], [
+        ['actuaba', 'I used to act'], ['actuabas', 'you used to act'], ['actuaba', 's/he used to act'],
+        ['actuábamos', 'we used to act'], ['actuaban', 'they used to act'],
+    ]),
 ]

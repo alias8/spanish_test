@@ -2181,4 +2181,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for seasoning something at a specific time.', example: { spanish: 'sazonamos la sopa al final', english: 'we seasoned the soup at the end' } },
         imperfect: { description: 'Used for how someone used to season food.', example: { spanish: 'mi papá sazonaba el pescado solo con sal', english: 'my dad used to season fish with just salt' } },
     },
+    actuar: {
+        summary: 'Actuar has two main meanings. The first is "to act" in the sense of behaving or taking action: actuó con mucha calma (s/he acted very calmly), hay que actuar rápido (we have to act fast). The second is "to act" or "to perform" on stage or screen: actúa en una telenovela (s/he acts in a soap opera), la banda actúa esta noche (the band is performing tonight). Related words: el actor / la actriz (actor / actress), la actuación (performance, acting) and el acto (act, in a play or ceremony). Careful: actual is a false friend meaning "current", not "actual", and actualmente means "currently". Like continuar, it has a written accent that shifts the stress onto the u in most present-tense forms (actúo, actúas), but is otherwise regular.',
+        present: { description: 'Used for how someone behaves, or for acting or performing in general.', example: { spanish: 'mi prima actúa en una obra de teatro', english: 'my cousin acts in a play' } },
+        preterite: { description: 'Used for a specific action or performance.', example: { spanish: 'el médico actuó rápido y le salvó la vida', english: 'the doctor acted fast and saved his/her life' } },
+        imperfect: { description: 'Used for how someone used to behave, or for performances that happened regularly.', example: { spanish: 'actuaba de manera muy extraña esos días', english: 's/he was acting very strangely those days' } },
+    },
 }
