@@ -2581,4 +2581,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['principiaba', 'I used to begin'], ['principiabas', 'you used to begin'], ['principiaba', 's/he used to begin'],
         ['principiábamos', 'we used to begin'], ['principiaban', 'they used to begin'],
     ]),
+    simpleVerb('identificar', 'to identify', [
+        ['identificar', 'to identify'], ['identificado', 'identified'], ['identificando', 'identifying'],
+    ], [
+        ['identifico', 'I identify'], ['identificas', 'you identify'], ['identifica', 's/he identifies'],
+        ['identificamos', 'we identify'], ['identifican', 'they identify'],
+    ], [
+        ['identifiqué', 'I identified'], ['identificaste', 'you identified'], ['identificó', 's/he identified'],
+        ['identificamos', 'we identified'], ['identificaron', 'they identified'],
+    ], [
+        ['identificaba', 'I used to identify'], ['identificabas', 'you used to identify'], ['identificaba', 's/he used to identify'],
+        ['identificábamos', 'we used to identify'], ['identificaban', 'they used to identify'],
+    ]),
 ]

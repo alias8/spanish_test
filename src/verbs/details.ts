@@ -2157,4 +2157,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something that began at a specific moment, mostly in older or formal texts.', example: { spanish: 'la ceremonia principió a las diez', english: 'the ceremony began at ten' } },
         imperfect: { description: 'Used for something that was beginning or used to begin, in a literary style.', example: { spanish: 'el día principiaba a clarear', english: 'the day was beginning to dawn' } },
     },
+    identificar: {
+        summary: 'Identificar means "to identify": to recognize who or what something is (la policía identificó al ladrón, the police identified the thief) or to pinpoint something (identificar el problema, to identify the problem). The reflexive identificarse has two common uses: to show who you are, for example with an ID (tiene que identificarse, you have to identify yourself), and to relate to someone (me identifico con el personaje, I identify with the character). The related nouns are la identificación (ID, identification) and la identidad (identity). Like explicar, it has a spelling change in the yo preterite (identifiqué) to keep the hard "c" sound.',
+        present: { description: 'Used for identifying something right now, or for what someone generally identifies with.', example: { spanish: 'el sistema identifica cada error automáticamente', english: 'the system identifies each error automatically' } },
+        preterite: { description: 'Used for identifying something at a specific moment.', example: { spanish: 'identifiqué el problema en cinco minutos', english: 'I identified the problem in five minutes' } },
+        imperfect: { description: 'Used for something that someone used to identify, or an ongoing action in the past.', example: { spanish: 'antes no identificaba bien los acentos', english: "I used to not be able to identify accents well" } },
+    },
 }
