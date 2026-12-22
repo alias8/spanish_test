@@ -2593,4 +2593,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['identificaba', 'I used to identify'], ['identificabas', 'you used to identify'], ['identificaba', 's/he used to identify'],
         ['identificábamos', 'we used to identify'], ['identificaban', 'they used to identify'],
     ]),
+    simpleVerb('enfermarse', 'to get sick', [
+        ['enfermarse', 'to get sick'], ['enfermado', 'gotten sick'], ['enfermando', 'getting sick'],
+    ], [
+        ['me enfermo', 'I get sick'], ['te enfermas', 'you get sick'], ['se enferma', 's/he gets sick'],
+        ['nos enfermamos', 'we get sick'], ['se enferman', 'they get sick'],
+    ], [
+        ['me enfermé', 'I got sick'], ['te enfermaste', 'you got sick'], ['se enfermó', 's/he got sick'],
+        ['nos enfermamos', 'we got sick'], ['se enfermaron', 'they got sick'],
+    ], [
+        ['me enfermaba', 'I used to get sick'], ['te enfermabas', 'you used to get sick'], ['se enfermaba', 's/he used to get sick'],
+        ['nos enfermábamos', 'we used to get sick'], ['se enfermaban', 'they used to get sick'],
+    ]),
 ]

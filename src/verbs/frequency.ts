@@ -17,7 +17,7 @@ const FREQUENCY_ORDER = [
     'repetir', 'memorizar', 'copiar', 'imprimir', 'apagar', 'descargar', 'borrar', 'encender', 'reír', 'sonreír', 'llorar', 'lamentar', 'colgar', 'mandar', 'rezar', 'enviar', 'contactar', 'visitar', 'explorar', 'exhibir', 'experimentar', 'aprobar', 'regresar',
     'reservar', 'cantar', 'pintar', 'limpiar', 'barrer', 'sacudir', 'aspirar', 'regar', 'plantar', 'cocinar', 'calentar', 'calentarse', 'hornear', 'quemar', 'quemarse', 'conducir', 'manejar', 'chocar', 'caminar', 'pasear', 'girar', 'doblar', 'comprar', 'dibujar', 'colorear', 'fotografiar', 'coleccionar', 'planear',
     'completar', 'sumar', 'reunir', 'repartir', 'satisfacer', 'montar', 'navegar', 'asar', 'saltear', 'pescar', 'reparar', 'amueblar', 'decorar', 'llenar', 'vaciar', 'acompañar', 'guiar', 'conversar',
-    'bromear', 'festejar', 'disfrutar', 'desayunar', 'fumar', 'odiar', 'preferir', 'coger', 'agarrar', 'elegir', 'seleccionar', 'descansar', 'estresar', 'relajarse', 'respirar', 'estornudar', 'pesar', 'pesarse', 'doler', 'aliviar', 'vacunar', 'vacunarse', 'costar', 'principiar',
+    'bromear', 'festejar', 'disfrutar', 'desayunar', 'fumar', 'odiar', 'preferir', 'coger', 'agarrar', 'elegir', 'seleccionar', 'descansar', 'estresar', 'relajarse', 'respirar', 'enfermarse', 'estornudar', 'pesar', 'pesarse', 'doler', 'aliviar', 'vacunar', 'vacunarse', 'costar', 'principiar',
     'llover', 'nevar', 'congelar', 'entrenar', 'nadar', 'esquiar', 'patinar', 'hacer snowboard', 'acampar',
 ] as const
 

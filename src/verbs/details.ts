@@ -2163,4 +2163,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for identifying something at a specific moment.', example: { spanish: 'identifiqué el problema en cinco minutos', english: 'I identified the problem in five minutes' } },
         imperfect: { description: 'Used for something that someone used to identify, or an ongoing action in the past.', example: { spanish: 'antes no identificaba bien los acentos', english: "I used to not be able to identify accents well" } },
     },
+    enfermarse: {
+        summary: 'Enfermarse means "to get sick", and it is reflexive in this sense: me enfermé (I got sick), no te enfermes (don\'t get sick). For being sick (a state rather than a change), use estar enfermo/a instead: estoy enfermo (I am sick). Without se, enfermar means "to make sick" (el estrés me enferma, stress makes me sick), and in Spain enfermar on its own is also common for "to get sick". Related words: enfermo/a (sick, or a sick person), la enfermedad (illness, disease) and el enfermero / la enfermera (nurse). It is fully regular.',
+        present: { description: 'Used for getting sick in general, or as a habit.', example: { spanish: 'siempre me enfermo en invierno', english: 'I always get sick in the winter' } },
+        preterite: { description: 'Used for getting sick at a specific time.', example: { spanish: 'se enfermó justo antes de las vacaciones', english: 's/he got sick right before vacation' } },
+        imperfect: { description: 'Used for getting sick repeatedly in the past.', example: { spanish: 'de niño me enfermaba muy seguido', english: 'as a child I used to get sick very often' } },
+    },
 }
