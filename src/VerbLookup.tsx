@@ -139,14 +139,26 @@ function renderSpanish(text: string, irregular: CharRange[] | undefined, query: 
   if (query) {
     for (const idx of findMatchIndexes(normalize(text), query)) hit.fill(true, idx, idx + query.length)
   }
+  // one <mark> per highlighted run, with the red spans inside it, so the mark's padding only
+  // appears at the run's two ends rather than at every red/black boundary inside it
+  const colored = (start: number, end: number) => {
+    const out: ReactNode[] = []
+    for (let i = start; i < end;) {
+      let j = i + 1
+      while (j < end && red[j] === red[i]) j++
+      const slice = text.slice(i, j)
+      out.push(red[i] ? <span className="irregular-letters" key={i}>{slice}</span> : <Fragment key={i}>{slice}</Fragment>)
+      i = j
+    }
+    return out
+  }
   const parts: ReactNode[] = []
   for (let i = 0; i < text.length;) {
     let j = i + 1
-    while (j < text.length && red[j] === red[i] && hit[j] === hit[i]) j++
-    let node: ReactNode = text.slice(i, j)
-    if (red[i]) node = <span className="irregular-letters">{node}</span>
-    if (hit[i]) node = <mark className="search-highlight">{node}</mark>
-    parts.push(<Fragment key={i}>{node}</Fragment>)
+    while (j < text.length && hit[j] === hit[i]) j++
+    parts.push(hit[i]
+      ? <mark className="search-highlight" key={i}>{colored(i, j)}</mark>
+      : <Fragment key={i}>{colored(i, j)}</Fragment>)
     i = j
   }
   return parts
