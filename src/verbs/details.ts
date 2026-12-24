@@ -2193,4 +2193,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for entertaining someone, or holding them up, at a specific time.', example: { spanish: 'el mago nos entretuvo toda la tarde', english: 'the magician entertained us all afternoon' } },
         imperfect: { description: 'Used for how someone used to entertain others or keep busy.', example: { spanish: 'de niño me entretenía dibujando', english: 'as a child I used to keep myself busy drawing' } },
     },
+    mentir: {
+        summary: 'Mentir means "to lie" (to say something untrue): no me mientas (don\'t lie to me). The person lied to takes an indirect object: le mintió a su madre (s/he lied to his/her mother). The noun is la mentira (lie), as in decir una mentira (to tell a lie) and ¡mentira! (that\'s not true!), and someone who lies is un mentiroso / una mentirosa (liar). For "to lie down" use acostarse or tumbarse instead. It stem-changes like sentir: e→ie in the present (miento, mientes, miente, mienten) and e→i in the third-person preterite (mintió, mintieron) and the gerund (mintiendo).',
+        present: { description: 'Used for lying right now, or for someone who habitually lies.', example: { spanish: 'sé que me mientes', english: 'I know you are lying to me' } },
+        preterite: { description: 'Used for a specific lie told at a specific time.', example: { spanish: 'me mintió sobre su edad', english: 's/he lied to me about his/her age' } },
+        imperfect: { description: 'Used for lies someone used to tell, or for background when describing the past.', example: { spanish: 'de niño mentía mucho', english: 'as a child I used to lie a lot' } },
+    },
 }

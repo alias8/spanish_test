@@ -2653,4 +2653,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['entretenía', 'I used to entertain'], ['entretenías', 'you used to entertain'], ['entretenía', 's/he used to entertain'],
         ['entreteníamos', 'we used to entertain'], ['entretenían', 'they used to entertain'],
     ]),
+    simpleVerb('mentir', 'to lie', [
+        ['mentir', 'to lie'], ['mentido', 'lied'], ['mintiendo', 'lying'],
+    ], [
+        ['miento', 'I lie'], ['mientes', 'you lie'], ['miente', 's/he lies'],
+        ['mentimos', 'we lie'], ['mienten', 'they lie'],
+    ], [
+        ['mentí', 'I lied'], ['mentiste', 'you lied'], ['mintió', 's/he lied'],
+        ['mentimos', 'we lied'], ['mintieron', 'they lied'],
+    ], [
+        ['mentía', 'I used to lie'], ['mentías', 'you used to lie'], ['mentía', 's/he used to lie'],
+        ['mentíamos', 'we used to lie'], ['mentían', 'they used to lie'],
+    ]),
 ]
