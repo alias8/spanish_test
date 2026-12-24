@@ -57,6 +57,7 @@ export const CONJUGATION_SCREENS: ConjugationScreen[] = [
         description: 'The preterite describes completed actions in the past with a clear beginning and end.',
         verbs: CONJUGATION_VERBS.map(v => v.infinitive),
         rows: buildConjugationRows('preterite', PRETERITE_ENDINGS),
+        hints: true,
     },
     {
         kind: 'conjugation',

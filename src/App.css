@@ -117,8 +117,14 @@ h1 {
   opacity: 0;
   transition: opacity 0.15s;
 
-  .card:hover & {
+  .card:hover &,
+  .conj-cell:hover & {
     opacity: 1;
+  }
+
+  .conj-cell & {
+    margin-left: 6px;
+    align-self: center;
   }
 }
 

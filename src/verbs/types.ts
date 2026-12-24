@@ -1,6 +1,6 @@
 export type ConjugationEntry = { id: string; stem: string; ending: string }
 export type ConjugationRow = { pronoun: string; cells: ConjugationEntry[] }
-export type ConjugationScreen = { kind: 'conjugation'; label: string; description: string; verbs: string[]; rows: ConjugationRow[] }
+export type ConjugationScreen = { kind: 'conjugation'; label: string; description: string; verbs: string[]; rows: ConjugationRow[]; hints?: boolean }
 
 export const VERB_PRONOUNS = ['Yo', 'Tú', 'Él / Ud.', 'Nosotros', 'Ellos / Uds.'] as const
 export const INFINITIVE_ITEMS = ['Infinitive', 'Past participle', 'Gerund'] as const

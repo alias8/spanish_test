@@ -4,8 +4,9 @@ import { normalizeStrict } from './utils'
 
 const ALLOWED_CHAR = /^[a-záéíóúüñ]$/i
 
-const ConjCell = memo(({ id, stem, ending, isRevealed, onReveal, registerRef, onComplete }: {
+const ConjCell = memo(({ id, stem, ending, isRevealed, showHint, onReveal, registerRef, onComplete }: {
   id: string
+  showHint: boolean
   stem: string
   ending: string
   isRevealed: boolean
@@ -47,6 +48,9 @@ const ConjCell = memo(({ id, stem, ending, isRevealed, onReveal, registerRef, on
           spellCheck={false}
         />
       )}
+      {showHint && !isRevealed && (
+        <button className="reveal-btn" onClick={() => onReveal(id)}>hint</button>
+      )}
     </span>
   )
 })
@@ -80,6 +84,7 @@ export default function ConjugationTable({ screen, revealed, onReveal }: {
                     stem={cell.stem}
                     ending={cell.ending}
                     isRevealed={revealed.has(cell.id)}
+                    showHint={!!screen.hints}
                     onReveal={onReveal}
                     registerRef={el => {
                       if (el) inputRefs.current.set(cell.id, el)
