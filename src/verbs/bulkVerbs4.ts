@@ -2665,4 +2665,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['mentía', 'I used to lie'], ['mentías', 'you used to lie'], ['mentía', 's/he used to lie'],
         ['mentíamos', 'we used to lie'], ['mentían', 'they used to lie'],
     ]),
+    simpleVerb('inventar', 'to invent', [
+        ['inventar', 'to invent'], ['inventado', 'invented'], ['inventando', 'inventing'],
+    ], [
+        ['invento', 'I invent'], ['inventas', 'you invent'], ['inventa', 's/he invents'],
+        ['inventamos', 'we invent'], ['inventan', 'they invent'],
+    ], [
+        ['inventé', 'I invented'], ['inventaste', 'you invented'], ['inventó', 's/he invented'],
+        ['inventamos', 'we invented'], ['inventaron', 'they invented'],
+    ], [
+        ['inventaba', 'I used to invent'], ['inventabas', 'you used to invent'], ['inventaba', 's/he used to invent'],
+        ['inventábamos', 'we used to invent'], ['inventaban', 'they used to invent'],
+    ]),
 ]

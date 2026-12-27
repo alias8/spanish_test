@@ -2199,4 +2199,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for a specific lie told at a specific time.', example: { spanish: 'me mintió sobre su edad', english: 's/he lied to me about his/her age' } },
         imperfect: { description: 'Used for lies someone used to tell, or for background when describing the past.', example: { spanish: 'de niño mentía mucho', english: 'as a child I used to lie a lot' } },
     },
+    inventar: {
+        summary: 'Inventar means "to invent" (to create something new): inventar una máquina (to invent a machine). It is also the everyday verb for "to make up" a story, excuse, or lie: inventar una excusa (to make up an excuse). The reflexive inventarse is common for this second meaning, especially in Spain: se lo inventó todo (s/he made it all up). The noun is el invento or la invención (invention), and an inventor is un inventor / una inventora. It is a fully regular -ar verb.',
+        present: { description: 'Used for inventing things in general, or for someone who habitually makes things up.', example: { spanish: 'siempre inventa excusas para no ayudar', english: 's/he always makes up excuses not to help' } },
+        preterite: { description: 'Used for a specific invention, or something made up at a specific time.', example: { spanish: 'Bell inventó el teléfono en 1876', english: 'Bell invented the telephone in 1876' } },
+        imperfect: { description: 'Used for things someone used to invent or make up regularly.', example: { spanish: 'mi abuelo inventaba cuentos para nosotros', english: 'my grandfather used to make up stories for us' } },
+    },
 }
