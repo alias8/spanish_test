@@ -2701,4 +2701,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['explotaba', 'I used to explode'], ['explotabas', 'you used to explode'], ['explotaba', 's/he used to explode'],
         ['explotábamos', 'we used to explode'], ['explotaban', 'they used to explode'],
     ]),
+    simpleVerb('habilitar', 'to enable', [
+        ['habilitar', 'to enable'], ['habilitado', 'enabled'], ['habilitando', 'enabling'],
+    ], [
+        ['habilito', 'I enable'], ['habilitas', 'you enable'], ['habilita', 's/he enables'],
+        ['habilitamos', 'we enable'], ['habilitan', 'they enable'],
+    ], [
+        ['habilité', 'I enabled'], ['habilitaste', 'you enabled'], ['habilitó', 's/he enabled'],
+        ['habilitamos', 'we enabled'], ['habilitaron', 'they enabled'],
+    ], [
+        ['habilitaba', 'I used to enable'], ['habilitabas', 'you used to enable'], ['habilitaba', 's/he used to enable'],
+        ['habilitábamos', 'we used to enable'], ['habilitaban', 'they used to enable'],
+    ]),
 ]

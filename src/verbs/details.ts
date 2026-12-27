@@ -2217,4 +2217,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for a specific explosion or outburst at a specific time.', example: { spanish: 'el globo explotó y el bebé empezó a llorar', english: 'the balloon popped and the baby started to cry' } },
         imperfect: { description: 'Used for repeated explosions in the past, or for how someone used to exploit others.', example: { spanish: 'la empresa explotaba a sus empleados', english: 'the company used to exploit its employees' } },
     },
+    habilitar: {
+        summary: 'Habilitar means "to enable", especially for software, settings, and services: habilitar las notificaciones (to enable notifications). It can also mean "to authorize" someone to do something (el título lo habilita para ejercer, the degree qualifies him to practice) or "to set up" a space for a purpose: habilitar una sala como oficina (to set up a room as an office). The opposite is deshabilitar (to disable). It is fairly formal: in everyday speech activar (to activate, to turn on) is common for settings, and permitir is used for "to enable" in the sense of "to make possible". It is a fully regular -ar verb.',
+        present: { description: 'Used for enabling something now, or for what a setting or qualification generally enables.', example: { spanish: 'este botón habilita el modo oscuro', english: 'this button enables dark mode' } },
+        preterite: { description: 'Used for enabling or setting something up at a specific time.', example: { spanish: 'el banco habilitó mi tarjeta ayer', english: 'the bank enabled my card yesterday' } },
+        imperfect: { description: 'Used for what someone or something used to enable regularly.', example: { spanish: 'la escuela habilitaba el gimnasio como comedor', english: 'the school used to set up the gym as a dining hall' } },
+    },
 }
