@@ -2677,4 +2677,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['inventaba', 'I used to invent'], ['inventabas', 'you used to invent'], ['inventaba', 's/he used to invent'],
         ['inventábamos', 'we used to invent'], ['inventaban', 'they used to invent'],
     ]),
+    simpleVerb('adivinar', 'to guess', [
+        ['adivinar', 'to guess'], ['adivinado', 'guessed'], ['adivinando', 'guessing'],
+    ], [
+        ['adivino', 'I guess'], ['adivinas', 'you guess'], ['adivina', 's/he guesses'],
+        ['adivinamos', 'we guess'], ['adivinan', 'they guess'],
+    ], [
+        ['adiviné', 'I guessed'], ['adivinaste', 'you guessed'], ['adivinó', 's/he guessed'],
+        ['adivinamos', 'we guessed'], ['adivinaron', 'they guessed'],
+    ], [
+        ['adivinaba', 'I used to guess'], ['adivinabas', 'you used to guess'], ['adivinaba', 's/he used to guess'],
+        ['adivinábamos', 'we used to guess'], ['adivinaban', 'they used to guess'],
+    ]),
 ]

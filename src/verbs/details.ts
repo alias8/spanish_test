@@ -2205,4 +2205,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for a specific invention, or something made up at a specific time.', example: { spanish: 'Bell inventó el teléfono en 1876', english: 'Bell invented the telephone in 1876' } },
         imperfect: { description: 'Used for things someone used to invent or make up regularly.', example: { spanish: 'mi abuelo inventaba cuentos para nosotros', english: 'my grandfather used to make up stories for us' } },
     },
+    adivinar: {
+        summary: 'Adivinar means "to guess", usually to guess correctly: ¡adivinaste! (you guessed it!). It is very common in the command form: adivina qué (guess what) and adivina quién viene (guess who is coming). It can also mean "to predict" or "to foretell": adivinar el futuro (to tell the future). For "I guess" in the sense of "I suppose" use supongo (from suponer) instead. The noun la adivinanza means "riddle", and a fortune teller is un adivino / una adivina. It is a fully regular -ar verb.',
+        present: { description: 'Used for guessing right now, or for someone who habitually guesses things.', example: { spanish: 'mi madre siempre adivina lo que pienso', english: 'my mother always guesses what I am thinking' } },
+        preterite: { description: 'Used for a specific guess made at a specific time.', example: { spanish: 'adivinó mi edad a la primera', english: 's/he guessed my age on the first try' } },
+        imperfect: { description: 'Used for things someone used to guess regularly.', example: { spanish: 'mi abuela siempre adivinaba mis secretos', english: 'my grandmother always used to guess my secrets' } },
+    },
 }
