@@ -2689,4 +2689,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['adivinaba', 'I used to guess'], ['adivinabas', 'you used to guess'], ['adivinaba', 's/he used to guess'],
         ['adivinábamos', 'we used to guess'], ['adivinaban', 'they used to guess'],
     ]),
+    simpleVerb('explotar', 'to explode', [
+        ['explotar', 'to explode'], ['explotado', 'exploded'], ['explotando', 'exploding'],
+    ], [
+        ['exploto', 'I explode'], ['explotas', 'you explode'], ['explota', 's/he explodes'],
+        ['explotamos', 'we explode'], ['explotan', 'they explode'],
+    ], [
+        ['exploté', 'I exploded'], ['explotaste', 'you exploded'], ['explotó', 's/he exploded'],
+        ['explotamos', 'we exploded'], ['explotaron', 'they exploded'],
+    ], [
+        ['explotaba', 'I used to explode'], ['explotabas', 'you used to explode'], ['explotaba', 's/he used to explode'],
+        ['explotábamos', 'we used to explode'], ['explotaban', 'they used to explode'],
+    ]),
 ]

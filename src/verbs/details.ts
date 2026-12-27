@@ -2211,4 +2211,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for a specific guess made at a specific time.', example: { spanish: 'adivinó mi edad a la primera', english: 's/he guessed my age on the first try' } },
         imperfect: { description: 'Used for things someone used to guess regularly.', example: { spanish: 'mi abuela siempre adivinaba mis secretos', english: 'my grandmother always used to guess my secrets' } },
     },
+    explotar: {
+        summary: 'Explotar means "to explode" or "to blow up": la bomba explotó (the bomb exploded). As in English, it also works for losing your temper: explotó de rabia (s/he exploded with rage). It has a second, unrelated meaning, "to exploit": explotar a los trabajadores (to exploit the workers) or explotar una mina (to work a mine). The noun for an explosion is la explosión, while la explotación means "exploitation". Do not confuse it with explorar (to explore). It is a fully regular -ar verb.',
+        present: { description: 'Used for things that explode, or for someone who habitually loses their temper.', example: { spanish: 'mi jefe explota por cualquier cosa', english: 'my boss blows up over anything' } },
+        preterite: { description: 'Used for a specific explosion or outburst at a specific time.', example: { spanish: 'el globo explotó y el bebé empezó a llorar', english: 'the balloon popped and the baby started to cry' } },
+        imperfect: { description: 'Used for repeated explosions in the past, or for how someone used to exploit others.', example: { spanish: 'la empresa explotaba a sus empleados', english: 'the company used to exploit its employees' } },
+    },
 }
