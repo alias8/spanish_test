@@ -2713,4 +2713,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['habilitaba', 'I used to enable'], ['habilitabas', 'you used to enable'], ['habilitaba', 's/he used to enable'],
         ['habilitábamos', 'we used to enable'], ['habilitaban', 'they used to enable'],
     ]),
+    simpleVerb('investigar', 'to investigate', [
+        ['investigar', 'to investigate'], ['investigado', 'investigated'], ['investigando', 'investigating'],
+    ], [
+        ['investigo', 'I investigate'], ['investigas', 'you investigate'], ['investiga', 's/he investigates'],
+        ['investigamos', 'we investigate'], ['investigan', 'they investigate'],
+    ], [
+        ['investigué', 'I investigated'], ['investigaste', 'you investigated'], ['investigó', 's/he investigated'],
+        ['investigamos', 'we investigated'], ['investigaron', 'they investigated'],
+    ], [
+        ['investigaba', 'I used to investigate'], ['investigabas', 'you used to investigate'], ['investigaba', 's/he used to investigate'],
+        ['investigábamos', 'we used to investigate'], ['investigaban', 'they used to investigate'],
+    ]),
 ]

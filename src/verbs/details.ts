@@ -2223,4 +2223,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for enabling or setting something up at a specific time.', example: { spanish: 'el banco habilitó mi tarjeta ayer', english: 'the bank enabled my card yesterday' } },
         imperfect: { description: 'Used for what someone or something used to enable regularly.', example: { spanish: 'la escuela habilitaba el gimnasio como comedor', english: 'the school used to set up the gym as a dining hall' } },
     },
+    investigar: {
+        summary: 'Investigar means "to investigate" (a crime, a cause, a problem) and is also the everyday verb for "to research": investigar un tema (to research a topic). The noun is la investigación (investigation, research), and un investigador / una investigadora is a researcher or investigator. Regular -ar verb, except for a spelling change: g → gu before e, to keep the hard g sound (investigué, investigue).',
+        present: { description: 'Used for what someone is investigating now, or researches in general.', example: { spanish: 'la policía investiga el robo', english: 'the police are investigating the robbery' } },
+        preterite: { description: 'Used for a completed investigation or piece of research. Spelling change in yo: investigué.', example: { spanish: 'investigué los precios antes de comprar el carro', english: 'I researched the prices before buying the car' } },
+        imperfect: { description: 'Used for what someone used to research, or was investigating when something else happened.', example: { spanish: 'investigaba el caso cuando encontró una pista', english: 's/he was investigating the case when s/he found a clue' } },
+    },
 }
