@@ -2229,4 +2229,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for a completed investigation or piece of research. Spelling change in yo: investigué.', example: { spanish: 'investigué los precios antes de comprar el carro', english: 'I researched the prices before buying the car' } },
         imperfect: { description: 'Used for what someone used to research, or was investigating when something else happened.', example: { spanish: 'investigaba el caso cuando encontró una pista', english: 's/he was investigating the case when s/he found a clue' } },
     },
+    debilitar: {
+        summary: 'Debilitar means "to weaken" (to make something or someone weaker): la enfermedad debilita el cuerpo (the illness weakens the body). It works for physical strength as well as for things like an economy, a government, or an argument. To say that something gets weaker by itself, use the reflexive debilitarse: el huracán se debilitó (the hurricane weakened). It comes from débil (weak), the noun is la debilidad (weakness), and the opposite is fortalecer (to strengthen). It is a fully regular -ar verb.',
+        present: { description: 'Used for what weakens someone or something now or in general.', example: { spanish: 'la falta de sueño debilita las defensas', english: 'lack of sleep weakens the immune system' } },
+        preterite: { description: 'Used for something that weakened someone or something at a specific time.', example: { spanish: 'la gripe me debilitó mucho', english: 'the flu weakened me a lot' } },
+        imperfect: { description: 'Used for what was gradually weakening someone or something, or used to do so.', example: { spanish: 'el calor debilitaba a los corredores', english: 'the heat was weakening the runners' } },
+    },
 }

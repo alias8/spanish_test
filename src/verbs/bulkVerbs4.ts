@@ -2725,4 +2725,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['investigaba', 'I used to investigate'], ['investigabas', 'you used to investigate'], ['investigaba', 's/he used to investigate'],
         ['investigábamos', 'we used to investigate'], ['investigaban', 'they used to investigate'],
     ]),
+    simpleVerb('debilitar', 'to weaken', [
+        ['debilitar', 'to weaken'], ['debilitado', 'weakened'], ['debilitando', 'weakening'],
+    ], [
+        ['debilito', 'I weaken'], ['debilitas', 'you weaken'], ['debilita', 's/he weakens'],
+        ['debilitamos', 'we weaken'], ['debilitan', 'they weaken'],
+    ], [
+        ['debilité', 'I weakened'], ['debilitaste', 'you weakened'], ['debilitó', 's/he weakened'],
+        ['debilitamos', 'we weakened'], ['debilitaron', 'they weakened'],
+    ], [
+        ['debilitaba', 'I used to weaken'], ['debilitabas', 'you used to weaken'], ['debilitaba', 's/he used to weaken'],
+        ['debilitábamos', 'we used to weaken'], ['debilitaban', 'they used to weaken'],
+    ]),
 ]
