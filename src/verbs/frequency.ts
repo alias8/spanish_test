@@ -5,7 +5,7 @@ const FREQUENCY_ORDER = [
     'saber', 'querer', 'llegar', 'pasar', 'deber', 'quedar', 'creer', 'hablar', 'llevar', 'dejar',
     'seguir', 'llamar', 'venir', 'pensar', 'salir', 'irse', 'volver', 'tomar', 'conocer', 'vivir', 'sentir', 'sentirse',
     'entender', 'buscar', 'encontrar', 'encontrarse', 'trabajar', 'escribir', 'empezar', 'continuar', 'esperar', 'perder', 'pedir', 'prestar', 'pedir prestado', 'recibir',
-    'recordar', 'olvidar', 'terminar', 'permitir', 'conseguir', 'comenzar', 'servir', 'sacar', 'quitar', 'tirar', 'necesitar', 'requerir', 'exigir', 'jugar', 'cerrar',
+    'recordar', 'olvidar', 'terminar', 'permitir', 'conseguir', 'comenzar', 'servir', 'funcionar', 'sacar', 'quitar', 'tirar', 'necesitar', 'requerir', 'exigir', 'jugar', 'cerrar',
     'contar', 'mirar', 'tratar', 'intentar', 'cambiar', 'leer', 'caer', 'caerse', 'traer', 'morir', 'entrar', 'subir', 'bajar', 'existir', 'durar',
     'mantener', 'sostener', 'contener', 'guardar', 'resultar', 'presentar', 'actuar', 'ofrecer', 'ofrecerse', 'prometer', 'mentir', 'entregar', 'mostrar', 'mover', 'levantar', 'crear', 'abrir', 'considerar', 'calcular', 'oír', 'escuchar', 'acabar', 'convertir', 'ganar',
     'formar', 'partir', 'aceptar', 'acordar', 'ceder', 'realizar', 'suponer', 'proponer', 'proponerse', 'convenir', 'comprender', 'dudar', 'lograr', 'acertar', 'adivinar', 'equivocarse', 'desear', 'explicar', 'simplificar', 'describir', 'discutir', 'comentar', 'evitar', 'resolver', 'preguntar', 'tocar',

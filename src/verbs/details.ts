@@ -2235,4 +2235,10 @@ export const VERB_DETAILS: Record<string, VerbDetail> = {
         preterite: { description: 'Used for something that weakened someone or something at a specific time.', example: { spanish: 'la gripe me debilitó mucho', english: 'the flu weakened me a lot' } },
         imperfect: { description: 'Used for what was gradually weakening someone or something, or used to do so.', example: { spanish: 'el calor debilitaba a los corredores', english: 'the heat was weakening the runners' } },
     },
+    funcionar: {
+        summary: 'Funcionar means "to function" and is the everyday verb for "to work" when talking about machines, devices, plans, and systems: el ascensor no funciona (the elevator does not work). For people doing a job, use trabajar instead: mi hermana trabaja en un banco (my sister works at a bank). It is mostly used in the third person, and funcionar con means "to run on": funciona con pilas (it runs on batteries). The noun is el funcionamiento (operation, functioning). It is a fully regular -ar verb.',
+        present: { description: 'Used for whether something works now, or how it works in general.', example: { spanish: 'mi teléfono no funciona', english: 'my phone does not work' } },
+        preterite: { description: 'Used for whether something worked on a specific occasion.', example: { spanish: 'el plan funcionó perfectamente', english: 'the plan worked perfectly' } },
+        imperfect: { description: 'Used for how something used to work, or whether it was working at some point in the past.', example: { spanish: 'la calefacción no funcionaba cuando llegamos', english: 'the heat was not working when we arrived' } },
+    },
 }

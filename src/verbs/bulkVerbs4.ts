@@ -2737,4 +2737,16 @@ export const BULK_VERBS_4: VerbEntry[] = [
         ['debilitaba', 'I used to weaken'], ['debilitabas', 'you used to weaken'], ['debilitaba', 's/he used to weaken'],
         ['debilitábamos', 'we used to weaken'], ['debilitaban', 'they used to weaken'],
     ]),
+    simpleVerb('funcionar', 'to function', [
+        ['funcionar', 'to function'], ['funcionado', 'functioned'], ['funcionando', 'functioning'],
+    ], [
+        ['funciono', 'I function'], ['funcionas', 'you function'], ['funciona', 's/he functions'],
+        ['funcionamos', 'we function'], ['funcionan', 'they function'],
+    ], [
+        ['funcioné', 'I functioned'], ['funcionaste', 'you functioned'], ['funcionó', 's/he functioned'],
+        ['funcionamos', 'we functioned'], ['funcionaron', 'they functioned'],
+    ], [
+        ['funcionaba', 'I used to function'], ['funcionabas', 'you used to function'], ['funcionaba', 's/he used to function'],
+        ['funcionábamos', 'we used to function'], ['funcionaban', 'they used to function'],
+    ]),
 ]
